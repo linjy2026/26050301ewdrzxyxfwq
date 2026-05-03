@@ -471,6 +471,10 @@ CMakeFiles/MMOServer.dir/src/game/Skill.cpp.obj: \
  D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/thread \
  D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/std_thread.h \
  D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/this_thread_sleep.h \
+ D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/map \
+ D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/stl_tree.h \
+ D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/stl_map.h \
+ D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/stl_multimap.h \
  D:/AICodingAgent/26050301ewdrzxyxfwq/include/common/Logger.hpp \
  D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/fstream \
  D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/istream \

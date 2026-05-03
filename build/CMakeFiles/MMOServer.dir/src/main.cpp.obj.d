@@ -512,6 +512,10 @@ CMakeFiles/MMOServer.dir/src/main.cpp.obj: \
  D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/stl_queue.h \
  D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/condition_variable \
  D:/AICodingAgent/26050301ewdrzxyxfwq/include/game/Skill.hpp \
+ D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/map \
+ D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/stl_tree.h \
+ D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/stl_map.h \
+ D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/stl_multimap.h \
  D:/AICodingAgent/26050301ewdrzxyxfwq/include/game/Buff.hpp \
  D:/AICodingAgent/26050301ewdrzxyxfwq/include/core/ThreadPool.hpp \
  D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/future \
