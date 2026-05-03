@@ -43,6 +43,33 @@ bool Session::AddressEquals(const sockaddr_in& other) const
            m_address.sin_port == other.sin_port;
 }
 
+bool Session::ValidateClientSequence(uint64_t seq)
+{
+    if (seq == 0)
+        return true;
+    
+    if (seq <= m_lastClientSequence)
+    {
+        LOG_DEBUG("Outdated packet received: seq=", seq, " lastSeq=", m_lastClientSequence);
+        return false;
+    }
+    
+    return true;
+}
+
+void Session::UpdateLastClientSequence(uint64_t seq)
+{
+    if (seq > m_lastClientSequence)
+    {
+        m_lastClientSequence = seq;
+    }
+}
+
+uint64_t Session::GetNextServerSequence()
+{
+    return m_nextServerSequence++;
+}
+
 SessionManager& SessionManager::Instance()
 {
     static SessionManager instance;

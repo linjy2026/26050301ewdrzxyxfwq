@@ -42,7 +42,7 @@ void Skill::Execute(std::shared_ptr<Scene> scene, std::shared_ptr<Player> caster
 
     if (m_config.selfBuffId != INVALID_BUFF_ID)
     {
-        auto buff = BuffManager::Instance().GetBuff(m_config.selfBuffId);
+        auto buff = BuffManager::Instance().CloneBuff(m_config.selfBuffId);
         if (buff)
         {
             caster->AddBuff(buff);
@@ -157,7 +157,7 @@ std::shared_ptr<Skill> SkillManager::CreateSkill(const SkillConfig& config)
 
             if (config.applyBuffId != INVALID_BUFF_ID)
             {
-                auto buff = BuffManager::Instance().GetBuff(config.applyBuffId);
+                auto buff = BuffManager::Instance().CloneBuff(config.applyBuffId);
                 if (buff)
                 {
                     target->AddBuff(buff);

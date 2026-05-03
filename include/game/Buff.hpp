@@ -91,16 +91,37 @@ private:
     uint64_t m_modifierId;
 };
 
+struct ActiveBuff
+{
+    BuffId buffId;
+    float remainingTime;
+    float tickTimer;
+    int32_t currentStacks;
+    uint64_t modifierId;
+    bool isApplied;
+
+    ActiveBuff() 
+        : buffId(INVALID_BUFF_ID), remainingTime(0.0f), 
+          tickTimer(0.0f), currentStacks(1), 
+          modifierId(0), isApplied(false) {}
+
+    explicit ActiveBuff(BuffId id, float duration, int32_t stacks = 1)
+        : buffId(id), remainingTime(duration), 
+          tickTimer(0.0f), currentStacks(stacks),
+          modifierId(0), isApplied(false) {}
+};
+
 class BuffManager : private NonCopyable
 {
 public:
     static BuffManager& Instance();
 
-    void RegisterBuff(std::shared_ptr<Buff> buff);
-    void UnregisterBuff(BuffId buffId);
-    std::shared_ptr<Buff> GetBuff(BuffId buffId);
+    void RegisterBuffTemplate(std::shared_ptr<Buff> buff);
+    void UnregisterBuffTemplate(BuffId buffId);
+    std::shared_ptr<Buff> GetBuffTemplate(BuffId buffId);
     
-    std::shared_ptr<Buff> CreateBuff(const BuffConfig& config);
+    std::shared_ptr<Buff> CreateBuffTemplate(const BuffConfig& config);
+    std::shared_ptr<Buff> CloneBuff(BuffId buffId);
     void InitializeDefaultBuffs();
 
 private:
@@ -108,6 +129,5 @@ private:
     ~BuffManager() = default;
 
     mutable std::mutex m_mutex;
-    std::unordered_map<BuffId, std::shared_ptr<Buff>> m_buffs;
-    uint64_t m_nextModifierId = 1;
+    std::unordered_map<BuffId, std::shared_ptr<Buff>> m_buffTemplates;
 };

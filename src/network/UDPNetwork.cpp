@@ -223,14 +223,25 @@ void UDPNetwork::ProcessReceivedData(const uint8_t* data, size_t size, const soc
 void UDPNetwork::HandlePacket(std::shared_ptr<Session> session, Packet& packet)
 {
     PacketType type = packet.GetType();
+    uint64_t clientSeq = packet.GetClientSequence();
     
     if (type == PacketType::Heartbeat)
     {
         session->UpdateHeartbeat();
         Packet response(PacketType::Heartbeat);
+        response.SetServerSequence(session->GetNextServerSequence());
         SendTo(session, response);
         return;
     }
+
+    if (!session->ValidateClientSequence(clientSeq))
+    {
+        LOG_DEBUG("Discarding outdated packet type: ", static_cast<int>(type), 
+                  " seq: ", clientSeq);
+        return;
+    }
+    
+    session->UpdateLastClientSequence(clientSeq);
 
     std::lock_guard<std::mutex> lock(m_handlerMutex);
     auto it = m_handlers.find(type);
@@ -279,7 +290,9 @@ void UDPNetwork::SendTo(std::shared_ptr<Session> session, const Packet& packet)
 {
     if (session)
     {
-        SendTo(session->GetAddress(), packet);
+        Packet packetWithSeq = packet;
+        packetWithSeq.SetServerSequence(session->GetNextServerSequence());
+        SendTo(session->GetAddress(), packetWithSeq);
     }
 }
 

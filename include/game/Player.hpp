@@ -37,32 +37,33 @@ public:
     ~Player() = default;
 
     PlayerId GetId() const { return m_id; }
-    SceneId GetSceneId() const { return m_sceneId; }
-    void SetSceneId(SceneId id) { m_sceneId = id; }
+    
+    SceneId GetSceneId() const;
+    void SetSceneId(SceneId id);
 
-    const std::string& GetName() const { return m_name; }
-    void SetName(const std::string& name) { m_name = name; }
+    const std::string& GetName() const;
+    void SetName(const std::string& name);
 
-    const Vector2& GetPosition() const { return m_position; }
-    void SetPosition(const Vector2& pos) { m_position = pos; m_positionDirty = true; }
+    Vector2 GetPosition() const;
+    void SetPosition(const Vector2& pos);
 
-    const Vector2& GetDirection() const { return m_direction; }
-    void SetDirection(const Vector2& dir) { m_direction = dir.Normalized(); }
+    Vector2 GetDirection() const;
+    void SetDirection(const Vector2& dir);
 
     float GetMoveSpeed() const;
-    void SetMoveSpeed(float speed) { m_moveSpeed = speed; }
+    void SetMoveSpeed(float speed);
 
-    PlayerState GetState() const { return m_state; }
-    void SetState(PlayerState state) { m_state = state; }
+    PlayerState GetState() const;
+    void SetState(PlayerState state);
 
-    bool IsMoving() const { return m_isMoving; }
-    void SetMoving(bool moving) { m_isMoving = moving; }
+    bool IsMoving() const;
+    void SetMoving(bool moving);
 
-    float GetRadius() const { return m_radius; }
-    void SetRadius(float radius) { m_radius = radius; }
+    float GetRadius() const;
+    void SetRadius(float radius);
 
-    CollisionLayer GetCollisionLayer() const { return m_collisionLayer; }
-    void SetCollisionLayer(CollisionLayer layer) { m_collisionLayer = layer; }
+    CollisionLayer GetCollisionLayer() const;
+    void SetCollisionLayer(CollisionLayer layer);
 
     AttributeComponent& GetAttributes() { return m_attributes; }
     const AttributeComponent& GetAttributes() const { return m_attributes; }
@@ -72,21 +73,23 @@ public:
     bool HasBuff(BuffId buffId) const;
     void UpdateBuffs(float deltaTime);
     std::vector<std::shared_ptr<Buff>> GetActiveBuffs() const;
+    int32_t GetBuffStacks(BuffId buffId) const;
+    float GetBuffRemainingTime(BuffId buffId) const;
 
     PlayerSnapshot GetSnapshot() const;
     void UpdateFromSnapshot(const PlayerSnapshot& snapshot);
 
-    bool IsPositionDirty() const { return m_positionDirty; }
-    void ClearPositionDirty() { m_positionDirty = false; }
+    bool IsPositionDirty() const;
+    void ClearPositionDirty();
 
     bool IsAttributesDirty() const { return m_attributes.IsDirty(); }
     void ClearAttributesDirty() { m_attributes.ClearDirty(); }
 
-    SessionId GetSessionId() const { return m_sessionId; }
-    void SetSessionId(SessionId id) { m_sessionId = id; }
+    SessionId GetSessionId() const;
+    void SetSessionId(SessionId id);
 
-    uint64_t GetLastMoveTick() const { return m_lastMoveTick; }
-    void SetLastMoveTick(uint64_t tick) { m_lastMoveTick = tick; }
+    uint64_t GetLastMoveTick() const;
+    void SetLastMoveTick(uint64_t tick);
 
 private:
     PlayerId m_id;
@@ -106,8 +109,9 @@ private:
     CollisionLayer m_collisionLayer = CollisionLayer::Player;
     AttributeComponent m_attributes;
 
-    std::unordered_set<BuffId> m_buffIds;
-    mutable std::mutex m_buffMutex;
+    std::unordered_map<BuffId, std::shared_ptr<Buff>> m_activeBuffs;
 
     uint64_t m_lastMoveTick = 0;
+    
+    mutable std::recursive_mutex m_mutex;
 };

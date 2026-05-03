@@ -67,6 +67,6 @@ private:
     std::unordered_map<AttributeType, std::vector<AttributeModifier>> m_modifiers;
     std::unordered_map<uint64_t, AttributeType> m_modifierToAttribute;
     
-    mutable std::mutex m_mutex;
+    mutable std::recursive_mutex m_mutex;
     mutable bool m_dirty = false;
 };

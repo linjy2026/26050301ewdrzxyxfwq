@@ -25,6 +25,7 @@ bool AOIGrid::HasEntity(PlayerId id) const
 AOIManager::AOIManager(float gridSize, float viewDistance)
     : m_gridSize(gridSize), m_viewDistance(viewDistance)
 {
+    m_viewDistanceSquared = viewDistance * viewDistance;
 }
 
 std::pair<int32_t, int32_t> AOIManager::GetGridCoord(const Vector2& position) const
@@ -95,6 +96,58 @@ void AOIManager::GetGridRange(const Vector2& position, float range,
     outMaxY = maxGrid.second;
 }
 
+bool AOIManager::IsInView(const Vector2& posA, const Vector2& posB) const
+{
+    float distSq = posA.DistanceSquared(posB);
+    return distSq <= m_viewDistanceSquared + AOI_EPSILON;
+}
+
+Vector2 AOIManager::GetEntityPosition(PlayerId id) const
+{
+    std::lock_guard<std::mutex> lock(m_mutex);
+    auto it = m_entityPositions.find(id);
+    if (it != m_entityPositions.end())
+    {
+        return it->second;
+    }
+    return Vector2(0, 0);
+}
+
+void AOIManager::GetPlayersInRangeInternal(const Vector2& position, float range,
+                                             std::unordered_set<PlayerId>& outPlayers,
+                                             PlayerId excludeId) const
+{
+    float rangeSq = range * range;
+    int32_t minX, maxX, minY, maxY;
+    GetGridRange(position, range, minX, maxX, minY, maxY);
+    
+    for (int32_t gx = minX; gx <= maxX; ++gx)
+    {
+        for (int32_t gy = minY; gy <= maxY; ++gy)
+        {
+            auto grid = GetGrid(gx, gy);
+            if (grid)
+            {
+                for (PlayerId id : grid->GetEntities())
+                {
+                    if (id == excludeId)
+                        continue;
+                    
+                    auto posIt = m_entityPositions.find(id);
+                    if (posIt != m_entityPositions.end())
+                    {
+                        float distSq = position.DistanceSquared(posIt->second);
+                        if (distSq <= rangeSq + AOI_EPSILON)
+                        {
+                            outPlayers.insert(id);
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
 void AOIManager::OnEnter(PlayerId id, const Vector2& position)
 {
     std::lock_guard<std::mutex> lock(m_mutex);
@@ -103,6 +156,7 @@ void AOIManager::OnEnter(PlayerId id, const Vector2& position)
     auto grid = GetOrCreateGrid(gx, gy);
     grid->AddEntity(id);
     m_entityGrids[id] = {gx, gy};
+    m_entityPositions[id] = position;
 }
 
 void AOIManager::OnLeave(PlayerId id)
@@ -128,6 +182,7 @@ void AOIManager::OnLeave(PlayerId id)
     }
     
     m_entityGrids.erase(it);
+    m_entityPositions.erase(id);
 }
 
 void AOIManager::OnMove(PlayerId id, const Vector2& oldPos, const Vector2& newPos,
@@ -136,81 +191,92 @@ void AOIManager::OnMove(PlayerId id, const Vector2& oldPos, const Vector2& newPo
 {
     std::lock_guard<std::mutex> lock(m_mutex);
     
+    outEnterView.clear();
+    outLeaveView.clear();
+
     auto [oldGx, oldGy] = GetGridCoord(oldPos);
     auto [newGx, newGy] = GetGridCoord(newPos);
     
-    outEnterView.clear();
-    outLeaveView.clear();
+    std::unordered_set<PlayerId> oldView;
+    std::unordered_set<PlayerId> newView;
     
-    if (oldGx == newGx && oldGy == newGy)
-    {
-        return;
-    }
+    int32_t searchRange = static_cast<int32_t>(std::ceil(m_viewDistance / m_gridSize)) + 1;
     
-    std::unordered_set<PlayerId> oldNeighbors;
-    for (int32_t dx = -1; dx <= 1; ++dx)
+    for (int32_t dx = -searchRange; dx <= searchRange; ++dx)
     {
-        for (int32_t dy = -1; dy <= 1; ++dy)
+        for (int32_t dy = -searchRange; dy <= searchRange; ++dy)
         {
-            auto grid = GetGrid(oldGx + dx, oldGy + dy);
-            if (grid)
+            auto oldGrid = GetGrid(oldGx + dx, oldGy + dy);
+            if (oldGrid)
             {
-                for (PlayerId neighborId : grid->GetEntities())
+                for (PlayerId neighborId : oldGrid->GetEntities())
                 {
-                    if (neighborId != id)
+                    if (neighborId == id)
+                        continue;
+                    
+                    auto posIt = m_entityPositions.find(neighborId);
+                    if (posIt != m_entityPositions.end())
                     {
-                        oldNeighbors.insert(neighborId);
+                        if (IsInView(oldPos, posIt->second))
+                        {
+                            oldView.insert(neighborId);
+                        }
+                    }
+                }
+            }
+            
+            auto newGrid = GetGrid(newGx + dx, newGy + dy);
+            if (newGrid)
+            {
+                for (PlayerId neighborId : newGrid->GetEntities())
+                {
+                    if (neighborId == id)
+                        continue;
+                    
+                    auto posIt = m_entityPositions.find(neighborId);
+                    if (posIt != m_entityPositions.end())
+                    {
+                        if (IsInView(newPos, posIt->second))
+                        {
+                            newView.insert(neighborId);
+                        }
                     }
                 }
             }
         }
     }
     
-    auto oldGrid = GetGrid(oldGx, oldGy);
-    if (oldGrid)
+    if (oldGx != newGx || oldGy != newGy)
     {
-        oldGrid->RemoveEntity(id);
-        if (oldGrid->GetEntityCount() == 0)
+        auto oldGrid = GetGrid(oldGx, oldGy);
+        if (oldGrid)
         {
-            uint64_t key = PackGridCoord(oldGx, oldGy);
-            m_grids.erase(key);
-        }
-    }
-    
-    auto newGrid = GetOrCreateGrid(newGx, newGy);
-    newGrid->AddEntity(id);
-    m_entityGrids[id] = {newGx, newGy};
-    
-    std::unordered_set<PlayerId> newNeighbors;
-    for (int32_t dx = -1; dx <= 1; ++dx)
-    {
-        for (int32_t dy = -1; dy <= 1; ++dy)
-        {
-            auto grid = GetGrid(newGx + dx, newGy + dy);
-            if (grid)
+            oldGrid->RemoveEntity(id);
+            if (oldGrid->GetEntityCount() == 0)
             {
-                for (PlayerId neighborId : grid->GetEntities())
-                {
-                    if (neighborId != id)
-                    {
-                        newNeighbors.insert(neighborId);
-                    }
-                }
+                uint64_t key = PackGridCoord(oldGx, oldGy);
+                m_grids.erase(key);
             }
         }
+        
+        auto newGrid = GetOrCreateGrid(newGx, newGy);
+        newGrid->AddEntity(id);
+        m_entityGrids[id] = {newGx, newGy};
     }
     
-    for (PlayerId neighborId : newNeighbors)
+    m_entityPositions[id] = newPos;
+    
+    for (PlayerId neighborId : newView)
     {
-        if (oldNeighbors.count(neighborId) == 0)
+        if (oldView.count(neighborId) == 0)
         {
             outEnterView.push_back(neighborId);
         }
     }
     
-    for (PlayerId neighborId : oldNeighbors)
+    for (PlayerId neighborId : oldView)
     {
-        if (newNeighbors.count(neighborId) == 0)
+        if (newView.count(neighborId) == 0)
         {
             outLeaveView.push_back(neighborId);
         }
@@ -221,32 +287,22 @@ std::vector<PlayerId> AOIManager::GetNearbyPlayers(PlayerId id) const
 {
     std::lock_guard<std::mutex> lock(m_mutex);
     
-    auto it = m_entityGrids.find(id);
-    if (it == m_entityGrids.end())
+    auto gridIt = m_entityGrids.find(id);
+    auto posIt = m_entityPositions.find(id);
+    
+    if (gridIt == m_entityGrids.end() || posIt == m_entityPositions.end())
     {
         return {};
     }
     
-    int32_t gx = it->second.first;
-    int32_t gy = it->second.second;
+    std::unordered_set<PlayerId> resultSet;
+    GetPlayersInRangeInternal(posIt->second, m_viewDistance, resultSet, id);
     
     std::vector<PlayerId> result;
-    for (int32_t dx = -1; dx <= 1; ++dx)
+    result.reserve(resultSet.size());
+    for (PlayerId neighborId : resultSet)
     {
-        for (int32_t dy = -1; dy <= 1; ++dy)
-        {
-            auto grid = GetGrid(gx + dx, gy + dy);
-            if (grid)
-            {
-                for (PlayerId neighborId : grid->GetEntities())
-                {
-                    if (neighborId != id)
-                    {
-                        result.push_back(neighborId);
-                    }
-                }
-            }
-        }
+        result.push_back(neighborId);
     }
     
     return result;
@@ -256,37 +312,14 @@ std::vector<PlayerId> AOIManager::GetPlayersInRange(const Vector2& position, flo
 {
     std::lock_guard<std::mutex> lock(m_mutex);
     
-    float rangeSq = range * range;
-    int32_t minX, maxX, minY, maxY;
-    GetGridRange(position, range, minX, maxX, minY, maxY);
+    std::unordered_set<PlayerId> resultSet;
+    GetPlayersInRangeInternal(position, range, resultSet);
     
     std::vector<PlayerId> result;
-    
-    for (int32_t gx = minX; gx <= maxX; ++gx)
+    result.reserve(resultSet.size());
+    for (PlayerId id : resultSet)
     {
-        for (int32_t gy = minY; gy <= maxY; ++gy)
-        {
-            auto grid = GetGrid(gx, gy);
-            if (grid)
-            {
-                for (PlayerId id : grid->GetEntities())
-                {
-                    auto entityIt = m_entityGrids.find(id);
-                    if (entityIt != m_entityGrids.end())
-                    {
-                        Vector2 gridCenter(
-                            (entityIt->second.first + 0.5f) * m_gridSize,
-                            (entityIt->second.second + 0.5f) * m_gridSize
-                        );
-                        
-                        if (position.DistanceSquared(gridCenter) <= rangeSq)
-                        {
-                            result.push_back(id);
-                        }
-                    }
-                }
-            }
-        }
+        result.push_back(id);
     }
     
     return result;
@@ -328,4 +361,5 @@ void AOIManager::Clear()
     std::lock_guard<std::mutex> lock(m_mutex);
     m_grids.clear();
     m_entityGrids.clear();
+    m_entityPositions.clear();
 }
