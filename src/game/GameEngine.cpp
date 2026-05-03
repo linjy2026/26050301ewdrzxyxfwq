@@ -74,8 +74,8 @@ void GameEngine::GameLoop()
         m_lastTickTime = frameStart;
 
         ProcessNetworkMessages();
-        UpdatePlayerMovement(m_deltaTime);
-        UpdateSceneSync();
+        UpdatePlayerMovementAndSync(m_deltaTime);
+        ProcessPendingDamageEvents();
 
         auto& sessionManager = SessionManager::Instance();
         sessionManager.CheckTimeouts();
@@ -91,6 +91,8 @@ void GameEngine::GameLoop()
                 scene->Update(m_deltaTime);
             }
         }
+
+        FlushMessageQueue();
 
         ++m_currentTick;
 
@@ -270,18 +272,40 @@ void GameEngine::HandlePositionUpdate(std::shared_ptr<Session> session, Packet& 
         return;
     }
 
-    player->SetPosition(clampedPos);
-
     std::vector<PlayerId> enterView, leaveView;
     scene->OnPlayerMove(player->GetId(), oldPos, clampedPos, enterView, leaveView);
 
-    if (!enterView.empty() || !leaveView.empty())
+    std::unordered_set<PlayerId> enterSet(enterView.begin(), enterView.end());
+    std::unordered_set<PlayerId> leaveSet(leaveView.begin(), leaveView.end());
+
+    if (!leaveSet.empty())
     {
-        NotifyPlayerEnter(player, enterView);
-        NotifyPlayerLeave(player, leaveView);
+        NotifyPlayerLeave(player, leaveView, oldPos);
     }
 
-    SyncPositionToNeighbors(player);
+    if (!enterSet.empty())
+    {
+        NotifyPlayerEnter(player, enterView, clampedPos);
+    }
+
+    player->SetPosition(clampedPos);
+
+    std::unordered_set<PlayerId> remainingViewers;
+    auto allNearby = scene->GetNearbyPlayers(player->GetId());
+    for (PlayerId viewerId : allNearby)
+    {
+        if (enterSet.count(viewerId) == 0 && leaveSet.count(viewerId) == 0)
+        {
+            remainingViewers.insert(viewerId);
+        }
+    }
+
+    if (!remainingViewers.empty())
+    {
+        SyncPositionToViewers(player, remainingViewers, clampedPos);
+    }
+
+    player->ClearPositionDirty();
 }
 
 void GameEngine::HandleSkillCast(std::shared_ptr<Session> session, Packet& packet)
@@ -310,7 +334,7 @@ void GameEngine::HandleDisconnect(std::shared_ptr<Session> session, Packet& pack
     SessionManager::Instance().RemoveSession(session->GetId());
 }
 
-void GameEngine::UpdatePlayerMovement(float deltaTime)
+void GameEngine::UpdatePlayerMovementAndSync(float deltaTime)
 {
     auto sceneIds = SceneManager::Instance().GetAllSceneIds();
     
@@ -333,45 +357,49 @@ void GameEngine::UpdatePlayerMovement(float deltaTime)
                 
                 if (!scene->CheckCollision(newPos, player->GetRadius(), CollisionLayer::Obstacle))
                 {
-                    player->SetPosition(newPos);
-
                     std::vector<PlayerId> enterView, leaveView;
                     scene->OnPlayerMove(player->GetId(), oldPos, newPos, enterView, leaveView);
 
-                    if (!enterView.empty() || !leaveView.empty())
+                    std::unordered_set<PlayerId> enterSet(enterView.begin(), enterView.end());
+                    std::unordered_set<PlayerId> leaveSet(leaveView.begin(), leaveView.end());
+
+                    if (!leaveSet.empty())
                     {
-                        NotifyPlayerEnter(player, enterView);
-                        NotifyPlayerLeave(player, leaveView);
+                        NotifyPlayerLeave(player, leaveView, oldPos);
                     }
+
+                    if (!enterSet.empty())
+                    {
+                        NotifyPlayerEnter(player, enterView, newPos);
+                    }
+
+                    player->SetPosition(newPos);
+
+                    std::unordered_set<PlayerId> remainingViewers;
+                    auto allNearby = scene->GetNearbyPlayers(player->GetId());
+                    for (PlayerId viewerId : allNearby)
+                    {
+                        if (enterSet.count(viewerId) == 0 && leaveSet.count(viewerId) == 0)
+                        {
+                            remainingViewers.insert(viewerId);
+                        }
+                    }
+
+                    if (!remainingViewers.empty())
+                    {
+                        SyncPositionToViewers(player, remainingViewers, newPos);
+                    }
+
+                    player->ClearPositionDirty();
                 }
             }
         }
     }
 }
 
-void GameEngine::UpdateSceneSync()
-{
-    auto sceneIds = SceneManager::Instance().GetAllSceneIds();
-    
-    for (SceneId sceneId : sceneIds)
-    {
-        auto scene = SceneManager::Instance().GetScene(sceneId);
-        if (!scene)
-            continue;
-
-        auto players = scene->GetAllPlayers();
-        for (auto& player : players)
-        {
-            if (player->IsPositionDirty() && player->IsMoving())
-            {
-                SyncPositionToNeighbors(player);
-                player->ClearPositionDirty();
-            }
-        }
-    }
-}
-
-void GameEngine::NotifyPlayerEnter(std::shared_ptr<Player> player, const std::vector<PlayerId>& neighbors)
+void GameEngine::NotifyPlayerEnter(std::shared_ptr<Player> player, 
+                                      const std::vector<PlayerId>& neighbors,
+                                      const Vector2& currentPosition)
 {
     if (!player)
         return;
@@ -380,7 +408,7 @@ void GameEngine::NotifyPlayerEnter(std::shared_ptr<Player> player, const std::ve
     auto snapshot = player->GetSnapshot();
     enterPacket << snapshot.playerId 
                 << snapshot.name 
-                << snapshot.position 
+                << currentPosition 
                 << snapshot.direction 
                 << snapshot.moveSpeed 
                 << static_cast<uint8_t>(snapshot.state)
@@ -395,10 +423,25 @@ void GameEngine::NotifyPlayerEnter(std::shared_ptr<Player> player, const std::ve
     }
 }
 
-void GameEngine::NotifyPlayerLeave(std::shared_ptr<Player> player, const std::vector<PlayerId>& neighbors)
+void GameEngine::NotifyPlayerEnter(std::shared_ptr<Player> player, const std::vector<PlayerId>& neighbors)
+{
+    NotifyPlayerEnter(player, neighbors, player->GetPosition());
+}
+
+void GameEngine::NotifyPlayerLeave(std::shared_ptr<Player> player, 
+                                      const std::vector<PlayerId>& neighbors,
+                                      const Vector2& lastPosition)
 {
     if (!player)
         return;
+
+    Packet posPacket(PacketType::PositionUpdate);
+    posPacket << player->GetId() << lastPosition << player->GetDirection();
+    
+    for (PlayerId neighborId : neighbors)
+    {
+        SendToPlayer(neighborId, posPacket);
+    }
 
     Packet leavePacket(PacketType::PlayerLeave);
     leavePacket << player->GetId();
@@ -406,6 +449,27 @@ void GameEngine::NotifyPlayerLeave(std::shared_ptr<Player> player, const std::ve
     for (PlayerId neighborId : neighbors)
     {
         SendToPlayer(neighborId, leavePacket);
+    }
+}
+
+void GameEngine::NotifyPlayerLeave(std::shared_ptr<Player> player, const std::vector<PlayerId>& neighbors)
+{
+    NotifyPlayerLeave(player, neighbors, player->GetPosition());
+}
+
+void GameEngine::SyncPositionToViewers(std::shared_ptr<Player> player, 
+                                         const std::unordered_set<PlayerId>& viewers,
+                                         const Vector2& position)
+{
+    if (!player || viewers.empty())
+        return;
+
+    Packet posPacket(PacketType::PositionUpdate);
+    posPacket << player->GetId() << position << player->GetDirection();
+
+    for (PlayerId viewerId : viewers)
+    {
+        SendToPlayer(viewerId, posPacket);
     }
 }
 
@@ -418,14 +482,9 @@ void GameEngine::SyncPositionToNeighbors(std::shared_ptr<Player> player)
     if (!scene)
         return;
 
-    Packet posPacket(PacketType::PositionUpdate);
-    posPacket << player->GetId() << player->GetPosition() << player->GetDirection();
-
     auto neighbors = scene->GetNearbyPlayers(player->GetId());
-    for (PlayerId neighborId : neighbors)
-    {
-        SendToPlayer(neighborId, posPacket);
-    }
+    std::unordered_set<PlayerId> viewerSet(neighbors.begin(), neighbors.end());
+    SyncPositionToViewers(player, viewerSet, player->GetPosition());
 }
 
 void GameEngine::SyncPlayersInView(std::shared_ptr<Player> player)
@@ -483,11 +542,28 @@ void GameEngine::BroadcastToScene(SceneId sceneId, const Packet& packet,
 
 void GameEngine::SendToPlayer(PlayerId playerId, const Packet& packet)
 {
-    auto session = SessionManager::Instance().GetSessionByPlayerId(playerId);
-    if (session)
+    QueuedPacket queued;
+    queued.targetPlayerId = playerId;
+    queued.sequence = m_nextSendSequence++;
+    queued.packet = packet;
+    m_messageQueue.push_back(queued);
+}
+
+void GameEngine::FlushMessageQueue()
+{
+    if (m_messageQueue.empty())
+        return;
+
+    for (const auto& queued : m_messageQueue)
     {
-        UDPNetwork::Instance().SendTo(session, packet);
+        auto session = SessionManager::Instance().GetSessionByPlayerId(queued.targetPlayerId);
+        if (session)
+        {
+            UDPNetwork::Instance().SendTo(session, queued.packet);
+        }
     }
+
+    m_messageQueue.clear();
 }
 
 void GameEngine::OnPlayerLogin(std::shared_ptr<Session> session, PlayerId playerId, const std::string& playerName)
@@ -584,6 +660,78 @@ void GameEngine::OnPlayerPositionUpdate(PlayerId playerId, const Vector2& positi
 {
 }
 
+void GameEngine::QueueDamageEvent(const DamageEvent& event)
+{
+    m_pendingDamageEvents.push_back(event);
+}
+
+void GameEngine::ProcessPendingDamageEvents()
+{
+    if (m_pendingDamageEvents.empty())
+        return;
+
+    auto scene = SceneManager::Instance().GetScene(1);
+    if (!scene)
+    {
+        m_pendingDamageEvents.clear();
+        return;
+    }
+
+    std::sort(m_pendingDamageEvents.begin(), m_pendingDamageEvents.end(),
+        [](const DamageEvent& a, const DamageEvent& b)
+        {
+            if (a.eventTick != b.eventTick)
+                return a.eventTick < b.eventTick;
+            if (a.casterId != b.casterId)
+                return a.casterId < b.casterId;
+            return a.targetId < b.targetId;
+        });
+
+    std::unordered_map<PlayerId, std::vector<const DamageEvent*>> targetEvents;
+    for (const auto& event : m_pendingDamageEvents)
+    {
+        targetEvents[event.targetId].push_back(&event);
+    }
+
+    for (const auto& pair : targetEvents)
+    {
+        PlayerId targetId = pair.first;
+        auto targetPlayer = scene->GetPlayer(targetId);
+        if (!targetPlayer)
+            continue;
+
+        if (targetPlayer->GetState() == PlayerState::Dead)
+            continue;
+
+        float totalDamage = 0.0f;
+        for (const DamageEvent* event : pair.second)
+        {
+            float defense = targetPlayer->GetAttributes().GetCurrent(AttributeType::Defense);
+            float actualDamage = std::max(1.0f, event->damage - defense * 0.5f);
+            totalDamage += actualDamage;
+
+            LOG_INFO("Player ", event->casterId, " hits ", targetId, " for ", actualDamage, 
+                     " damage (critical: ", event->isCritical, ")");
+
+            Packet hitPacket(PacketType::SkillHit);
+            hitPacket << event->casterId << targetId << event->skillId 
+                       << actualDamage << static_cast<uint8_t>(event->isCritical ? 1 : 0);
+            BroadcastToScene(targetPlayer->GetSceneId(), hitPacket);
+        }
+
+        targetPlayer->GetAttributes().ModifyCurrentValue(AttributeType::CurrentHP, -totalDamage);
+
+        float currentHP = targetPlayer->GetAttributes().GetCurrent(AttributeType::CurrentHP);
+        if (currentHP <= 0.0f)
+        {
+            targetPlayer->SetState(PlayerState::Dead);
+            LOG_INFO("Player ", targetId, " died after taking ", totalDamage, " total damage");
+        }
+    }
+
+    m_pendingDamageEvents.clear();
+}
+
 void GameEngine::OnSkillCast(PlayerId playerId, SkillId skillId, const Vector2& targetPos, PlayerId targetId)
 {
     auto scene = SceneManager::Instance().GetScene(1);
@@ -672,6 +820,9 @@ void GameEngine::OnSkillCast(PlayerId playerId, SkillId skillId, const Vector2& 
         if (!targetPlayer)
             continue;
 
+        if (targetPlayer->GetState() == PlayerState::Dead)
+            continue;
+
         float distSq = casterPos.DistanceSquared(targetPlayer->GetPosition());
         if (distSq > skillRangeSq + AOI_EPSILON)
         {
@@ -679,24 +830,15 @@ void GameEngine::OnSkillCast(PlayerId playerId, SkillId skillId, const Vector2& 
             continue;
         }
 
-        float defense = targetPlayer->GetAttributes().GetCurrent(AttributeType::Defense);
-        float actualDamage = std::max(1.0f, finalDamage - defense * 0.5f);
+        DamageEvent event;
+        event.targetId = hitPlayerId;
+        event.casterId = playerId;
+        event.damage = finalDamage;
+        event.isCritical = isCritical;
+        event.skillId = skillId;
+        event.eventTick = m_currentTick;
         
-        targetPlayer->GetAttributes().ModifyCurrentValue(AttributeType::CurrentHP, -actualDamage);
-
-        LOG_INFO("Player ", playerId, " hits ", hitPlayerId, " for ", actualDamage, 
-                 " damage (critical: ", isCritical, ")");
-
-        Packet hitPacket(PacketType::SkillHit);
-        hitPacket << playerId << hitPlayerId << skillId << actualDamage << static_cast<uint8_t>(isCritical ? 1 : 0);
-        BroadcastToScene(player->GetSceneId(), hitPacket);
-
-        float currentHP = targetPlayer->GetAttributes().GetCurrent(AttributeType::CurrentHP);
-        if (currentHP <= 0.0f)
-        {
-            targetPlayer->SetState(PlayerState::Dead);
-            LOG_INFO("Player ", hitPlayerId, " died");
-        }
+        QueueDamageEvent(event);
     }
 }
 

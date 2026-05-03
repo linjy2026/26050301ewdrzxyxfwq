@@ -167,38 +167,48 @@ void Player::AddBuff(std::shared_ptr<Buff> buff)
     if (it != m_activeBuffs.end())
     {
         auto existingBuff = it->second;
-        BuffStackType stackType = existingBuff->GetStackType();
         
-        switch (stackType)
+        if (existingBuff->IsExpired())
         {
-        case BuffStackType::None:
-            LOG_DEBUG("Buff ", buffId, " already exists, stack type is None - ignoring");
-            return;
-            
-        case BuffStackType::Refresh:
-            LOG_DEBUG("Buff ", buffId, " already exists, refreshing duration");
-            existingBuff->Refresh();
-            return;
-            
-        case BuffStackType::Stack:
-            LOG_DEBUG("Buff ", buffId, " already exists, stacking");
-            if (existingBuff->GetCurrentStacks() < existingBuff->GetMaxStacks())
-            {
-                existingBuff->OnRemove(shared_from_this());
-                existingBuff->Stack();
-                existingBuff->OnApply(shared_from_this());
-            }
-            else
-            {
-                existingBuff->Refresh();
-            }
-            return;
-            
-        case BuffStackType::Replace:
-            LOG_DEBUG("Buff ", buffId, " already exists, replacing");
+            LOG_DEBUG("Buff ", buffId, " is expired, replacing with new one");
             existingBuff->OnRemove(shared_from_this());
             m_activeBuffs.erase(it);
-            break;
+        }
+        else
+        {
+            BuffStackType stackType = existingBuff->GetStackType();
+            
+            switch (stackType)
+            {
+            case BuffStackType::None:
+                LOG_DEBUG("Buff ", buffId, " already exists, stack type is None - ignoring");
+                return;
+                
+            case BuffStackType::Refresh:
+                LOG_DEBUG("Buff ", buffId, " already exists, refreshing duration");
+                existingBuff->Refresh();
+                return;
+                
+            case BuffStackType::Stack:
+                LOG_DEBUG("Buff ", buffId, " already exists, stacking");
+                if (existingBuff->GetCurrentStacks() < existingBuff->GetMaxStacks())
+                {
+                    existingBuff->OnRemove(shared_from_this());
+                    existingBuff->Stack();
+                    existingBuff->OnApply(shared_from_this());
+                }
+                else
+                {
+                    existingBuff->Refresh();
+                }
+                return;
+                
+            case BuffStackType::Replace:
+                LOG_DEBUG("Buff ", buffId, " already exists, replacing");
+                existingBuff->OnRemove(shared_from_this());
+                m_activeBuffs.erase(it);
+                break;
+            }
         }
     }
     

@@ -1544,6 +1544,7 @@ CMakeFiles/MMOServer.dir/src/game/Buff.cpp.obj: D:/AICodingAgent/26050301ewdrzxy
   D:/AICodingAgent/26050301ewdrzxyxfwq/include/game/Buff.hpp \
   D:/AICodingAgent/26050301ewdrzxyxfwq/include/game/GameEngine.hpp \
   D:/AICodingAgent/26050301ewdrzxyxfwq/include/game/Player.hpp \
+  D:/AICodingAgent/26050301ewdrzxyxfwq/include/game/Skill.hpp \
   D:/AICodingAgent/26050301ewdrzxyxfwq/include/network/Packet.hpp \
   D:/AICodingAgent/26050301ewdrzxyxfwq/include/network/Session.hpp \
   D:/MySoftware/MSYS2/ucrt64/include/_bsd_types.h \
@@ -1643,10 +1644,13 @@ CMakeFiles/MMOServer.dir/src/game/Buff.cpp.obj: D:/AICodingAgent/26050301ewdrzxy
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/stl_iterator.h \
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/stl_iterator_base_funcs.h \
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/stl_iterator_base_types.h \
+  D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/stl_map.h \
+  D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/stl_multimap.h \
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/stl_pair.h \
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/stl_queue.h \
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/stl_raw_storage_iter.h \
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/stl_tempbuf.h \
+  D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/stl_tree.h \
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/stl_uninitialized.h \
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/stl_vector.h \
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/streambuf.tcc \
@@ -1700,6 +1704,7 @@ CMakeFiles/MMOServer.dir/src/game/Buff.cpp.obj: D:/AICodingAgent/26050301ewdrzxy
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/istream \
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/limits \
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/locale \
+  D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/map \
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/memory \
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/mutex \
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/new \
@@ -2159,10 +2164,13 @@ CMakeFiles/MMOServer.dir/src/game/GameEngine.cpp.obj: D:/AICodingAgent/26050301e
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/stl_iterator.h \
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/stl_iterator_base_funcs.h \
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/stl_iterator_base_types.h \
+  D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/stl_map.h \
+  D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/stl_multimap.h \
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/stl_pair.h \
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/stl_queue.h \
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/stl_raw_storage_iter.h \
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/stl_tempbuf.h \
+  D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/stl_tree.h \
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/stl_uninitialized.h \
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/stl_vector.h \
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/streambuf.tcc \
@@ -2216,6 +2224,7 @@ CMakeFiles/MMOServer.dir/src/game/GameEngine.cpp.obj: D:/AICodingAgent/26050301e
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/istream \
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/limits \
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/locale \
+  D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/map \
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/memory \
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/mutex \
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/new \
@@ -3122,10 +3131,13 @@ CMakeFiles/MMOServer.dir/src/game/Skill.cpp.obj: D:/AICodingAgent/26050301ewdrzx
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/stl_iterator.h \
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/stl_iterator_base_funcs.h \
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/stl_iterator_base_types.h \
+  D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/stl_map.h \
+  D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/stl_multimap.h \
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/stl_pair.h \
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/stl_queue.h \
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/stl_raw_storage_iter.h \
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/stl_tempbuf.h \
+  D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/stl_tree.h \
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/stl_uninitialized.h \
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/stl_vector.h \
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/streambuf.tcc \
@@ -3179,6 +3191,7 @@ CMakeFiles/MMOServer.dir/src/game/Skill.cpp.obj: D:/AICodingAgent/26050301ewdrzx
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/istream \
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/limits \
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/locale \
+  D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/map \
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/memory \
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/mutex \
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/new \
@@ -3650,10 +3663,13 @@ CMakeFiles/MMOServer.dir/src/main.cpp.obj: D:/AICodingAgent/26050301ewdrzxyxfwq/
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/stl_iterator.h \
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/stl_iterator_base_funcs.h \
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/stl_iterator_base_types.h \
+  D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/stl_map.h \
+  D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/stl_multimap.h \
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/stl_pair.h \
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/stl_queue.h \
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/stl_raw_storage_iter.h \
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/stl_tempbuf.h \
+  D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/stl_tree.h \
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/stl_uninitialized.h \
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/stl_vector.h \
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/streambuf.tcc \
@@ -3708,6 +3724,7 @@ CMakeFiles/MMOServer.dir/src/main.cpp.obj: D:/AICodingAgent/26050301ewdrzxyxfwq/
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/istream \
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/limits \
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/locale \
+  D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/map \
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/memory \
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/mutex \
   D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/new \
@@ -6579,6 +6596,14 @@ D:/AICodingAgent/26050301ewdrzxyxfwq/include/game/Buff.hpp:
 D:/AICodingAgent/26050301ewdrzxyxfwq/include/game/GameEngine.hpp:
 
 D:/AICodingAgent/26050301ewdrzxyxfwq/include/game/Player.hpp:
+
+D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/stl_map.h:
+
+D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/stl_multimap.h:
+
+D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/bits/stl_tree.h:
+
+D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/map:
 
 D:/AICodingAgent/26050301ewdrzxyxfwq/src/game/GameEngine.cpp:
 

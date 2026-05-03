@@ -85,6 +85,7 @@ void Buff::OnRemove(std::shared_ptr<Player> target)
 void Buff::Refresh()
 {
     m_remainingTime = m_config.duration;
+    m_expired = false;
 }
 
 void Buff::Stack()
@@ -93,6 +94,7 @@ void Buff::Stack()
     {
         m_currentStacks = std::min(m_currentStacks + 1, m_config.maxStacks);
         m_remainingTime = m_config.duration;
+        m_expired = false;
     }
 }
 
