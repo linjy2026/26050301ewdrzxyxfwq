@@ -1,4 +1,5 @@
 #include "game/Scene.hpp"
+#include "game/AOI.hpp"
 #include "common/Logger.hpp"
 #include <cmath>
 
@@ -107,13 +108,18 @@ bool Scene::CheckCollision(const Vector2& position, float radius, CollisionLayer
 {
     std::lock_guard<std::mutex> lock(m_obstacleMutex);
     
+    float radiusWithEpsilon = radius + AOI_EPSILON;
+    
     for (const auto& pair : m_obstacles)
     {
         const Obstacle& obstacle = pair.second;
         if (obstacle.layer & layer)
         {
-            float distance = position.Distance(obstacle.position);
-            if (distance < radius + obstacle.radius)
+            float distSq = position.DistanceSquared(obstacle.position);
+            float combinedRadius = radiusWithEpsilon + obstacle.radius;
+            float combinedRadiusSq = combinedRadius * combinedRadius;
+            
+            if (distSq <= combinedRadiusSq + AOI_EPSILON)
             {
                 return true;
             }
@@ -131,7 +137,7 @@ bool Scene::CheckLineOfSight(const Vector2& from, const Vector2& to,
     Vector2 direction = to - from;
     float distance = direction.Length();
     
-    if (distance < 0.001f)
+    if (distance <= AOI_EPSILON)
         return true;
     
     direction = direction.Normalized();
@@ -141,7 +147,7 @@ bool Scene::CheckLineOfSight(const Vector2& from, const Vector2& to,
     
     for (int i = 0; i <= steps; ++i)
     {
-        float t = i * stepSize / distance;
+        float t = static_cast<float>(i) * stepSize / distance;
         t = std::min(1.0f, std::max(0.0f, t));
         Vector2 pos = from + direction * (t * distance);
         
@@ -151,7 +157,9 @@ bool Scene::CheckLineOfSight(const Vector2& from, const Vector2& to,
             if (obstacle.layer & layer)
             {
                 float distSq = pos.DistanceSquared(obstacle.position);
-                if (distSq < obstacle.radius * obstacle.radius)
+                float radiusSq = obstacle.radius * obstacle.radius;
+                
+                if (distSq <= radiusSq + AOI_EPSILON)
                 {
                     return false;
                 }

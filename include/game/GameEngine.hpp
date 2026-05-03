@@ -43,6 +43,8 @@ public:
     void OnSkillCast(PlayerId playerId, SkillId skillId, const Vector2& targetPos, PlayerId targetId);
     void OnBuffApply(PlayerId targetId, BuffId buffId, PlayerId casterId);
 
+    void CleanupDisconnectedPlayers();
+
 private:
     GameEngine() = default;
     ~GameEngine() { Shutdown(); }

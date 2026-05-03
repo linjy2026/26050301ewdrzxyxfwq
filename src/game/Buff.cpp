@@ -160,33 +160,50 @@ BuffManager& BuffManager::Instance()
     return instance;
 }
 
-void BuffManager::RegisterBuff(std::shared_ptr<Buff> buff)
+void BuffManager::RegisterBuffTemplate(std::shared_ptr<Buff> buff)
 {
     if (!buff)
         return;
 
     std::lock_guard<std::mutex> lock(m_mutex);
-    m_buffs[buff->GetId()] = buff;
+    m_buffTemplates[buff->GetId()] = buff;
 }
 
-void BuffManager::UnregisterBuff(BuffId buffId)
+void BuffManager::UnregisterBuffTemplate(BuffId buffId)
 {
     std::lock_guard<std::mutex> lock(m_mutex);
-    m_buffs.erase(buffId);
+    m_buffTemplates.erase(buffId);
 }
 
-std::shared_ptr<Buff> BuffManager::GetBuff(BuffId buffId)
+std::shared_ptr<Buff> BuffManager::GetBuffTemplate(BuffId buffId)
 {
     std::lock_guard<std::mutex> lock(m_mutex);
-    auto it = m_buffs.find(buffId);
-    return (it != m_buffs.end()) ? it->second : nullptr;
+    auto it = m_buffTemplates.find(buffId);
+    return (it != m_buffTemplates.end()) ? it->second : nullptr;
 }
 
-std::shared_ptr<Buff> BuffManager::CreateBuff(const BuffConfig& config)
+std::shared_ptr<Buff> BuffManager::CreateBuffTemplate(const BuffConfig& config)
 {
     auto buff = std::make_shared<Buff>(config);
-    RegisterBuff(buff);
+    RegisterBuffTemplate(buff);
     return buff;
+}
+
+std::shared_ptr<Buff> BuffManager::CloneBuff(BuffId buffId)
+{
+    auto templateBuff = GetBuffTemplate(buffId);
+    if (!templateBuff)
+        return nullptr;
+    
+    BuffConfig config;
+    config.id = templateBuff->GetId();
+    config.name = templateBuff->GetName();
+    config.type = templateBuff->GetType();
+    config.stackType = templateBuff->GetStackType();
+    config.duration = templateBuff->GetTotalDuration();
+    config.maxStacks = templateBuff->GetMaxStacks();
+    
+    return std::make_shared<Buff>(config);
 }
 
 void BuffManager::InitializeDefaultBuffs()
@@ -202,7 +219,7 @@ void BuffManager::InitializeDefaultBuffs()
     config.value = 20.0f;
     config.targetAttribute = AttributeType::Attack;
     config.modifierType = ModifierType::Flat;
-    CreateBuff(config);
+    CreateBuffTemplate(config);
 
     config.id = 2;
     config.name = "DefenseBuff";
@@ -213,7 +230,7 @@ void BuffManager::InitializeDefaultBuffs()
     config.value = 10.0f;
     config.targetAttribute = AttributeType::Defense;
     config.modifierType = ModifierType::Flat;
-    CreateBuff(config);
+    CreateBuffTemplate(config);
 
     config.id = 3;
     config.name = "SpeedBuff";
@@ -224,7 +241,7 @@ void BuffManager::InitializeDefaultBuffs()
     config.value = 0.5f;
     config.targetAttribute = AttributeType::Speed;
     config.modifierType = ModifierType::Percent;
-    CreateBuff(config);
+    CreateBuffTemplate(config);
 
     config.id = 4;
     config.name = "Poison";
@@ -234,7 +251,7 @@ void BuffManager::InitializeDefaultBuffs()
     config.maxStacks = 5;
     config.value = 5.0f;
     config.tickInterval = 2.0f;
-    CreateBuff(config);
+    CreateBuffTemplate(config);
 
     config.id = 5;
     config.name = "Regeneration";
@@ -244,7 +261,7 @@ void BuffManager::InitializeDefaultBuffs()
     config.maxStacks = 1;
     config.value = 10.0f;
     config.tickInterval = 2.0f;
-    CreateBuff(config);
+    CreateBuffTemplate(config);
 
     LOG_INFO("Default buffs initialized");
 }

@@ -8,10 +8,150 @@ Player::Player(PlayerId id)
     m_direction = Vector2(0, 1);
 }
 
+SceneId Player::GetSceneId() const
+{
+    std::lock_guard<std::recursive_mutex> lock(m_mutex);
+    return m_sceneId;
+}
+
+void Player::SetSceneId(SceneId id)
+{
+    std::lock_guard<std::recursive_mutex> lock(m_mutex);
+    m_sceneId = id;
+}
+
+const std::string& Player::GetName() const
+{
+    std::lock_guard<std::recursive_mutex> lock(m_mutex);
+    return m_name;
+}
+
+void Player::SetName(const std::string& name)
+{
+    std::lock_guard<std::recursive_mutex> lock(m_mutex);
+    m_name = name;
+}
+
+Vector2 Player::GetPosition() const
+{
+    std::lock_guard<std::recursive_mutex> lock(m_mutex);
+    return m_position;
+}
+
+void Player::SetPosition(const Vector2& pos)
+{
+    std::lock_guard<std::recursive_mutex> lock(m_mutex);
+    m_position = pos;
+    m_positionDirty = true;
+}
+
+Vector2 Player::GetDirection() const
+{
+    std::lock_guard<std::recursive_mutex> lock(m_mutex);
+    return m_direction;
+}
+
+void Player::SetDirection(const Vector2& dir)
+{
+    std::lock_guard<std::recursive_mutex> lock(m_mutex);
+    m_direction = dir.Normalized();
+}
+
 float Player::GetMoveSpeed() const
 {
+    std::lock_guard<std::recursive_mutex> lock(m_mutex);
     float speedBonus = m_attributes.GetCurrent(AttributeType::Speed);
     return m_moveSpeed * (speedBonus / DEFAULT_MOVE_SPEED);
+}
+
+void Player::SetMoveSpeed(float speed)
+{
+    std::lock_guard<std::recursive_mutex> lock(m_mutex);
+    m_moveSpeed = speed;
+}
+
+PlayerState Player::GetState() const
+{
+    std::lock_guard<std::recursive_mutex> lock(m_mutex);
+    return m_state;
+}
+
+void Player::SetState(PlayerState state)
+{
+    std::lock_guard<std::recursive_mutex> lock(m_mutex);
+    m_state = state;
+}
+
+bool Player::IsMoving() const
+{
+    std::lock_guard<std::recursive_mutex> lock(m_mutex);
+    return m_isMoving;
+}
+
+void Player::SetMoving(bool moving)
+{
+    std::lock_guard<std::recursive_mutex> lock(m_mutex);
+    m_isMoving = moving;
+}
+
+float Player::GetRadius() const
+{
+    std::lock_guard<std::recursive_mutex> lock(m_mutex);
+    return m_radius;
+}
+
+void Player::SetRadius(float radius)
+{
+    std::lock_guard<std::recursive_mutex> lock(m_mutex);
+    m_radius = radius;
+}
+
+CollisionLayer Player::GetCollisionLayer() const
+{
+    std::lock_guard<std::recursive_mutex> lock(m_mutex);
+    return m_collisionLayer;
+}
+
+void Player::SetCollisionLayer(CollisionLayer layer)
+{
+    std::lock_guard<std::recursive_mutex> lock(m_mutex);
+    m_collisionLayer = layer;
+}
+
+bool Player::IsPositionDirty() const
+{
+    std::lock_guard<std::recursive_mutex> lock(m_mutex);
+    return m_positionDirty;
+}
+
+void Player::ClearPositionDirty()
+{
+    std::lock_guard<std::recursive_mutex> lock(m_mutex);
+    m_positionDirty = false;
+}
+
+SessionId Player::GetSessionId() const
+{
+    std::lock_guard<std::recursive_mutex> lock(m_mutex);
+    return m_sessionId;
+}
+
+void Player::SetSessionId(SessionId id)
+{
+    std::lock_guard<std::recursive_mutex> lock(m_mutex);
+    m_sessionId = id;
+}
+
+uint64_t Player::GetLastMoveTick() const
+{
+    std::lock_guard<std::recursive_mutex> lock(m_mutex);
+    return m_lastMoveTick;
+}
+
+void Player::SetLastMoveTick(uint64_t tick)
+{
+    std::lock_guard<std::recursive_mutex> lock(m_mutex);
+    m_lastMoveTick = tick;
 }
 
 void Player::AddBuff(std::shared_ptr<Buff> buff)
@@ -19,62 +159,113 @@ void Player::AddBuff(std::shared_ptr<Buff> buff)
     if (!buff)
         return;
 
-    std::lock_guard<std::mutex> lock(m_buffMutex);
+    std::lock_guard<std::recursive_mutex> lock(m_mutex);
     
     BuffId buffId = buff->GetId();
-    if (m_buffIds.count(buffId) > 0)
+    auto it = m_activeBuffs.find(buffId);
+    
+    if (it != m_activeBuffs.end())
     {
-        LOG_WARN("Buff ", buffId, " already exists on player ", m_id);
-        return;
+        auto existingBuff = it->second;
+        BuffStackType stackType = existingBuff->GetStackType();
+        
+        switch (stackType)
+        {
+        case BuffStackType::None:
+            LOG_DEBUG("Buff ", buffId, " already exists, stack type is None - ignoring");
+            return;
+            
+        case BuffStackType::Refresh:
+            LOG_DEBUG("Buff ", buffId, " already exists, refreshing duration");
+            existingBuff->Refresh();
+            return;
+            
+        case BuffStackType::Stack:
+            LOG_DEBUG("Buff ", buffId, " already exists, stacking");
+            if (existingBuff->GetCurrentStacks() < existingBuff->GetMaxStacks())
+            {
+                existingBuff->OnRemove(shared_from_this());
+                existingBuff->Stack();
+                existingBuff->OnApply(shared_from_this());
+            }
+            else
+            {
+                existingBuff->Refresh();
+            }
+            return;
+            
+        case BuffStackType::Replace:
+            LOG_DEBUG("Buff ", buffId, " already exists, replacing");
+            existingBuff->OnRemove(shared_from_this());
+            m_activeBuffs.erase(it);
+            break;
+        }
     }
-
-    m_buffIds.insert(buffId);
+    
+    LOG_INFO("Adding new buff ", buffId, " to player ", m_id);
+    m_activeBuffs[buffId] = buff;
     buff->OnApply(shared_from_this());
 }
 
 void Player::RemoveBuff(BuffId buffId)
 {
-    std::lock_guard<std::mutex> lock(m_buffMutex);
+    std::lock_guard<std::recursive_mutex> lock(m_mutex);
     
-    auto it = m_buffIds.find(buffId);
-    if (it != m_buffIds.end())
+    auto it = m_activeBuffs.find(buffId);
+    if (it != m_activeBuffs.end())
     {
-        m_buffIds.erase(it);
+        it->second->OnRemove(shared_from_this());
+        m_activeBuffs.erase(it);
     }
 }
 
 bool Player::HasBuff(BuffId buffId) const
 {
-    std::lock_guard<std::mutex> lock(m_buffMutex);
-    return m_buffIds.count(buffId) > 0;
+    std::lock_guard<std::recursive_mutex> lock(m_mutex);
+    return m_activeBuffs.count(buffId) > 0;
+}
+
+int32_t Player::GetBuffStacks(BuffId buffId) const
+{
+    std::lock_guard<std::recursive_mutex> lock(m_mutex);
+    auto it = m_activeBuffs.find(buffId);
+    if (it != m_activeBuffs.end())
+    {
+        return it->second->GetCurrentStacks();
+    }
+    return 0;
+}
+
+float Player::GetBuffRemainingTime(BuffId buffId) const
+{
+    std::lock_guard<std::recursive_mutex> lock(m_mutex);
+    auto it = m_activeBuffs.find(buffId);
+    if (it != m_activeBuffs.end())
+    {
+        return it->second->GetRemainingTime();
+    }
+    return 0.0f;
 }
 
 void Player::UpdateBuffs(float deltaTime)
 {
-    std::lock_guard<std::mutex> lock(m_buffMutex);
+    std::lock_guard<std::recursive_mutex> lock(m_mutex);
     
-    for (auto it = m_buffIds.begin(); it != m_buffIds.end();)
+    for (auto it = m_activeBuffs.begin(); it != m_activeBuffs.end();)
     {
-        BuffId buffId = *it;
-        auto buff = BuffManager::Instance().GetBuff(buffId);
+        auto buff = it->second;
         
-        if (buff)
+        buff->OnUpdate(shared_from_this(), deltaTime);
+        
+        if (buff->IsExpired())
         {
-            buff->OnUpdate(shared_from_this(), deltaTime);
-            
-            if (buff->IsExpired())
-            {
-                buff->OnRemove(shared_from_this());
-                it = m_buffIds.erase(it);
-                continue;
-            }
+            buff->OnRemove(shared_from_this());
+            it = m_activeBuffs.erase(it);
         }
         else
         {
-            it = m_buffIds.erase(it);
-            continue;
+            ++it;
         }
-        ++it;
     }
 }
 
@@ -82,13 +273,12 @@ std::vector<std::shared_ptr<Buff>> Player::GetActiveBuffs() const
 {
     std::vector<std::shared_ptr<Buff>> buffs;
     
-    std::lock_guard<std::mutex> lock(m_buffMutex);
-    for (BuffId buffId : m_buffIds)
+    std::lock_guard<std::recursive_mutex> lock(m_mutex);
+    for (const auto& pair : m_activeBuffs)
     {
-        auto buff = BuffManager::Instance().GetBuff(buffId);
-        if (buff)
+        if (pair.second)
         {
-            buffs.push_back(buff);
+            buffs.push_back(pair.second);
         }
     }
     
@@ -97,6 +287,8 @@ std::vector<std::shared_ptr<Buff>> Player::GetActiveBuffs() const
 
 PlayerSnapshot Player::GetSnapshot() const
 {
+    std::lock_guard<std::recursive_mutex> lock(m_mutex);
+    
     PlayerSnapshot snapshot;
     snapshot.playerId = m_id;
     snapshot.name = m_name;
@@ -116,6 +308,8 @@ void Player::UpdateFromSnapshot(const PlayerSnapshot& snapshot)
     if (snapshot.playerId != m_id)
         return;
 
+    std::lock_guard<std::recursive_mutex> lock(m_mutex);
+    
     m_name = snapshot.name;
     m_position = snapshot.position;
     m_direction = snapshot.direction;

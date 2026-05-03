@@ -21,7 +21,7 @@ AttributeComponent::AttributeComponent()
 
 void AttributeComponent::SetBase(AttributeType type, float value)
 {
-    std::lock_guard<std::mutex> lock(m_mutex);
+    std::lock_guard<std::recursive_mutex> lock(m_mutex);
     m_baseValues[type] = value;
     m_dirty = true;
     Recalculate(type);
@@ -29,14 +29,14 @@ void AttributeComponent::SetBase(AttributeType type, float value)
 
 float AttributeComponent::GetBase(AttributeType type) const
 {
-    std::lock_guard<std::mutex> lock(m_mutex);
+    std::lock_guard<std::recursive_mutex> lock(m_mutex);
     auto it = m_baseValues.find(type);
     return (it != m_baseValues.end()) ? it->second : 0.0f;
 }
 
 float AttributeComponent::GetCurrent(AttributeType type) const
 {
-    std::lock_guard<std::mutex> lock(m_mutex);
+    std::lock_guard<std::recursive_mutex> lock(m_mutex);
     
     if (type == AttributeType::CurrentHP || type == AttributeType::CurrentMP)
     {
@@ -51,7 +51,7 @@ float AttributeComponent::GetCurrent(AttributeType type) const
 
 float AttributeComponent::GetCurrentWithoutModifiers(AttributeType type) const
 {
-    std::lock_guard<std::mutex> lock(m_mutex);
+    std::lock_guard<std::recursive_mutex> lock(m_mutex);
     
     if (type == AttributeType::CurrentHP || type == AttributeType::CurrentMP)
     {
@@ -97,7 +97,7 @@ void AttributeComponent::Recalculate(AttributeType type) const
 
 void AttributeComponent::AddModifier(const AttributeModifier& modifier)
 {
-    std::lock_guard<std::mutex> lock(m_mutex);
+    std::lock_guard<std::recursive_mutex> lock(m_mutex);
     
     if (m_modifierToAttribute.count(modifier.id) > 0)
     {
@@ -113,7 +113,7 @@ void AttributeComponent::AddModifier(const AttributeModifier& modifier)
 
 void AttributeComponent::RemoveModifier(uint64_t modifierId)
 {
-    std::lock_guard<std::mutex> lock(m_mutex);
+    std::lock_guard<std::recursive_mutex> lock(m_mutex);
     
     auto it = m_modifierToAttribute.find(modifierId);
     if (it == m_modifierToAttribute.end())
@@ -138,7 +138,7 @@ void AttributeComponent::RemoveModifier(uint64_t modifierId)
 
 void AttributeComponent::RemoveAllModifiers()
 {
-    std::lock_guard<std::mutex> lock(m_mutex);
+    std::lock_guard<std::recursive_mutex> lock(m_mutex);
     m_modifiers.clear();
     m_modifierToAttribute.clear();
     m_calculatedValues = m_baseValues;
@@ -147,13 +147,13 @@ void AttributeComponent::RemoveAllModifiers()
 
 bool AttributeComponent::HasModifier(uint64_t modifierId) const
 {
-    std::lock_guard<std::mutex> lock(m_mutex);
+    std::lock_guard<std::recursive_mutex> lock(m_mutex);
     return m_modifierToAttribute.count(modifierId) > 0;
 }
 
 void AttributeComponent::SetCurrentValue(AttributeType type, float value)
 {
-    std::lock_guard<std::mutex> lock(m_mutex);
+    std::lock_guard<std::recursive_mutex> lock(m_mutex);
     
     if (type == AttributeType::CurrentHP)
     {
@@ -171,7 +171,7 @@ void AttributeComponent::SetCurrentValue(AttributeType type, float value)
 
 void AttributeComponent::ModifyCurrentValue(AttributeType type, float delta)
 {
-    std::lock_guard<std::mutex> lock(m_mutex);
+    std::lock_guard<std::recursive_mutex> lock(m_mutex);
     
     if (type == AttributeType::CurrentHP)
     {

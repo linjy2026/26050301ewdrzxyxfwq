@@ -1,5 +1,6 @@
 #include "game/GameEngine.hpp"
 #include "game/Scene.hpp"
+#include "game/AOI.hpp"
 #include "game/Player.hpp"
 #include "game/Skill.hpp"
 #include "game/Buff.hpp"
@@ -78,6 +79,8 @@ void GameEngine::GameLoop()
 
         auto& sessionManager = SessionManager::Instance();
         sessionManager.CheckTimeouts();
+        
+        CleanupDisconnectedPlayers();
 
         auto sceneIds = SceneManager::Instance().GetAllSceneIds();
         for (SceneId sceneId : sceneIds)
@@ -520,6 +523,55 @@ void GameEngine::OnPlayerLogout(PlayerId playerId)
     LOG_INFO("Player ", playerId, " logged out");
 }
 
+void GameEngine::CleanupDisconnectedPlayers()
+{
+    auto& sessionManager = SessionManager::Instance();
+    auto sceneIds = SceneManager::Instance().GetAllSceneIds();
+    
+    std::vector<PlayerId> playersToRemove;
+    
+    for (SceneId sceneId : sceneIds)
+    {
+        auto scene = SceneManager::Instance().GetScene(sceneId);
+        if (!scene)
+            continue;
+        
+        auto players = scene->GetAllPlayers();
+        for (auto& player : players)
+        {
+            PlayerId playerId = player->GetId();
+            auto session = sessionManager.GetSessionByPlayerId(playerId);
+            
+            if (!session)
+            {
+                playersToRemove.push_back(playerId);
+                continue;
+            }
+            
+            SessionState state = session->GetState();
+            if (state == SessionState::Reconnecting || state == SessionState::Disconnected)
+            {
+                if (state == SessionState::Disconnected || session->IsReconnectWindowExpired())
+                {
+                    playersToRemove.push_back(playerId);
+                }
+            }
+        }
+    }
+    
+    for (PlayerId playerId : playersToRemove)
+    {
+        LOG_INFO("Cleaning up disconnected player: ", playerId);
+        OnPlayerLogout(playerId);
+        
+        auto session = sessionManager.GetSessionByPlayerId(playerId);
+        if (session)
+        {
+            sessionManager.RemoveSession(session->GetId());
+        }
+    }
+}
+
 void GameEngine::OnPlayerMoveStart(PlayerId playerId, const Vector2& direction)
 {
 }
@@ -566,14 +618,49 @@ void GameEngine::OnSkillCast(PlayerId playerId, SkillId skillId, const Vector2& 
     bool isCritical = (static_cast<float>(rand()) / RAND_MAX) < criticalChance;
     float finalDamage = isCritical ? baseDamage * criticalMultiplier : baseDamage;
 
+    Vector2 casterPos = player->GetPosition();
+    float skillRange = skill->GetRange();
+    float skillRangeSq = skillRange * skillRange;
+
     std::vector<PlayerId> targets;
+    
     if (targetId != INVALID_PLAYER_ID)
     {
-        targets.push_back(targetId);
+        auto targetPlayer = scene->GetPlayer(targetId);
+        if (targetPlayer)
+        {
+            float distSq = casterPos.DistanceSquared(targetPlayer->GetPosition());
+            if (distSq <= skillRangeSq + AOI_EPSILON)
+            {
+                targets.push_back(targetId);
+            }
+        }
     }
     else
     {
-        targets = scene->GetPlayersInRange(targetPos, 5.0f);
+        float distToTargetSq = casterPos.DistanceSquared(targetPos);
+        if (distToTargetSq > skillRangeSq + AOI_EPSILON)
+        {
+            LOG_DEBUG("Target position out of skill range");
+            return;
+        }
+        
+        auto nearbyPlayers = scene->GetPlayersInRange(targetPos, 5.0f);
+        for (PlayerId nearbyId : nearbyPlayers)
+        {
+            if (nearbyId == playerId)
+                continue;
+                
+            auto targetPlayer = scene->GetPlayer(nearbyId);
+            if (targetPlayer)
+            {
+                float distSq = casterPos.DistanceSquared(targetPlayer->GetPosition());
+                if (distSq <= skillRangeSq + AOI_EPSILON)
+                {
+                    targets.push_back(nearbyId);
+                }
+            }
+        }
     }
 
     for (PlayerId hitPlayerId : targets)
@@ -585,9 +672,12 @@ void GameEngine::OnSkillCast(PlayerId playerId, SkillId skillId, const Vector2& 
         if (!targetPlayer)
             continue;
 
-        float distance = player->GetPosition().Distance(targetPlayer->GetPosition());
-        if (distance > skill->GetRange())
+        float distSq = casterPos.DistanceSquared(targetPlayer->GetPosition());
+        if (distSq > skillRangeSq + AOI_EPSILON)
+        {
+            LOG_DEBUG("Target ", hitPlayerId, " moved out of range during skill cast");
             continue;
+        }
 
         float defense = targetPlayer->GetAttributes().GetCurrent(AttributeType::Defense);
         float actualDamage = std::max(1.0f, finalDamage - defense * 0.5f);

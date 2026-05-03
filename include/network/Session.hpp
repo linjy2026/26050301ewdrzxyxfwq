@@ -57,9 +57,11 @@ public:
 
     bool AddressEquals(const sockaddr_in& other) const;
 
-    uint64_t GetSequence() const { return m_sequence; }
-    void SetSequence(uint64_t seq) { m_sequence = seq; }
-    void IncrementSequence() { ++m_sequence; }
+    uint64_t GetLastClientSequence() const { return m_lastClientSequence; }
+    bool ValidateClientSequence(uint64_t seq);
+    void UpdateLastClientSequence(uint64_t seq);
+
+    uint64_t GetNextServerSequence();
 
 private:
     SessionId m_id;
@@ -67,7 +69,8 @@ private:
     PlayerId m_playerId = INVALID_PLAYER_ID;
     std::shared_ptr<Player> m_player;
     SessionState m_state = SessionState::New;
-    uint64_t m_sequence = 0;
+    uint64_t m_lastClientSequence = 0;
+    uint64_t m_nextServerSequence = 1;
 
     std::chrono::steady_clock::time_point m_lastHeartbeat;
     std::chrono::steady_clock::time_point m_lastActive;

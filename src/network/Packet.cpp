@@ -49,6 +49,8 @@ void Packet::Clear()
     m_buffer.clear();
     m_readPos = 0;
     m_type = PacketType::None;
+    m_clientSequence = 0;
+    m_serverSequence = 0;
 }
 
 void Packet::Reserve(size_t size)
@@ -62,6 +64,8 @@ std::vector<uint8_t> Packet::Serialize() const
     header.packetSize = static_cast<uint32_t>(sizeof(PacketHeader) + m_buffer.size());
     header.packetType = static_cast<uint16_t>(m_type);
     header.checksum = CalculateChecksum();
+    header.clientSequence = m_clientSequence;
+    header.serverSequence = m_serverSequence;
 
     std::vector<uint8_t> result;
     result.reserve(header.packetSize);
@@ -97,6 +101,8 @@ std::vector<Packet> Packet::DeserializeStream(const uint8_t* data, size_t size, 
 
         Packet packet(packetData, dataSize);
         packet.SetType(static_cast<PacketType>(header->packetType));
+        packet.SetClientSequence(header->clientSequence);
+        packet.SetServerSequence(header->serverSequence);
 
         if (!packet.VerifyChecksum())
         {

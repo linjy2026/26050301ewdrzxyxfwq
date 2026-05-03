@@ -11,6 +11,8 @@ struct PacketHeader
     uint32_t packetSize;
     uint16_t packetType;
     uint16_t checksum;
+    uint64_t clientSequence;
+    uint64_t serverSequence;
 };
 #pragma pack(pop)
 
@@ -23,6 +25,12 @@ public:
 
     void SetType(PacketType type) { m_type = type; }
     PacketType GetType() const { return m_type; }
+
+    void SetClientSequence(uint64_t seq) { m_clientSequence = seq; }
+    uint64_t GetClientSequence() const { return m_clientSequence; }
+
+    void SetServerSequence(uint64_t seq) { m_serverSequence = seq; }
+    uint64_t GetServerSequence() const { return m_serverSequence; }
     
     size_t GetSize() const { return m_buffer.size(); }
     const uint8_t* GetData() const { return m_buffer.data(); }
@@ -93,6 +101,8 @@ public:
 
 private:
     PacketType m_type = PacketType::None;
+    uint64_t m_clientSequence = 0;
+    uint64_t m_serverSequence = 0;
     std::vector<uint8_t> m_buffer;
     size_t m_readPos = 0;
 };
