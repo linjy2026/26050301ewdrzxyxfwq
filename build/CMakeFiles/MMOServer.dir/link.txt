@@ -1,0 +1,3 @@
+D:\MySoftware\CMake\bin\cmake.exe -E rm -f CMakeFiles\MMOServer.dir/objects.a
+D:\MySoftware\MSYS2\ucrt64\bin\ar.exe qc CMakeFiles\MMOServer.dir/objects.a @CMakeFiles\MMOServer.dir\objects1.rsp
+D:\MySoftware\MSYS2\ucrt64\bin\c++.exe -O3 -DNDEBUG -Wl,--whole-archive CMakeFiles\MMOServer.dir/objects.a -Wl,--no-whole-archive -o MMOServer.exe -Wl,--out-implib,libMMOServer.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\MMOServer.dir\linkLibs.rsp

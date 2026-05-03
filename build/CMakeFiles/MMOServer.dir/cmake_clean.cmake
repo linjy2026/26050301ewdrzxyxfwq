@@ -1,0 +1,43 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/MMOServer.dir/src/common/Config.cpp.obj"
+  "CMakeFiles/MMOServer.dir/src/common/Config.cpp.obj.d"
+  "CMakeFiles/MMOServer.dir/src/common/Logger.cpp.obj"
+  "CMakeFiles/MMOServer.dir/src/common/Logger.cpp.obj.d"
+  "CMakeFiles/MMOServer.dir/src/core/MessageQueue.cpp.obj"
+  "CMakeFiles/MMOServer.dir/src/core/MessageQueue.cpp.obj.d"
+  "CMakeFiles/MMOServer.dir/src/core/ThreadPool.cpp.obj"
+  "CMakeFiles/MMOServer.dir/src/core/ThreadPool.cpp.obj.d"
+  "CMakeFiles/MMOServer.dir/src/game/AOI.cpp.obj"
+  "CMakeFiles/MMOServer.dir/src/game/AOI.cpp.obj.d"
+  "CMakeFiles/MMOServer.dir/src/game/Attribute.cpp.obj"
+  "CMakeFiles/MMOServer.dir/src/game/Attribute.cpp.obj.d"
+  "CMakeFiles/MMOServer.dir/src/game/Buff.cpp.obj"
+  "CMakeFiles/MMOServer.dir/src/game/Buff.cpp.obj.d"
+  "CMakeFiles/MMOServer.dir/src/game/GameEngine.cpp.obj"
+  "CMakeFiles/MMOServer.dir/src/game/GameEngine.cpp.obj.d"
+  "CMakeFiles/MMOServer.dir/src/game/Player.cpp.obj"
+  "CMakeFiles/MMOServer.dir/src/game/Player.cpp.obj.d"
+  "CMakeFiles/MMOServer.dir/src/game/Scene.cpp.obj"
+  "CMakeFiles/MMOServer.dir/src/game/Scene.cpp.obj.d"
+  "CMakeFiles/MMOServer.dir/src/game/Skill.cpp.obj"
+  "CMakeFiles/MMOServer.dir/src/game/Skill.cpp.obj.d"
+  "CMakeFiles/MMOServer.dir/src/main.cpp.obj"
+  "CMakeFiles/MMOServer.dir/src/main.cpp.obj.d"
+  "CMakeFiles/MMOServer.dir/src/network/Packet.cpp.obj"
+  "CMakeFiles/MMOServer.dir/src/network/Packet.cpp.obj.d"
+  "CMakeFiles/MMOServer.dir/src/network/SessionManager.cpp.obj"
+  "CMakeFiles/MMOServer.dir/src/network/SessionManager.cpp.obj.d"
+  "CMakeFiles/MMOServer.dir/src/network/UDPNetwork.cpp.obj"
+  "CMakeFiles/MMOServer.dir/src/network/UDPNetwork.cpp.obj.d"
+  "CMakeFiles/MMOServer.dir/src/storage/FileStorage.cpp.obj"
+  "CMakeFiles/MMOServer.dir/src/storage/FileStorage.cpp.obj.d"
+  "MMOServer.exe"
+  "MMOServer.exe.manifest"
+  "MMOServer.pdb"
+  "libMMOServer.dll.a"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/MMOServer.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

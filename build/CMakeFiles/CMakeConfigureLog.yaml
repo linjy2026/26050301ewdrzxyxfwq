@@ -1,0 +1,2549 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "D:/MySoftware/CMake/share/cmake-4.1/Modules/CMakeDetermineSystem.cmake:212 (message)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      The system is: Windows - 10.0.19045 - AMD64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "D:/MySoftware/CMake/share/cmake-4.1/Modules/CMakeMinGWFindMake.cmake:5 (find_program)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_MAKE_PROGRAM"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "mingw32-make.exe"
+    candidate_directories:
+      - "C:/Users/50791/.trae-cn/tools/trae-gopls/current/"
+      - "C:/Users/50791/.trae-cn/sdks/workspaces/8a2d9077/versions/node/current/"
+      - "C:/Users/50791/.trae-cn/sdks/versions/node/current/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "D:/MySoftware/Python3139/Scripts/"
+      - "D:/MySoftware/Python3139/"
+      - "D:/MySoftware/VScode/MicrosoftVSCode/bin/"
+      - "D:/MySoftware/CMake/bin/"
+      - "D:/MySoftware/Git/cmd/"
+      - "D:/CMDer/"
+      - "D:/MySoftware/MSYS2/ucrt64/bin/"
+      - "D:/MySoftware/TortoiseSVN/bin/"
+      - "D:/Redis8.4.0/"
+      - "D:/hiredis/"
+      - "D:/MySoftware/Node.js/"
+      - "C:/Users/50791/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/50791/AppData/Local/Programs/Ollama/"
+      - "D:/MySoftware/PyCharm/2025.2.4/bin/"
+      - "D:/MySoftware/VScode/Microsoft VS Code/bin/"
+      - "D:/AICodingAgent/26050301ewdrzxyxfwq/build/%DevEco Studio%/"
+      - "C:/Users/50791/AppData/Roaming/npm/"
+      - "/REGISTRY-NOTFOUND/bin/"
+      - "c:/MinGW/bin/"
+      - "/MinGW/bin/"
+      - "/REGISTRY-NOTFOUND/MinGW/bin/"
+    searched_directories:
+      - "C:/Users/50791/.trae-cn/tools/trae-gopls/current/mingw32-make.exe.com"
+      - "C:/Users/50791/.trae-cn/tools/trae-gopls/current/mingw32-make.exe"
+      - "C:/Users/50791/.trae-cn/sdks/workspaces/8a2d9077/versions/node/current/mingw32-make.exe.com"
+      - "C:/Users/50791/.trae-cn/sdks/workspaces/8a2d9077/versions/node/current/mingw32-make.exe"
+      - "C:/Users/50791/.trae-cn/sdks/versions/node/current/mingw32-make.exe.com"
+      - "C:/Users/50791/.trae-cn/sdks/versions/node/current/mingw32-make.exe"
+      - "C:/Windows/System32/mingw32-make.exe.com"
+      - "C:/Windows/System32/mingw32-make.exe"
+      - "C:/Windows/mingw32-make.exe.com"
+      - "C:/Windows/mingw32-make.exe"
+      - "C:/Windows/System32/wbem/mingw32-make.exe.com"
+      - "C:/Windows/System32/wbem/mingw32-make.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mingw32-make.exe.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mingw32-make.exe"
+      - "C:/Windows/System32/OpenSSH/mingw32-make.exe.com"
+      - "C:/Windows/System32/OpenSSH/mingw32-make.exe"
+      - "D:/MySoftware/Python3139/Scripts/mingw32-make.exe.com"
+      - "D:/MySoftware/Python3139/Scripts/mingw32-make.exe"
+      - "D:/MySoftware/Python3139/mingw32-make.exe.com"
+      - "D:/MySoftware/Python3139/mingw32-make.exe"
+      - "D:/MySoftware/VScode/MicrosoftVSCode/bin/mingw32-make.exe.com"
+      - "D:/MySoftware/VScode/MicrosoftVSCode/bin/mingw32-make.exe"
+      - "D:/MySoftware/CMake/bin/mingw32-make.exe.com"
+      - "D:/MySoftware/CMake/bin/mingw32-make.exe"
+      - "D:/MySoftware/Git/cmd/mingw32-make.exe.com"
+      - "D:/MySoftware/Git/cmd/mingw32-make.exe"
+      - "D:/CMDer/mingw32-make.exe.com"
+      - "D:/CMDer/mingw32-make.exe"
+      - "D:/MySoftware/MSYS2/ucrt64/bin/mingw32-make.exe.com"
+    found: "D:/MySoftware/MSYS2/ucrt64/bin/mingw32-make.exe"
+    search_context:
+      ENV{PATH}:
+        - "c:\\\\Users\\\\50791\\\\.trae-cn\\\\tools\\\\trae-gopls\\\\current"
+        - "c:\\\\Users\\\\50791\\\\.trae-cn\\\\sdks\\\\workspaces\\\\8a2d9077\\\\versions\\\\node\\\\current"
+        - "c:\\\\Users\\\\50791\\\\.trae-cn\\\\sdks\\\\versions\\\\node\\\\current"
+        - "c:\\Users\\50791\\.trae-cn\\tools\\trae-gopls\\current"
+        - "c:\\Users\\50791\\.trae-cn\\sdks\\workspaces\\8a2d9077\\versions\\node\\current"
+        - "c:\\Users\\50791\\.trae-cn\\sdks\\versions\\node\\current"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "D:\\MySoftware\\Python3139\\Scripts\\"
+        - "D:\\MySoftware\\Python3139\\"
+        - "D:\\MySoftware\\VScode\\MicrosoftVSCode\\bin"
+        - "D:\\MySoftware\\CMake\\bin"
+        - "D:\\MySoftware\\Git\\cmd"
+        - "D:\\CMDer"
+        - "D:\\MySoftware\\MSYS2\\ucrt64\\bin"
+        - "D:\\MySoftware\\TortoiseSVN\\bin"
+        - "D:\\Redis8.4.0"
+        - "D:\\hiredis"
+        - "D:\\MySoftware\\Node.js\\"
+        - "C:\\Users\\50791\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\50791\\AppData\\Local\\Programs\\Ollama"
+        - "D:\\MySoftware\\PyCharm\\2025.2.4\\bin"
+        - "D:\\MySoftware\\VScode\\Microsoft VS Code\\bin"
+        - "%DevEco Studio%"
+        - "C:\\Users\\50791\\AppData\\Roaming\\npm"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "D:/MySoftware/CMake/share/cmake-4.1/Modules/CMakeDetermineCompiler.cmake:63 (find_program)"
+      - "D:/MySoftware/CMake/share/cmake-4.1/Modules/CMakeDetermineCXXCompiler.cmake:69 (_cmake_find_compiler)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER"
+    description: "CXX compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: false
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "c++"
+      - "g++"
+      - "cl"
+      - "bcc"
+      - "icx"
+      - "clang++"
+    candidate_directories:
+      - "C:/Users/50791/.trae-cn/tools/trae-gopls/current/"
+      - "C:/Users/50791/.trae-cn/sdks/workspaces/8a2d9077/versions/node/current/"
+      - "C:/Users/50791/.trae-cn/sdks/versions/node/current/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "D:/MySoftware/Python3139/Scripts/"
+      - "D:/MySoftware/Python3139/"
+      - "D:/MySoftware/VScode/MicrosoftVSCode/bin/"
+      - "D:/MySoftware/CMake/bin/"
+      - "D:/MySoftware/Git/cmd/"
+      - "D:/CMDer/"
+      - "D:/MySoftware/MSYS2/ucrt64/bin/"
+      - "D:/MySoftware/TortoiseSVN/bin/"
+      - "D:/Redis8.4.0/"
+      - "D:/hiredis/"
+      - "D:/MySoftware/Node.js/"
+      - "C:/Users/50791/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/50791/AppData/Local/Programs/Ollama/"
+      - "D:/MySoftware/PyCharm/2025.2.4/bin/"
+      - "D:/MySoftware/VScode/Microsoft VS Code/bin/"
+      - "D:/AICodingAgent/26050301ewdrzxyxfwq/build/%DevEco Studio%/"
+      - "C:/Users/50791/AppData/Roaming/npm/"
+    searched_directories:
+      - "C:/Users/50791/.trae-cn/tools/trae-gopls/current/c++.com"
+      - "C:/Users/50791/.trae-cn/tools/trae-gopls/current/c++.exe"
+      - "C:/Users/50791/.trae-cn/tools/trae-gopls/current/c++"
+      - "C:/Users/50791/.trae-cn/tools/trae-gopls/current/g++.com"
+      - "C:/Users/50791/.trae-cn/tools/trae-gopls/current/g++.exe"
+      - "C:/Users/50791/.trae-cn/tools/trae-gopls/current/g++"
+      - "C:/Users/50791/.trae-cn/tools/trae-gopls/current/cl.com"
+      - "C:/Users/50791/.trae-cn/tools/trae-gopls/current/cl.exe"
+      - "C:/Users/50791/.trae-cn/tools/trae-gopls/current/cl"
+      - "C:/Users/50791/.trae-cn/tools/trae-gopls/current/bcc.com"
+      - "C:/Users/50791/.trae-cn/tools/trae-gopls/current/bcc.exe"
+      - "C:/Users/50791/.trae-cn/tools/trae-gopls/current/bcc"
+      - "C:/Users/50791/.trae-cn/tools/trae-gopls/current/icx.com"
+      - "C:/Users/50791/.trae-cn/tools/trae-gopls/current/icx.exe"
+      - "C:/Users/50791/.trae-cn/tools/trae-gopls/current/icx"
+      - "C:/Users/50791/.trae-cn/tools/trae-gopls/current/clang++.com"
+      - "C:/Users/50791/.trae-cn/tools/trae-gopls/current/clang++.exe"
+      - "C:/Users/50791/.trae-cn/tools/trae-gopls/current/clang++"
+      - "C:/Users/50791/.trae-cn/sdks/workspaces/8a2d9077/versions/node/current/c++.com"
+      - "C:/Users/50791/.trae-cn/sdks/workspaces/8a2d9077/versions/node/current/c++.exe"
+      - "C:/Users/50791/.trae-cn/sdks/workspaces/8a2d9077/versions/node/current/c++"
+      - "C:/Users/50791/.trae-cn/sdks/workspaces/8a2d9077/versions/node/current/g++.com"
+      - "C:/Users/50791/.trae-cn/sdks/workspaces/8a2d9077/versions/node/current/g++.exe"
+      - "C:/Users/50791/.trae-cn/sdks/workspaces/8a2d9077/versions/node/current/g++"
+      - "C:/Users/50791/.trae-cn/sdks/workspaces/8a2d9077/versions/node/current/cl.com"
+      - "C:/Users/50791/.trae-cn/sdks/workspaces/8a2d9077/versions/node/current/cl.exe"
+      - "C:/Users/50791/.trae-cn/sdks/workspaces/8a2d9077/versions/node/current/cl"
+      - "C:/Users/50791/.trae-cn/sdks/workspaces/8a2d9077/versions/node/current/bcc.com"
+      - "C:/Users/50791/.trae-cn/sdks/workspaces/8a2d9077/versions/node/current/bcc.exe"
+      - "C:/Users/50791/.trae-cn/sdks/workspaces/8a2d9077/versions/node/current/bcc"
+      - "C:/Users/50791/.trae-cn/sdks/workspaces/8a2d9077/versions/node/current/icx.com"
+      - "C:/Users/50791/.trae-cn/sdks/workspaces/8a2d9077/versions/node/current/icx.exe"
+      - "C:/Users/50791/.trae-cn/sdks/workspaces/8a2d9077/versions/node/current/icx"
+      - "C:/Users/50791/.trae-cn/sdks/workspaces/8a2d9077/versions/node/current/clang++.com"
+      - "C:/Users/50791/.trae-cn/sdks/workspaces/8a2d9077/versions/node/current/clang++.exe"
+      - "C:/Users/50791/.trae-cn/sdks/workspaces/8a2d9077/versions/node/current/clang++"
+      - "C:/Users/50791/.trae-cn/sdks/versions/node/current/c++.com"
+      - "C:/Users/50791/.trae-cn/sdks/versions/node/current/c++.exe"
+      - "C:/Users/50791/.trae-cn/sdks/versions/node/current/c++"
+      - "C:/Users/50791/.trae-cn/sdks/versions/node/current/g++.com"
+      - "C:/Users/50791/.trae-cn/sdks/versions/node/current/g++.exe"
+      - "C:/Users/50791/.trae-cn/sdks/versions/node/current/g++"
+      - "C:/Users/50791/.trae-cn/sdks/versions/node/current/cl.com"
+      - "C:/Users/50791/.trae-cn/sdks/versions/node/current/cl.exe"
+      - "C:/Users/50791/.trae-cn/sdks/versions/node/current/cl"
+      - "C:/Users/50791/.trae-cn/sdks/versions/node/current/bcc.com"
+      - "C:/Users/50791/.trae-cn/sdks/versions/node/current/bcc.exe"
+      - "C:/Users/50791/.trae-cn/sdks/versions/node/current/bcc"
+      - "C:/Users/50791/.trae-cn/sdks/versions/node/current/icx.com"
+      - "C:/Users/50791/.trae-cn/sdks/versions/node/current/icx.exe"
+      - "C:/Users/50791/.trae-cn/sdks/versions/node/current/icx"
+      - "C:/Users/50791/.trae-cn/sdks/versions/node/current/clang++.com"
+      - "C:/Users/50791/.trae-cn/sdks/versions/node/current/clang++.exe"
+      - "C:/Users/50791/.trae-cn/sdks/versions/node/current/clang++"
+      - "C:/Windows/System32/c++.com"
+      - "C:/Windows/System32/c++.exe"
+      - "C:/Windows/System32/c++"
+      - "C:/Windows/System32/g++.com"
+      - "C:/Windows/System32/g++.exe"
+      - "C:/Windows/System32/g++"
+      - "C:/Windows/System32/cl.com"
+      - "C:/Windows/System32/cl.exe"
+      - "C:/Windows/System32/cl"
+      - "C:/Windows/System32/bcc.com"
+      - "C:/Windows/System32/bcc.exe"
+      - "C:/Windows/System32/bcc"
+      - "C:/Windows/System32/icx.com"
+      - "C:/Windows/System32/icx.exe"
+      - "C:/Windows/System32/icx"
+      - "C:/Windows/System32/clang++.com"
+      - "C:/Windows/System32/clang++.exe"
+      - "C:/Windows/System32/clang++"
+      - "C:/Windows/c++.com"
+      - "C:/Windows/c++.exe"
+      - "C:/Windows/c++"
+      - "C:/Windows/g++.com"
+      - "C:/Windows/g++.exe"
+      - "C:/Windows/g++"
+      - "C:/Windows/cl.com"
+      - "C:/Windows/cl.exe"
+      - "C:/Windows/cl"
+      - "C:/Windows/bcc.com"
+      - "C:/Windows/bcc.exe"
+      - "C:/Windows/bcc"
+      - "C:/Windows/icx.com"
+      - "C:/Windows/icx.exe"
+      - "C:/Windows/icx"
+      - "C:/Windows/clang++.com"
+      - "C:/Windows/clang++.exe"
+      - "C:/Windows/clang++"
+      - "C:/Windows/System32/wbem/c++.com"
+      - "C:/Windows/System32/wbem/c++.exe"
+      - "C:/Windows/System32/wbem/c++"
+      - "C:/Windows/System32/wbem/g++.com"
+      - "C:/Windows/System32/wbem/g++.exe"
+      - "C:/Windows/System32/wbem/g++"
+      - "C:/Windows/System32/wbem/cl.com"
+      - "C:/Windows/System32/wbem/cl.exe"
+      - "C:/Windows/System32/wbem/cl"
+      - "C:/Windows/System32/wbem/bcc.com"
+      - "C:/Windows/System32/wbem/bcc.exe"
+      - "C:/Windows/System32/wbem/bcc"
+      - "C:/Windows/System32/wbem/icx.com"
+      - "C:/Windows/System32/wbem/icx.exe"
+      - "C:/Windows/System32/wbem/icx"
+      - "C:/Windows/System32/wbem/clang++.com"
+      - "C:/Windows/System32/wbem/clang++.exe"
+      - "C:/Windows/System32/wbem/clang++"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/c++.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/c++.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/c++"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/g++.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/g++.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/g++"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/cl.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/cl.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/cl"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/bcc.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/bcc.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/bcc"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/icx.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/icx.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/icx"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/clang++.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/clang++.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/clang++"
+      - "C:/Windows/System32/OpenSSH/c++.com"
+      - "C:/Windows/System32/OpenSSH/c++.exe"
+      - "C:/Windows/System32/OpenSSH/c++"
+      - "C:/Windows/System32/OpenSSH/g++.com"
+      - "C:/Windows/System32/OpenSSH/g++.exe"
+      - "C:/Windows/System32/OpenSSH/g++"
+      - "C:/Windows/System32/OpenSSH/cl.com"
+      - "C:/Windows/System32/OpenSSH/cl.exe"
+      - "C:/Windows/System32/OpenSSH/cl"
+      - "C:/Windows/System32/OpenSSH/bcc.com"
+      - "C:/Windows/System32/OpenSSH/bcc.exe"
+      - "C:/Windows/System32/OpenSSH/bcc"
+      - "C:/Windows/System32/OpenSSH/icx.com"
+      - "C:/Windows/System32/OpenSSH/icx.exe"
+      - "C:/Windows/System32/OpenSSH/icx"
+      - "C:/Windows/System32/OpenSSH/clang++.com"
+      - "C:/Windows/System32/OpenSSH/clang++.exe"
+      - "C:/Windows/System32/OpenSSH/clang++"
+      - "D:/MySoftware/Python3139/Scripts/c++.com"
+      - "D:/MySoftware/Python3139/Scripts/c++.exe"
+      - "D:/MySoftware/Python3139/Scripts/c++"
+      - "D:/MySoftware/Python3139/Scripts/g++.com"
+      - "D:/MySoftware/Python3139/Scripts/g++.exe"
+      - "D:/MySoftware/Python3139/Scripts/g++"
+      - "D:/MySoftware/Python3139/Scripts/cl.com"
+      - "D:/MySoftware/Python3139/Scripts/cl.exe"
+      - "D:/MySoftware/Python3139/Scripts/cl"
+      - "D:/MySoftware/Python3139/Scripts/bcc.com"
+      - "D:/MySoftware/Python3139/Scripts/bcc.exe"
+      - "D:/MySoftware/Python3139/Scripts/bcc"
+      - "D:/MySoftware/Python3139/Scripts/icx.com"
+      - "D:/MySoftware/Python3139/Scripts/icx.exe"
+      - "D:/MySoftware/Python3139/Scripts/icx"
+      - "D:/MySoftware/Python3139/Scripts/clang++.com"
+      - "D:/MySoftware/Python3139/Scripts/clang++.exe"
+      - "D:/MySoftware/Python3139/Scripts/clang++"
+      - "D:/MySoftware/Python3139/c++.com"
+      - "D:/MySoftware/Python3139/c++.exe"
+      - "D:/MySoftware/Python3139/c++"
+      - "D:/MySoftware/Python3139/g++.com"
+      - "D:/MySoftware/Python3139/g++.exe"
+      - "D:/MySoftware/Python3139/g++"
+      - "D:/MySoftware/Python3139/cl.com"
+      - "D:/MySoftware/Python3139/cl.exe"
+      - "D:/MySoftware/Python3139/cl"
+      - "D:/MySoftware/Python3139/bcc.com"
+      - "D:/MySoftware/Python3139/bcc.exe"
+      - "D:/MySoftware/Python3139/bcc"
+      - "D:/MySoftware/Python3139/icx.com"
+      - "D:/MySoftware/Python3139/icx.exe"
+      - "D:/MySoftware/Python3139/icx"
+      - "D:/MySoftware/Python3139/clang++.com"
+      - "D:/MySoftware/Python3139/clang++.exe"
+      - "D:/MySoftware/Python3139/clang++"
+      - "D:/MySoftware/VScode/MicrosoftVSCode/bin/c++.com"
+      - "D:/MySoftware/VScode/MicrosoftVSCode/bin/c++.exe"
+      - "D:/MySoftware/VScode/MicrosoftVSCode/bin/c++"
+      - "D:/MySoftware/VScode/MicrosoftVSCode/bin/g++.com"
+      - "D:/MySoftware/VScode/MicrosoftVSCode/bin/g++.exe"
+      - "D:/MySoftware/VScode/MicrosoftVSCode/bin/g++"
+      - "D:/MySoftware/VScode/MicrosoftVSCode/bin/cl.com"
+      - "D:/MySoftware/VScode/MicrosoftVSCode/bin/cl.exe"
+      - "D:/MySoftware/VScode/MicrosoftVSCode/bin/cl"
+      - "D:/MySoftware/VScode/MicrosoftVSCode/bin/bcc.com"
+      - "D:/MySoftware/VScode/MicrosoftVSCode/bin/bcc.exe"
+      - "D:/MySoftware/VScode/MicrosoftVSCode/bin/bcc"
+      - "D:/MySoftware/VScode/MicrosoftVSCode/bin/icx.com"
+      - "D:/MySoftware/VScode/MicrosoftVSCode/bin/icx.exe"
+      - "D:/MySoftware/VScode/MicrosoftVSCode/bin/icx"
+      - "D:/MySoftware/VScode/MicrosoftVSCode/bin/clang++.com"
+      - "D:/MySoftware/VScode/MicrosoftVSCode/bin/clang++.exe"
+      - "D:/MySoftware/VScode/MicrosoftVSCode/bin/clang++"
+      - "D:/MySoftware/CMake/bin/c++.com"
+      - "D:/MySoftware/CMake/bin/c++.exe"
+      - "D:/MySoftware/CMake/bin/c++"
+      - "D:/MySoftware/CMake/bin/g++.com"
+      - "D:/MySoftware/CMake/bin/g++.exe"
+      - "D:/MySoftware/CMake/bin/g++"
+      - "D:/MySoftware/CMake/bin/cl.com"
+      - "D:/MySoftware/CMake/bin/cl.exe"
+      - "D:/MySoftware/CMake/bin/cl"
+      - "D:/MySoftware/CMake/bin/bcc.com"
+      - "D:/MySoftware/CMake/bin/bcc.exe"
+      - "D:/MySoftware/CMake/bin/bcc"
+      - "D:/MySoftware/CMake/bin/icx.com"
+      - "D:/MySoftware/CMake/bin/icx.exe"
+      - "D:/MySoftware/CMake/bin/icx"
+      - "D:/MySoftware/CMake/bin/clang++.com"
+      - "D:/MySoftware/CMake/bin/clang++.exe"
+      - "D:/MySoftware/CMake/bin/clang++"
+      - "D:/MySoftware/Git/cmd/c++.com"
+      - "D:/MySoftware/Git/cmd/c++.exe"
+      - "D:/MySoftware/Git/cmd/c++"
+      - "D:/MySoftware/Git/cmd/g++.com"
+      - "D:/MySoftware/Git/cmd/g++.exe"
+      - "D:/MySoftware/Git/cmd/g++"
+      - "D:/MySoftware/Git/cmd/cl.com"
+      - "D:/MySoftware/Git/cmd/cl.exe"
+      - "D:/MySoftware/Git/cmd/cl"
+      - "D:/MySoftware/Git/cmd/bcc.com"
+      - "D:/MySoftware/Git/cmd/bcc.exe"
+      - "D:/MySoftware/Git/cmd/bcc"
+      - "D:/MySoftware/Git/cmd/icx.com"
+      - "D:/MySoftware/Git/cmd/icx.exe"
+      - "D:/MySoftware/Git/cmd/icx"
+      - "D:/MySoftware/Git/cmd/clang++.com"
+      - "D:/MySoftware/Git/cmd/clang++.exe"
+      - "D:/MySoftware/Git/cmd/clang++"
+      - "D:/CMDer/c++.com"
+      - "D:/CMDer/c++.exe"
+      - "D:/CMDer/c++"
+      - "D:/CMDer/g++.com"
+      - "D:/CMDer/g++.exe"
+      - "D:/CMDer/g++"
+      - "D:/CMDer/cl.com"
+      - "D:/CMDer/cl.exe"
+      - "D:/CMDer/cl"
+      - "D:/CMDer/bcc.com"
+      - "D:/CMDer/bcc.exe"
+      - "D:/CMDer/bcc"
+      - "D:/CMDer/icx.com"
+      - "D:/CMDer/icx.exe"
+      - "D:/CMDer/icx"
+      - "D:/CMDer/clang++.com"
+      - "D:/CMDer/clang++.exe"
+      - "D:/CMDer/clang++"
+      - "D:/MySoftware/MSYS2/ucrt64/bin/c++.com"
+    found: "D:/MySoftware/MSYS2/ucrt64/bin/c++.exe"
+    search_context:
+      ENV{PATH}:
+        - "c:\\\\Users\\\\50791\\\\.trae-cn\\\\tools\\\\trae-gopls\\\\current"
+        - "c:\\\\Users\\\\50791\\\\.trae-cn\\\\sdks\\\\workspaces\\\\8a2d9077\\\\versions\\\\node\\\\current"
+        - "c:\\\\Users\\\\50791\\\\.trae-cn\\\\sdks\\\\versions\\\\node\\\\current"
+        - "c:\\Users\\50791\\.trae-cn\\tools\\trae-gopls\\current"
+        - "c:\\Users\\50791\\.trae-cn\\sdks\\workspaces\\8a2d9077\\versions\\node\\current"
+        - "c:\\Users\\50791\\.trae-cn\\sdks\\versions\\node\\current"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "D:\\MySoftware\\Python3139\\Scripts\\"
+        - "D:\\MySoftware\\Python3139\\"
+        - "D:\\MySoftware\\VScode\\MicrosoftVSCode\\bin"
+        - "D:\\MySoftware\\CMake\\bin"
+        - "D:\\MySoftware\\Git\\cmd"
+        - "D:\\CMDer"
+        - "D:\\MySoftware\\MSYS2\\ucrt64\\bin"
+        - "D:\\MySoftware\\TortoiseSVN\\bin"
+        - "D:\\Redis8.4.0"
+        - "D:\\hiredis"
+        - "D:\\MySoftware\\Node.js\\"
+        - "C:\\Users\\50791\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\50791\\AppData\\Local\\Programs\\Ollama"
+        - "D:\\MySoftware\\PyCharm\\2025.2.4\\bin"
+        - "D:\\MySoftware\\VScode\\Microsoft VS Code\\bin"
+        - "%DevEco Studio%"
+        - "C:\\Users\\50791\\AppData\\Roaming\\npm"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "D:/MySoftware/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:462 (find_file)"
+      - "D:/MySoftware/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:500 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "D:/MySoftware/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "D:/MySoftware/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "D:/MySoftware/CMake/share/cmake-4.1/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "D:/MySoftware/CMake/share/cmake-4.1/Modules/"
+    found: "D:/MySoftware/CMake/share/cmake-4.1/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "c:\\\\Users\\\\50791\\\\.trae-cn\\\\tools\\\\trae-gopls\\\\current"
+        - "c:\\\\Users\\\\50791\\\\.trae-cn\\\\sdks\\\\workspaces\\\\8a2d9077\\\\versions\\\\node\\\\current"
+        - "c:\\\\Users\\\\50791\\\\.trae-cn\\\\sdks\\\\versions\\\\node\\\\current"
+        - "c:\\Users\\50791\\.trae-cn\\tools\\trae-gopls\\current"
+        - "c:\\Users\\50791\\.trae-cn\\sdks\\workspaces\\8a2d9077\\versions\\node\\current"
+        - "c:\\Users\\50791\\.trae-cn\\sdks\\versions\\node\\current"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "D:\\MySoftware\\Python3139\\Scripts\\"
+        - "D:\\MySoftware\\Python3139\\"
+        - "D:\\MySoftware\\VScode\\MicrosoftVSCode\\bin"
+        - "D:\\MySoftware\\CMake\\bin"
+        - "D:\\MySoftware\\Git\\cmd"
+        - "D:\\CMDer"
+        - "D:\\MySoftware\\MSYS2\\ucrt64\\bin"
+        - "D:\\MySoftware\\TortoiseSVN\\bin"
+        - "D:\\Redis8.4.0"
+        - "D:\\hiredis"
+        - "D:\\MySoftware\\Node.js\\"
+        - "C:\\Users\\50791\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\50791\\AppData\\Local\\Programs\\Ollama"
+        - "D:\\MySoftware\\PyCharm\\2025.2.4\\bin"
+        - "D:\\MySoftware\\VScode\\Microsoft VS Code\\bin"
+        - "%DevEco Studio%"
+        - "C:\\Users\\50791\\AppData\\Roaming\\npm"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "D:/MySoftware/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "D:/MySoftware/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "D:/MySoftware/CMake/share/cmake-4.1/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler: D:/MySoftware/MSYS2/ucrt64/bin/c++.exe 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.exe"
+      
+      The CXX compiler identification is GNU, found in:
+        D:/AICodingAgent/26050301ewdrzxyxfwq/build/CMakeFiles/4.1.2/CompilerIdCXX/a.exe
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "D:/MySoftware/CMake/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:238 (find_program)"
+      - "D:/MySoftware/CMake/share/cmake-4.1/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_AR"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ar"
+    candidate_directories:
+      - "D:/MySoftware/MSYS2/ucrt64/bin/"
+      - "C:/Users/50791/.trae-cn/tools/trae-gopls/current/"
+      - "C:/Users/50791/.trae-cn/sdks/workspaces/8a2d9077/versions/node/current/"
+      - "C:/Users/50791/.trae-cn/sdks/versions/node/current/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "D:/MySoftware/Python3139/Scripts/"
+      - "D:/MySoftware/Python3139/"
+      - "D:/MySoftware/VScode/MicrosoftVSCode/bin/"
+      - "D:/MySoftware/CMake/bin/"
+      - "D:/MySoftware/Git/cmd/"
+      - "D:/CMDer/"
+      - "D:/MySoftware/TortoiseSVN/bin/"
+      - "D:/Redis8.4.0/"
+      - "D:/hiredis/"
+      - "D:/MySoftware/Node.js/"
+      - "C:/Users/50791/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/50791/AppData/Local/Programs/Ollama/"
+      - "D:/MySoftware/PyCharm/2025.2.4/bin/"
+      - "D:/MySoftware/VScode/Microsoft VS Code/bin/"
+      - "D:/AICodingAgent/26050301ewdrzxyxfwq/build/%DevEco Studio%/"
+      - "C:/Users/50791/AppData/Roaming/npm/"
+    searched_directories:
+      - "D:/MySoftware/MSYS2/ucrt64/bin/ar.com"
+    found: "D:/MySoftware/MSYS2/ucrt64/bin/ar.exe"
+    search_context:
+      ENV{PATH}:
+        - "c:\\\\Users\\\\50791\\\\.trae-cn\\\\tools\\\\trae-gopls\\\\current"
+        - "c:\\\\Users\\\\50791\\\\.trae-cn\\\\sdks\\\\workspaces\\\\8a2d9077\\\\versions\\\\node\\\\current"
+        - "c:\\\\Users\\\\50791\\\\.trae-cn\\\\sdks\\\\versions\\\\node\\\\current"
+        - "c:\\Users\\50791\\.trae-cn\\tools\\trae-gopls\\current"
+        - "c:\\Users\\50791\\.trae-cn\\sdks\\workspaces\\8a2d9077\\versions\\node\\current"
+        - "c:\\Users\\50791\\.trae-cn\\sdks\\versions\\node\\current"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "D:\\MySoftware\\Python3139\\Scripts\\"
+        - "D:\\MySoftware\\Python3139\\"
+        - "D:\\MySoftware\\VScode\\MicrosoftVSCode\\bin"
+        - "D:\\MySoftware\\CMake\\bin"
+        - "D:\\MySoftware\\Git\\cmd"
+        - "D:\\CMDer"
+        - "D:\\MySoftware\\MSYS2\\ucrt64\\bin"
+        - "D:\\MySoftware\\TortoiseSVN\\bin"
+        - "D:\\Redis8.4.0"
+        - "D:\\hiredis"
+        - "D:\\MySoftware\\Node.js\\"
+        - "C:\\Users\\50791\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\50791\\AppData\\Local\\Programs\\Ollama"
+        - "D:\\MySoftware\\PyCharm\\2025.2.4\\bin"
+        - "D:\\MySoftware\\VScode\\Microsoft VS Code\\bin"
+        - "%DevEco Studio%"
+        - "C:\\Users\\50791\\AppData\\Roaming\\npm"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "D:/MySoftware/CMake/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:238 (find_program)"
+      - "D:/MySoftware/CMake/share/cmake-4.1/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_RANLIB"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ranlib"
+    candidate_directories:
+      - "D:/MySoftware/MSYS2/ucrt64/bin/"
+      - "C:/Users/50791/.trae-cn/tools/trae-gopls/current/"
+      - "C:/Users/50791/.trae-cn/sdks/workspaces/8a2d9077/versions/node/current/"
+      - "C:/Users/50791/.trae-cn/sdks/versions/node/current/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "D:/MySoftware/Python3139/Scripts/"
+      - "D:/MySoftware/Python3139/"
+      - "D:/MySoftware/VScode/MicrosoftVSCode/bin/"
+      - "D:/MySoftware/CMake/bin/"
+      - "D:/MySoftware/Git/cmd/"
+      - "D:/CMDer/"
+      - "D:/MySoftware/TortoiseSVN/bin/"
+      - "D:/Redis8.4.0/"
+      - "D:/hiredis/"
+      - "D:/MySoftware/Node.js/"
+      - "C:/Users/50791/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/50791/AppData/Local/Programs/Ollama/"
+      - "D:/MySoftware/PyCharm/2025.2.4/bin/"
+      - "D:/MySoftware/VScode/Microsoft VS Code/bin/"
+      - "D:/AICodingAgent/26050301ewdrzxyxfwq/build/%DevEco Studio%/"
+      - "C:/Users/50791/AppData/Roaming/npm/"
+    searched_directories:
+      - "D:/MySoftware/MSYS2/ucrt64/bin/ranlib.com"
+    found: "D:/MySoftware/MSYS2/ucrt64/bin/ranlib.exe"
+    search_context:
+      ENV{PATH}:
+        - "c:\\\\Users\\\\50791\\\\.trae-cn\\\\tools\\\\trae-gopls\\\\current"
+        - "c:\\\\Users\\\\50791\\\\.trae-cn\\\\sdks\\\\workspaces\\\\8a2d9077\\\\versions\\\\node\\\\current"
+        - "c:\\\\Users\\\\50791\\\\.trae-cn\\\\sdks\\\\versions\\\\node\\\\current"
+        - "c:\\Users\\50791\\.trae-cn\\tools\\trae-gopls\\current"
+        - "c:\\Users\\50791\\.trae-cn\\sdks\\workspaces\\8a2d9077\\versions\\node\\current"
+        - "c:\\Users\\50791\\.trae-cn\\sdks\\versions\\node\\current"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "D:\\MySoftware\\Python3139\\Scripts\\"
+        - "D:\\MySoftware\\Python3139\\"
+        - "D:\\MySoftware\\VScode\\MicrosoftVSCode\\bin"
+        - "D:\\MySoftware\\CMake\\bin"
+        - "D:\\MySoftware\\Git\\cmd"
+        - "D:\\CMDer"
+        - "D:\\MySoftware\\MSYS2\\ucrt64\\bin"
+        - "D:\\MySoftware\\TortoiseSVN\\bin"
+        - "D:\\Redis8.4.0"
+        - "D:\\hiredis"
+        - "D:\\MySoftware\\Node.js\\"
+        - "C:\\Users\\50791\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\50791\\AppData\\Local\\Programs\\Ollama"
+        - "D:\\MySoftware\\PyCharm\\2025.2.4\\bin"
+        - "D:\\MySoftware\\VScode\\Microsoft VS Code\\bin"
+        - "%DevEco Studio%"
+        - "C:\\Users\\50791\\AppData\\Roaming\\npm"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "D:/MySoftware/CMake/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:238 (find_program)"
+      - "D:/MySoftware/CMake/share/cmake-4.1/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_STRIP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "strip"
+    candidate_directories:
+      - "D:/MySoftware/MSYS2/ucrt64/bin/"
+      - "C:/Users/50791/.trae-cn/tools/trae-gopls/current/"
+      - "C:/Users/50791/.trae-cn/sdks/workspaces/8a2d9077/versions/node/current/"
+      - "C:/Users/50791/.trae-cn/sdks/versions/node/current/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "D:/MySoftware/Python3139/Scripts/"
+      - "D:/MySoftware/Python3139/"
+      - "D:/MySoftware/VScode/MicrosoftVSCode/bin/"
+      - "D:/MySoftware/CMake/bin/"
+      - "D:/MySoftware/Git/cmd/"
+      - "D:/CMDer/"
+      - "D:/MySoftware/TortoiseSVN/bin/"
+      - "D:/Redis8.4.0/"
+      - "D:/hiredis/"
+      - "D:/MySoftware/Node.js/"
+      - "C:/Users/50791/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/50791/AppData/Local/Programs/Ollama/"
+      - "D:/MySoftware/PyCharm/2025.2.4/bin/"
+      - "D:/MySoftware/VScode/Microsoft VS Code/bin/"
+      - "D:/AICodingAgent/26050301ewdrzxyxfwq/build/%DevEco Studio%/"
+      - "C:/Users/50791/AppData/Roaming/npm/"
+    searched_directories:
+      - "D:/MySoftware/MSYS2/ucrt64/bin/strip.com"
+    found: "D:/MySoftware/MSYS2/ucrt64/bin/strip.exe"
+    search_context:
+      ENV{PATH}:
+        - "c:\\\\Users\\\\50791\\\\.trae-cn\\\\tools\\\\trae-gopls\\\\current"
+        - "c:\\\\Users\\\\50791\\\\.trae-cn\\\\sdks\\\\workspaces\\\\8a2d9077\\\\versions\\\\node\\\\current"
+        - "c:\\\\Users\\\\50791\\\\.trae-cn\\\\sdks\\\\versions\\\\node\\\\current"
+        - "c:\\Users\\50791\\.trae-cn\\tools\\trae-gopls\\current"
+        - "c:\\Users\\50791\\.trae-cn\\sdks\\workspaces\\8a2d9077\\versions\\node\\current"
+        - "c:\\Users\\50791\\.trae-cn\\sdks\\versions\\node\\current"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "D:\\MySoftware\\Python3139\\Scripts\\"
+        - "D:\\MySoftware\\Python3139\\"
+        - "D:\\MySoftware\\VScode\\MicrosoftVSCode\\bin"
+        - "D:\\MySoftware\\CMake\\bin"
+        - "D:\\MySoftware\\Git\\cmd"
+        - "D:\\CMDer"
+        - "D:\\MySoftware\\MSYS2\\ucrt64\\bin"
+        - "D:\\MySoftware\\TortoiseSVN\\bin"
+        - "D:\\Redis8.4.0"
+        - "D:\\hiredis"
+        - "D:\\MySoftware\\Node.js\\"
+        - "C:\\Users\\50791\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\50791\\AppData\\Local\\Programs\\Ollama"
+        - "D:\\MySoftware\\PyCharm\\2025.2.4\\bin"
+        - "D:\\MySoftware\\VScode\\Microsoft VS Code\\bin"
+        - "%DevEco Studio%"
+        - "C:\\Users\\50791\\AppData\\Roaming\\npm"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "D:/MySoftware/CMake/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:238 (find_program)"
+      - "D:/MySoftware/CMake/share/cmake-4.1/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_LINKER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ld"
+    candidate_directories:
+      - "D:/MySoftware/MSYS2/ucrt64/bin/"
+      - "C:/Users/50791/.trae-cn/tools/trae-gopls/current/"
+      - "C:/Users/50791/.trae-cn/sdks/workspaces/8a2d9077/versions/node/current/"
+      - "C:/Users/50791/.trae-cn/sdks/versions/node/current/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "D:/MySoftware/Python3139/Scripts/"
+      - "D:/MySoftware/Python3139/"
+      - "D:/MySoftware/VScode/MicrosoftVSCode/bin/"
+      - "D:/MySoftware/CMake/bin/"
+      - "D:/MySoftware/Git/cmd/"
+      - "D:/CMDer/"
+      - "D:/MySoftware/TortoiseSVN/bin/"
+      - "D:/Redis8.4.0/"
+      - "D:/hiredis/"
+      - "D:/MySoftware/Node.js/"
+      - "C:/Users/50791/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/50791/AppData/Local/Programs/Ollama/"
+      - "D:/MySoftware/PyCharm/2025.2.4/bin/"
+      - "D:/MySoftware/VScode/Microsoft VS Code/bin/"
+      - "D:/AICodingAgent/26050301ewdrzxyxfwq/build/%DevEco Studio%/"
+      - "C:/Users/50791/AppData/Roaming/npm/"
+    searched_directories:
+      - "D:/MySoftware/MSYS2/ucrt64/bin/ld.com"
+    found: "D:/MySoftware/MSYS2/ucrt64/bin/ld.exe"
+    search_context:
+      ENV{PATH}:
+        - "c:\\\\Users\\\\50791\\\\.trae-cn\\\\tools\\\\trae-gopls\\\\current"
+        - "c:\\\\Users\\\\50791\\\\.trae-cn\\\\sdks\\\\workspaces\\\\8a2d9077\\\\versions\\\\node\\\\current"
+        - "c:\\\\Users\\\\50791\\\\.trae-cn\\\\sdks\\\\versions\\\\node\\\\current"
+        - "c:\\Users\\50791\\.trae-cn\\tools\\trae-gopls\\current"
+        - "c:\\Users\\50791\\.trae-cn\\sdks\\workspaces\\8a2d9077\\versions\\node\\current"
+        - "c:\\Users\\50791\\.trae-cn\\sdks\\versions\\node\\current"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "D:\\MySoftware\\Python3139\\Scripts\\"
+        - "D:\\MySoftware\\Python3139\\"
+        - "D:\\MySoftware\\VScode\\MicrosoftVSCode\\bin"
+        - "D:\\MySoftware\\CMake\\bin"
+        - "D:\\MySoftware\\Git\\cmd"
+        - "D:\\CMDer"
+        - "D:\\MySoftware\\MSYS2\\ucrt64\\bin"
+        - "D:\\MySoftware\\TortoiseSVN\\bin"
+        - "D:\\Redis8.4.0"
+        - "D:\\hiredis"
+        - "D:\\MySoftware\\Node.js\\"
+        - "C:\\Users\\50791\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\50791\\AppData\\Local\\Programs\\Ollama"
+        - "D:\\MySoftware\\PyCharm\\2025.2.4\\bin"
+        - "D:\\MySoftware\\VScode\\Microsoft VS Code\\bin"
+        - "%DevEco Studio%"
+        - "C:\\Users\\50791\\AppData\\Roaming\\npm"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "D:/MySoftware/CMake/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:238 (find_program)"
+      - "D:/MySoftware/CMake/share/cmake-4.1/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_NM"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "nm"
+    candidate_directories:
+      - "D:/MySoftware/MSYS2/ucrt64/bin/"
+      - "C:/Users/50791/.trae-cn/tools/trae-gopls/current/"
+      - "C:/Users/50791/.trae-cn/sdks/workspaces/8a2d9077/versions/node/current/"
+      - "C:/Users/50791/.trae-cn/sdks/versions/node/current/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "D:/MySoftware/Python3139/Scripts/"
+      - "D:/MySoftware/Python3139/"
+      - "D:/MySoftware/VScode/MicrosoftVSCode/bin/"
+      - "D:/MySoftware/CMake/bin/"
+      - "D:/MySoftware/Git/cmd/"
+      - "D:/CMDer/"
+      - "D:/MySoftware/TortoiseSVN/bin/"
+      - "D:/Redis8.4.0/"
+      - "D:/hiredis/"
+      - "D:/MySoftware/Node.js/"
+      - "C:/Users/50791/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/50791/AppData/Local/Programs/Ollama/"
+      - "D:/MySoftware/PyCharm/2025.2.4/bin/"
+      - "D:/MySoftware/VScode/Microsoft VS Code/bin/"
+      - "D:/AICodingAgent/26050301ewdrzxyxfwq/build/%DevEco Studio%/"
+      - "C:/Users/50791/AppData/Roaming/npm/"
+    searched_directories:
+      - "D:/MySoftware/MSYS2/ucrt64/bin/nm.com"
+    found: "D:/MySoftware/MSYS2/ucrt64/bin/nm.exe"
+    search_context:
+      ENV{PATH}:
+        - "c:\\\\Users\\\\50791\\\\.trae-cn\\\\tools\\\\trae-gopls\\\\current"
+        - "c:\\\\Users\\\\50791\\\\.trae-cn\\\\sdks\\\\workspaces\\\\8a2d9077\\\\versions\\\\node\\\\current"
+        - "c:\\\\Users\\\\50791\\\\.trae-cn\\\\sdks\\\\versions\\\\node\\\\current"
+        - "c:\\Users\\50791\\.trae-cn\\tools\\trae-gopls\\current"
+        - "c:\\Users\\50791\\.trae-cn\\sdks\\workspaces\\8a2d9077\\versions\\node\\current"
+        - "c:\\Users\\50791\\.trae-cn\\sdks\\versions\\node\\current"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "D:\\MySoftware\\Python3139\\Scripts\\"
+        - "D:\\MySoftware\\Python3139\\"
+        - "D:\\MySoftware\\VScode\\MicrosoftVSCode\\bin"
+        - "D:\\MySoftware\\CMake\\bin"
+        - "D:\\MySoftware\\Git\\cmd"
+        - "D:\\CMDer"
+        - "D:\\MySoftware\\MSYS2\\ucrt64\\bin"
+        - "D:\\MySoftware\\TortoiseSVN\\bin"
+        - "D:\\Redis8.4.0"
+        - "D:\\hiredis"
+        - "D:\\MySoftware\\Node.js\\"
+        - "C:\\Users\\50791\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\50791\\AppData\\Local\\Programs\\Ollama"
+        - "D:\\MySoftware\\PyCharm\\2025.2.4\\bin"
+        - "D:\\MySoftware\\VScode\\Microsoft VS Code\\bin"
+        - "%DevEco Studio%"
+        - "C:\\Users\\50791\\AppData\\Roaming\\npm"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "D:/MySoftware/CMake/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:238 (find_program)"
+      - "D:/MySoftware/CMake/share/cmake-4.1/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJDUMP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "objdump"
+    candidate_directories:
+      - "D:/MySoftware/MSYS2/ucrt64/bin/"
+      - "C:/Users/50791/.trae-cn/tools/trae-gopls/current/"
+      - "C:/Users/50791/.trae-cn/sdks/workspaces/8a2d9077/versions/node/current/"
+      - "C:/Users/50791/.trae-cn/sdks/versions/node/current/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "D:/MySoftware/Python3139/Scripts/"
+      - "D:/MySoftware/Python3139/"
+      - "D:/MySoftware/VScode/MicrosoftVSCode/bin/"
+      - "D:/MySoftware/CMake/bin/"
+      - "D:/MySoftware/Git/cmd/"
+      - "D:/CMDer/"
+      - "D:/MySoftware/TortoiseSVN/bin/"
+      - "D:/Redis8.4.0/"
+      - "D:/hiredis/"
+      - "D:/MySoftware/Node.js/"
+      - "C:/Users/50791/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/50791/AppData/Local/Programs/Ollama/"
+      - "D:/MySoftware/PyCharm/2025.2.4/bin/"
+      - "D:/MySoftware/VScode/Microsoft VS Code/bin/"
+      - "D:/AICodingAgent/26050301ewdrzxyxfwq/build/%DevEco Studio%/"
+      - "C:/Users/50791/AppData/Roaming/npm/"
+    searched_directories:
+      - "D:/MySoftware/MSYS2/ucrt64/bin/objdump.com"
+    found: "D:/MySoftware/MSYS2/ucrt64/bin/objdump.exe"
+    search_context:
+      ENV{PATH}:
+        - "c:\\\\Users\\\\50791\\\\.trae-cn\\\\tools\\\\trae-gopls\\\\current"
+        - "c:\\\\Users\\\\50791\\\\.trae-cn\\\\sdks\\\\workspaces\\\\8a2d9077\\\\versions\\\\node\\\\current"
+        - "c:\\\\Users\\\\50791\\\\.trae-cn\\\\sdks\\\\versions\\\\node\\\\current"
+        - "c:\\Users\\50791\\.trae-cn\\tools\\trae-gopls\\current"
+        - "c:\\Users\\50791\\.trae-cn\\sdks\\workspaces\\8a2d9077\\versions\\node\\current"
+        - "c:\\Users\\50791\\.trae-cn\\sdks\\versions\\node\\current"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "D:\\MySoftware\\Python3139\\Scripts\\"
+        - "D:\\MySoftware\\Python3139\\"
+        - "D:\\MySoftware\\VScode\\MicrosoftVSCode\\bin"
+        - "D:\\MySoftware\\CMake\\bin"
+        - "D:\\MySoftware\\Git\\cmd"
+        - "D:\\CMDer"
+        - "D:\\MySoftware\\MSYS2\\ucrt64\\bin"
+        - "D:\\MySoftware\\TortoiseSVN\\bin"
+        - "D:\\Redis8.4.0"
+        - "D:\\hiredis"
+        - "D:\\MySoftware\\Node.js\\"
+        - "C:\\Users\\50791\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\50791\\AppData\\Local\\Programs\\Ollama"
+        - "D:\\MySoftware\\PyCharm\\2025.2.4\\bin"
+        - "D:\\MySoftware\\VScode\\Microsoft VS Code\\bin"
+        - "%DevEco Studio%"
+        - "C:\\Users\\50791\\AppData\\Roaming\\npm"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "D:/MySoftware/CMake/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:238 (find_program)"
+      - "D:/MySoftware/CMake/share/cmake-4.1/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJCOPY"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "objcopy"
+    candidate_directories:
+      - "D:/MySoftware/MSYS2/ucrt64/bin/"
+      - "C:/Users/50791/.trae-cn/tools/trae-gopls/current/"
+      - "C:/Users/50791/.trae-cn/sdks/workspaces/8a2d9077/versions/node/current/"
+      - "C:/Users/50791/.trae-cn/sdks/versions/node/current/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "D:/MySoftware/Python3139/Scripts/"
+      - "D:/MySoftware/Python3139/"
+      - "D:/MySoftware/VScode/MicrosoftVSCode/bin/"
+      - "D:/MySoftware/CMake/bin/"
+      - "D:/MySoftware/Git/cmd/"
+      - "D:/CMDer/"
+      - "D:/MySoftware/TortoiseSVN/bin/"
+      - "D:/Redis8.4.0/"
+      - "D:/hiredis/"
+      - "D:/MySoftware/Node.js/"
+      - "C:/Users/50791/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/50791/AppData/Local/Programs/Ollama/"
+      - "D:/MySoftware/PyCharm/2025.2.4/bin/"
+      - "D:/MySoftware/VScode/Microsoft VS Code/bin/"
+      - "D:/AICodingAgent/26050301ewdrzxyxfwq/build/%DevEco Studio%/"
+      - "C:/Users/50791/AppData/Roaming/npm/"
+    searched_directories:
+      - "D:/MySoftware/MSYS2/ucrt64/bin/objcopy.com"
+    found: "D:/MySoftware/MSYS2/ucrt64/bin/objcopy.exe"
+    search_context:
+      ENV{PATH}:
+        - "c:\\\\Users\\\\50791\\\\.trae-cn\\\\tools\\\\trae-gopls\\\\current"
+        - "c:\\\\Users\\\\50791\\\\.trae-cn\\\\sdks\\\\workspaces\\\\8a2d9077\\\\versions\\\\node\\\\current"
+        - "c:\\\\Users\\\\50791\\\\.trae-cn\\\\sdks\\\\versions\\\\node\\\\current"
+        - "c:\\Users\\50791\\.trae-cn\\tools\\trae-gopls\\current"
+        - "c:\\Users\\50791\\.trae-cn\\sdks\\workspaces\\8a2d9077\\versions\\node\\current"
+        - "c:\\Users\\50791\\.trae-cn\\sdks\\versions\\node\\current"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "D:\\MySoftware\\Python3139\\Scripts\\"
+        - "D:\\MySoftware\\Python3139\\"
+        - "D:\\MySoftware\\VScode\\MicrosoftVSCode\\bin"
+        - "D:\\MySoftware\\CMake\\bin"
+        - "D:\\MySoftware\\Git\\cmd"
+        - "D:\\CMDer"
+        - "D:\\MySoftware\\MSYS2\\ucrt64\\bin"
+        - "D:\\MySoftware\\TortoiseSVN\\bin"
+        - "D:\\Redis8.4.0"
+        - "D:\\hiredis"
+        - "D:\\MySoftware\\Node.js\\"
+        - "C:\\Users\\50791\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\50791\\AppData\\Local\\Programs\\Ollama"
+        - "D:\\MySoftware\\PyCharm\\2025.2.4\\bin"
+        - "D:\\MySoftware\\VScode\\Microsoft VS Code\\bin"
+        - "%DevEco Studio%"
+        - "C:\\Users\\50791\\AppData\\Roaming\\npm"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "D:/MySoftware/CMake/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:238 (find_program)"
+      - "D:/MySoftware/CMake/share/cmake-4.1/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_READELF"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "readelf"
+    candidate_directories:
+      - "D:/MySoftware/MSYS2/ucrt64/bin/"
+      - "C:/Users/50791/.trae-cn/tools/trae-gopls/current/"
+      - "C:/Users/50791/.trae-cn/sdks/workspaces/8a2d9077/versions/node/current/"
+      - "C:/Users/50791/.trae-cn/sdks/versions/node/current/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "D:/MySoftware/Python3139/Scripts/"
+      - "D:/MySoftware/Python3139/"
+      - "D:/MySoftware/VScode/MicrosoftVSCode/bin/"
+      - "D:/MySoftware/CMake/bin/"
+      - "D:/MySoftware/Git/cmd/"
+      - "D:/CMDer/"
+      - "D:/MySoftware/TortoiseSVN/bin/"
+      - "D:/Redis8.4.0/"
+      - "D:/hiredis/"
+      - "D:/MySoftware/Node.js/"
+      - "C:/Users/50791/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/50791/AppData/Local/Programs/Ollama/"
+      - "D:/MySoftware/PyCharm/2025.2.4/bin/"
+      - "D:/MySoftware/VScode/Microsoft VS Code/bin/"
+      - "D:/AICodingAgent/26050301ewdrzxyxfwq/build/%DevEco Studio%/"
+      - "C:/Users/50791/AppData/Roaming/npm/"
+    searched_directories:
+      - "D:/MySoftware/MSYS2/ucrt64/bin/readelf.com"
+    found: "D:/MySoftware/MSYS2/ucrt64/bin/readelf.exe"
+    search_context:
+      ENV{PATH}:
+        - "c:\\\\Users\\\\50791\\\\.trae-cn\\\\tools\\\\trae-gopls\\\\current"
+        - "c:\\\\Users\\\\50791\\\\.trae-cn\\\\sdks\\\\workspaces\\\\8a2d9077\\\\versions\\\\node\\\\current"
+        - "c:\\\\Users\\\\50791\\\\.trae-cn\\\\sdks\\\\versions\\\\node\\\\current"
+        - "c:\\Users\\50791\\.trae-cn\\tools\\trae-gopls\\current"
+        - "c:\\Users\\50791\\.trae-cn\\sdks\\workspaces\\8a2d9077\\versions\\node\\current"
+        - "c:\\Users\\50791\\.trae-cn\\sdks\\versions\\node\\current"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "D:\\MySoftware\\Python3139\\Scripts\\"
+        - "D:\\MySoftware\\Python3139\\"
+        - "D:\\MySoftware\\VScode\\MicrosoftVSCode\\bin"
+        - "D:\\MySoftware\\CMake\\bin"
+        - "D:\\MySoftware\\Git\\cmd"
+        - "D:\\CMDer"
+        - "D:\\MySoftware\\MSYS2\\ucrt64\\bin"
+        - "D:\\MySoftware\\TortoiseSVN\\bin"
+        - "D:\\Redis8.4.0"
+        - "D:\\hiredis"
+        - "D:\\MySoftware\\Node.js\\"
+        - "C:\\Users\\50791\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\50791\\AppData\\Local\\Programs\\Ollama"
+        - "D:\\MySoftware\\PyCharm\\2025.2.4\\bin"
+        - "D:\\MySoftware\\VScode\\Microsoft VS Code\\bin"
+        - "%DevEco Studio%"
+        - "C:\\Users\\50791\\AppData\\Roaming\\npm"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "D:/MySoftware/CMake/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:238 (find_program)"
+      - "D:/MySoftware/CMake/share/cmake-4.1/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_DLLTOOL"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "dlltool"
+    candidate_directories:
+      - "D:/MySoftware/MSYS2/ucrt64/bin/"
+      - "C:/Users/50791/.trae-cn/tools/trae-gopls/current/"
+      - "C:/Users/50791/.trae-cn/sdks/workspaces/8a2d9077/versions/node/current/"
+      - "C:/Users/50791/.trae-cn/sdks/versions/node/current/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "D:/MySoftware/Python3139/Scripts/"
+      - "D:/MySoftware/Python3139/"
+      - "D:/MySoftware/VScode/MicrosoftVSCode/bin/"
+      - "D:/MySoftware/CMake/bin/"
+      - "D:/MySoftware/Git/cmd/"
+      - "D:/CMDer/"
+      - "D:/MySoftware/TortoiseSVN/bin/"
+      - "D:/Redis8.4.0/"
+      - "D:/hiredis/"
+      - "D:/MySoftware/Node.js/"
+      - "C:/Users/50791/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/50791/AppData/Local/Programs/Ollama/"
+      - "D:/MySoftware/PyCharm/2025.2.4/bin/"
+      - "D:/MySoftware/VScode/Microsoft VS Code/bin/"
+      - "D:/AICodingAgent/26050301ewdrzxyxfwq/build/%DevEco Studio%/"
+      - "C:/Users/50791/AppData/Roaming/npm/"
+    searched_directories:
+      - "D:/MySoftware/MSYS2/ucrt64/bin/dlltool.com"
+    found: "D:/MySoftware/MSYS2/ucrt64/bin/dlltool.exe"
+    search_context:
+      ENV{PATH}:
+        - "c:\\\\Users\\\\50791\\\\.trae-cn\\\\tools\\\\trae-gopls\\\\current"
+        - "c:\\\\Users\\\\50791\\\\.trae-cn\\\\sdks\\\\workspaces\\\\8a2d9077\\\\versions\\\\node\\\\current"
+        - "c:\\\\Users\\\\50791\\\\.trae-cn\\\\sdks\\\\versions\\\\node\\\\current"
+        - "c:\\Users\\50791\\.trae-cn\\tools\\trae-gopls\\current"
+        - "c:\\Users\\50791\\.trae-cn\\sdks\\workspaces\\8a2d9077\\versions\\node\\current"
+        - "c:\\Users\\50791\\.trae-cn\\sdks\\versions\\node\\current"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "D:\\MySoftware\\Python3139\\Scripts\\"
+        - "D:\\MySoftware\\Python3139\\"
+        - "D:\\MySoftware\\VScode\\MicrosoftVSCode\\bin"
+        - "D:\\MySoftware\\CMake\\bin"
+        - "D:\\MySoftware\\Git\\cmd"
+        - "D:\\CMDer"
+        - "D:\\MySoftware\\MSYS2\\ucrt64\\bin"
+        - "D:\\MySoftware\\TortoiseSVN\\bin"
+        - "D:\\Redis8.4.0"
+        - "D:\\hiredis"
+        - "D:\\MySoftware\\Node.js\\"
+        - "C:\\Users\\50791\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\50791\\AppData\\Local\\Programs\\Ollama"
+        - "D:\\MySoftware\\PyCharm\\2025.2.4\\bin"
+        - "D:\\MySoftware\\VScode\\Microsoft VS Code\\bin"
+        - "%DevEco Studio%"
+        - "C:\\Users\\50791\\AppData\\Roaming\\npm"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "D:/MySoftware/CMake/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:238 (find_program)"
+      - "D:/MySoftware/CMake/share/cmake-4.1/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_ADDR2LINE"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "addr2line"
+    candidate_directories:
+      - "D:/MySoftware/MSYS2/ucrt64/bin/"
+      - "C:/Users/50791/.trae-cn/tools/trae-gopls/current/"
+      - "C:/Users/50791/.trae-cn/sdks/workspaces/8a2d9077/versions/node/current/"
+      - "C:/Users/50791/.trae-cn/sdks/versions/node/current/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "D:/MySoftware/Python3139/Scripts/"
+      - "D:/MySoftware/Python3139/"
+      - "D:/MySoftware/VScode/MicrosoftVSCode/bin/"
+      - "D:/MySoftware/CMake/bin/"
+      - "D:/MySoftware/Git/cmd/"
+      - "D:/CMDer/"
+      - "D:/MySoftware/TortoiseSVN/bin/"
+      - "D:/Redis8.4.0/"
+      - "D:/hiredis/"
+      - "D:/MySoftware/Node.js/"
+      - "C:/Users/50791/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/50791/AppData/Local/Programs/Ollama/"
+      - "D:/MySoftware/PyCharm/2025.2.4/bin/"
+      - "D:/MySoftware/VScode/Microsoft VS Code/bin/"
+      - "D:/AICodingAgent/26050301ewdrzxyxfwq/build/%DevEco Studio%/"
+      - "C:/Users/50791/AppData/Roaming/npm/"
+    searched_directories:
+      - "D:/MySoftware/MSYS2/ucrt64/bin/addr2line.com"
+    found: "D:/MySoftware/MSYS2/ucrt64/bin/addr2line.exe"
+    search_context:
+      ENV{PATH}:
+        - "c:\\\\Users\\\\50791\\\\.trae-cn\\\\tools\\\\trae-gopls\\\\current"
+        - "c:\\\\Users\\\\50791\\\\.trae-cn\\\\sdks\\\\workspaces\\\\8a2d9077\\\\versions\\\\node\\\\current"
+        - "c:\\\\Users\\\\50791\\\\.trae-cn\\\\sdks\\\\versions\\\\node\\\\current"
+        - "c:\\Users\\50791\\.trae-cn\\tools\\trae-gopls\\current"
+        - "c:\\Users\\50791\\.trae-cn\\sdks\\workspaces\\8a2d9077\\versions\\node\\current"
+        - "c:\\Users\\50791\\.trae-cn\\sdks\\versions\\node\\current"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "D:\\MySoftware\\Python3139\\Scripts\\"
+        - "D:\\MySoftware\\Python3139\\"
+        - "D:\\MySoftware\\VScode\\MicrosoftVSCode\\bin"
+        - "D:\\MySoftware\\CMake\\bin"
+        - "D:\\MySoftware\\Git\\cmd"
+        - "D:\\CMDer"
+        - "D:\\MySoftware\\MSYS2\\ucrt64\\bin"
+        - "D:\\MySoftware\\TortoiseSVN\\bin"
+        - "D:\\Redis8.4.0"
+        - "D:\\hiredis"
+        - "D:\\MySoftware\\Node.js\\"
+        - "C:\\Users\\50791\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\50791\\AppData\\Local\\Programs\\Ollama"
+        - "D:\\MySoftware\\PyCharm\\2025.2.4\\bin"
+        - "D:\\MySoftware\\VScode\\Microsoft VS Code\\bin"
+        - "%DevEco Studio%"
+        - "C:\\Users\\50791\\AppData\\Roaming\\npm"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "D:/MySoftware/CMake/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:238 (find_program)"
+      - "D:/MySoftware/CMake/share/cmake-4.1/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_TAPI"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "tapi"
+    candidate_directories:
+      - "D:/MySoftware/MSYS2/ucrt64/bin/"
+      - "C:/Users/50791/.trae-cn/tools/trae-gopls/current/"
+      - "C:/Users/50791/.trae-cn/sdks/workspaces/8a2d9077/versions/node/current/"
+      - "C:/Users/50791/.trae-cn/sdks/versions/node/current/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "D:/MySoftware/Python3139/Scripts/"
+      - "D:/MySoftware/Python3139/"
+      - "D:/MySoftware/VScode/MicrosoftVSCode/bin/"
+      - "D:/MySoftware/CMake/bin/"
+      - "D:/MySoftware/Git/cmd/"
+      - "D:/CMDer/"
+      - "D:/MySoftware/TortoiseSVN/bin/"
+      - "D:/Redis8.4.0/"
+      - "D:/hiredis/"
+      - "D:/MySoftware/Node.js/"
+      - "C:/Users/50791/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/50791/AppData/Local/Programs/Ollama/"
+      - "D:/MySoftware/PyCharm/2025.2.4/bin/"
+      - "D:/MySoftware/VScode/Microsoft VS Code/bin/"
+      - "D:/AICodingAgent/26050301ewdrzxyxfwq/build/%DevEco Studio%/"
+      - "C:/Users/50791/AppData/Roaming/npm/"
+    searched_directories:
+      - "D:/MySoftware/MSYS2/ucrt64/bin/tapi.com"
+      - "D:/MySoftware/MSYS2/ucrt64/bin/tapi.exe"
+      - "D:/MySoftware/MSYS2/ucrt64/bin/tapi"
+      - "C:/Users/50791/.trae-cn/tools/trae-gopls/current/tapi.com"
+      - "C:/Users/50791/.trae-cn/tools/trae-gopls/current/tapi.exe"
+      - "C:/Users/50791/.trae-cn/tools/trae-gopls/current/tapi"
+      - "C:/Users/50791/.trae-cn/sdks/workspaces/8a2d9077/versions/node/current/tapi.com"
+      - "C:/Users/50791/.trae-cn/sdks/workspaces/8a2d9077/versions/node/current/tapi.exe"
+      - "C:/Users/50791/.trae-cn/sdks/workspaces/8a2d9077/versions/node/current/tapi"
+      - "C:/Users/50791/.trae-cn/sdks/versions/node/current/tapi.com"
+      - "C:/Users/50791/.trae-cn/sdks/versions/node/current/tapi.exe"
+      - "C:/Users/50791/.trae-cn/sdks/versions/node/current/tapi"
+      - "C:/Windows/System32/tapi.com"
+      - "C:/Windows/System32/tapi.exe"
+      - "C:/Windows/System32/tapi"
+      - "C:/Windows/tapi.com"
+      - "C:/Windows/tapi.exe"
+      - "C:/Windows/tapi"
+      - "C:/Windows/System32/wbem/tapi.com"
+      - "C:/Windows/System32/wbem/tapi.exe"
+      - "C:/Windows/System32/wbem/tapi"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/tapi.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/tapi.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/tapi"
+      - "C:/Windows/System32/OpenSSH/tapi.com"
+      - "C:/Windows/System32/OpenSSH/tapi.exe"
+      - "C:/Windows/System32/OpenSSH/tapi"
+      - "D:/MySoftware/Python3139/Scripts/tapi.com"
+      - "D:/MySoftware/Python3139/Scripts/tapi.exe"
+      - "D:/MySoftware/Python3139/Scripts/tapi"
+      - "D:/MySoftware/Python3139/tapi.com"
+      - "D:/MySoftware/Python3139/tapi.exe"
+      - "D:/MySoftware/Python3139/tapi"
+      - "D:/MySoftware/VScode/MicrosoftVSCode/bin/tapi.com"
+      - "D:/MySoftware/VScode/MicrosoftVSCode/bin/tapi.exe"
+      - "D:/MySoftware/VScode/MicrosoftVSCode/bin/tapi"
+      - "D:/MySoftware/CMake/bin/tapi.com"
+      - "D:/MySoftware/CMake/bin/tapi.exe"
+      - "D:/MySoftware/CMake/bin/tapi"
+      - "D:/MySoftware/Git/cmd/tapi.com"
+      - "D:/MySoftware/Git/cmd/tapi.exe"
+      - "D:/MySoftware/Git/cmd/tapi"
+      - "D:/CMDer/tapi.com"
+      - "D:/CMDer/tapi.exe"
+      - "D:/CMDer/tapi"
+      - "D:/MySoftware/TortoiseSVN/bin/tapi.com"
+      - "D:/MySoftware/TortoiseSVN/bin/tapi.exe"
+      - "D:/MySoftware/TortoiseSVN/bin/tapi"
+      - "D:/Redis8.4.0/tapi.com"
+      - "D:/Redis8.4.0/tapi.exe"
+      - "D:/Redis8.4.0/tapi"
+      - "D:/hiredis/tapi.com"
+      - "D:/hiredis/tapi.exe"
+      - "D:/hiredis/tapi"
+      - "D:/MySoftware/Node.js/tapi.com"
+      - "D:/MySoftware/Node.js/tapi.exe"
+      - "D:/MySoftware/Node.js/tapi"
+      - "C:/Users/50791/AppData/Local/Microsoft/WindowsApps/tapi.com"
+      - "C:/Users/50791/AppData/Local/Microsoft/WindowsApps/tapi.exe"
+      - "C:/Users/50791/AppData/Local/Microsoft/WindowsApps/tapi"
+      - "C:/Users/50791/AppData/Local/Programs/Ollama/tapi.com"
+      - "C:/Users/50791/AppData/Local/Programs/Ollama/tapi.exe"
+      - "C:/Users/50791/AppData/Local/Programs/Ollama/tapi"
+      - "D:/MySoftware/PyCharm/2025.2.4/bin/tapi.com"
+      - "D:/MySoftware/PyCharm/2025.2.4/bin/tapi.exe"
+      - "D:/MySoftware/PyCharm/2025.2.4/bin/tapi"
+      - "D:/MySoftware/VScode/Microsoft VS Code/bin/tapi.com"
+      - "D:/MySoftware/VScode/Microsoft VS Code/bin/tapi.exe"
+      - "D:/MySoftware/VScode/Microsoft VS Code/bin/tapi"
+      - "D:/AICodingAgent/26050301ewdrzxyxfwq/build/%DevEco Studio%/tapi.com"
+      - "D:/AICodingAgent/26050301ewdrzxyxfwq/build/%DevEco Studio%/tapi.exe"
+      - "D:/AICodingAgent/26050301ewdrzxyxfwq/build/%DevEco Studio%/tapi"
+      - "C:/Users/50791/AppData/Roaming/npm/tapi.com"
+      - "C:/Users/50791/AppData/Roaming/npm/tapi.exe"
+      - "C:/Users/50791/AppData/Roaming/npm/tapi"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "c:\\\\Users\\\\50791\\\\.trae-cn\\\\tools\\\\trae-gopls\\\\current"
+        - "c:\\\\Users\\\\50791\\\\.trae-cn\\\\sdks\\\\workspaces\\\\8a2d9077\\\\versions\\\\node\\\\current"
+        - "c:\\\\Users\\\\50791\\\\.trae-cn\\\\sdks\\\\versions\\\\node\\\\current"
+        - "c:\\Users\\50791\\.trae-cn\\tools\\trae-gopls\\current"
+        - "c:\\Users\\50791\\.trae-cn\\sdks\\workspaces\\8a2d9077\\versions\\node\\current"
+        - "c:\\Users\\50791\\.trae-cn\\sdks\\versions\\node\\current"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "D:\\MySoftware\\Python3139\\Scripts\\"
+        - "D:\\MySoftware\\Python3139\\"
+        - "D:\\MySoftware\\VScode\\MicrosoftVSCode\\bin"
+        - "D:\\MySoftware\\CMake\\bin"
+        - "D:\\MySoftware\\Git\\cmd"
+        - "D:\\CMDer"
+        - "D:\\MySoftware\\MSYS2\\ucrt64\\bin"
+        - "D:\\MySoftware\\TortoiseSVN\\bin"
+        - "D:\\Redis8.4.0"
+        - "D:\\hiredis"
+        - "D:\\MySoftware\\Node.js\\"
+        - "C:\\Users\\50791\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\50791\\AppData\\Local\\Programs\\Ollama"
+        - "D:\\MySoftware\\PyCharm\\2025.2.4\\bin"
+        - "D:\\MySoftware\\VScode\\Microsoft VS Code\\bin"
+        - "%DevEco Studio%"
+        - "C:\\Users\\50791\\AppData\\Roaming\\npm"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "D:/MySoftware/CMake/share/cmake-4.1/Modules/Compiler/GNU-FindBinUtils.cmake:18 (find_program)"
+      - "D:/MySoftware/CMake/share/cmake-4.1/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER_AR"
+    description: "A wrapper around 'ar' adding the appropriate '--plugin' option for the GCC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gcc-ar-15.2"
+      - "gcc-ar-15"
+      - "gcc-ar15"
+      - "gcc-ar"
+    candidate_directories:
+      - "D:/MySoftware/MSYS2/ucrt64/bin/"
+      - "C:/Users/50791/.trae-cn/tools/trae-gopls/current/"
+      - "C:/Users/50791/.trae-cn/sdks/workspaces/8a2d9077/versions/node/current/"
+      - "C:/Users/50791/.trae-cn/sdks/versions/node/current/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "D:/MySoftware/Python3139/Scripts/"
+      - "D:/MySoftware/Python3139/"
+      - "D:/MySoftware/VScode/MicrosoftVSCode/bin/"
+      - "D:/MySoftware/CMake/bin/"
+      - "D:/MySoftware/Git/cmd/"
+      - "D:/CMDer/"
+      - "D:/MySoftware/TortoiseSVN/bin/"
+      - "D:/Redis8.4.0/"
+      - "D:/hiredis/"
+      - "D:/MySoftware/Node.js/"
+      - "C:/Users/50791/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/50791/AppData/Local/Programs/Ollama/"
+      - "D:/MySoftware/PyCharm/2025.2.4/bin/"
+      - "D:/MySoftware/VScode/Microsoft VS Code/bin/"
+      - "D:/AICodingAgent/26050301ewdrzxyxfwq/build/%DevEco Studio%/"
+      - "C:/Users/50791/AppData/Roaming/npm/"
+    searched_directories:
+      - "D:/MySoftware/MSYS2/ucrt64/bin/gcc-ar-15.2.com"
+      - "D:/MySoftware/MSYS2/ucrt64/bin/gcc-ar-15.2.exe"
+      - "D:/MySoftware/MSYS2/ucrt64/bin/gcc-ar-15.2"
+      - "C:/Users/50791/.trae-cn/tools/trae-gopls/current/gcc-ar-15.2.com"
+      - "C:/Users/50791/.trae-cn/tools/trae-gopls/current/gcc-ar-15.2.exe"
+      - "C:/Users/50791/.trae-cn/tools/trae-gopls/current/gcc-ar-15.2"
+      - "C:/Users/50791/.trae-cn/sdks/workspaces/8a2d9077/versions/node/current/gcc-ar-15.2.com"
+      - "C:/Users/50791/.trae-cn/sdks/workspaces/8a2d9077/versions/node/current/gcc-ar-15.2.exe"
+      - "C:/Users/50791/.trae-cn/sdks/workspaces/8a2d9077/versions/node/current/gcc-ar-15.2"
+      - "C:/Users/50791/.trae-cn/sdks/versions/node/current/gcc-ar-15.2.com"
+      - "C:/Users/50791/.trae-cn/sdks/versions/node/current/gcc-ar-15.2.exe"
+      - "C:/Users/50791/.trae-cn/sdks/versions/node/current/gcc-ar-15.2"
+      - "C:/Windows/System32/gcc-ar-15.2.com"
+      - "C:/Windows/System32/gcc-ar-15.2.exe"
+      - "C:/Windows/System32/gcc-ar-15.2"
+      - "C:/Windows/gcc-ar-15.2.com"
+      - "C:/Windows/gcc-ar-15.2.exe"
+      - "C:/Windows/gcc-ar-15.2"
+      - "C:/Windows/System32/wbem/gcc-ar-15.2.com"
+      - "C:/Windows/System32/wbem/gcc-ar-15.2.exe"
+      - "C:/Windows/System32/wbem/gcc-ar-15.2"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar-15.2.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar-15.2.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar-15.2"
+      - "C:/Windows/System32/OpenSSH/gcc-ar-15.2.com"
+      - "C:/Windows/System32/OpenSSH/gcc-ar-15.2.exe"
+      - "C:/Windows/System32/OpenSSH/gcc-ar-15.2"
+      - "D:/MySoftware/Python3139/Scripts/gcc-ar-15.2.com"
+      - "D:/MySoftware/Python3139/Scripts/gcc-ar-15.2.exe"
+      - "D:/MySoftware/Python3139/Scripts/gcc-ar-15.2"
+      - "D:/MySoftware/Python3139/gcc-ar-15.2.com"
+      - "D:/MySoftware/Python3139/gcc-ar-15.2.exe"
+      - "D:/MySoftware/Python3139/gcc-ar-15.2"
+      - "D:/MySoftware/VScode/MicrosoftVSCode/bin/gcc-ar-15.2.com"
+      - "D:/MySoftware/VScode/MicrosoftVSCode/bin/gcc-ar-15.2.exe"
+      - "D:/MySoftware/VScode/MicrosoftVSCode/bin/gcc-ar-15.2"
+      - "D:/MySoftware/CMake/bin/gcc-ar-15.2.com"
+      - "D:/MySoftware/CMake/bin/gcc-ar-15.2.exe"
+      - "D:/MySoftware/CMake/bin/gcc-ar-15.2"
+      - "D:/MySoftware/Git/cmd/gcc-ar-15.2.com"
+      - "D:/MySoftware/Git/cmd/gcc-ar-15.2.exe"
+      - "D:/MySoftware/Git/cmd/gcc-ar-15.2"
+      - "D:/CMDer/gcc-ar-15.2.com"
+      - "D:/CMDer/gcc-ar-15.2.exe"
+      - "D:/CMDer/gcc-ar-15.2"
+      - "D:/MySoftware/TortoiseSVN/bin/gcc-ar-15.2.com"
+      - "D:/MySoftware/TortoiseSVN/bin/gcc-ar-15.2.exe"
+      - "D:/MySoftware/TortoiseSVN/bin/gcc-ar-15.2"
+      - "D:/Redis8.4.0/gcc-ar-15.2.com"
+      - "D:/Redis8.4.0/gcc-ar-15.2.exe"
+      - "D:/Redis8.4.0/gcc-ar-15.2"
+      - "D:/hiredis/gcc-ar-15.2.com"
+      - "D:/hiredis/gcc-ar-15.2.exe"
+      - "D:/hiredis/gcc-ar-15.2"
+      - "D:/MySoftware/Node.js/gcc-ar-15.2.com"
+      - "D:/MySoftware/Node.js/gcc-ar-15.2.exe"
+      - "D:/MySoftware/Node.js/gcc-ar-15.2"
+      - "C:/Users/50791/AppData/Local/Microsoft/WindowsApps/gcc-ar-15.2.com"
+      - "C:/Users/50791/AppData/Local/Microsoft/WindowsApps/gcc-ar-15.2.exe"
+      - "C:/Users/50791/AppData/Local/Microsoft/WindowsApps/gcc-ar-15.2"
+      - "C:/Users/50791/AppData/Local/Programs/Ollama/gcc-ar-15.2.com"
+      - "C:/Users/50791/AppData/Local/Programs/Ollama/gcc-ar-15.2.exe"
+      - "C:/Users/50791/AppData/Local/Programs/Ollama/gcc-ar-15.2"
+      - "D:/MySoftware/PyCharm/2025.2.4/bin/gcc-ar-15.2.com"
+      - "D:/MySoftware/PyCharm/2025.2.4/bin/gcc-ar-15.2.exe"
+      - "D:/MySoftware/PyCharm/2025.2.4/bin/gcc-ar-15.2"
+      - "D:/MySoftware/VScode/Microsoft VS Code/bin/gcc-ar-15.2.com"
+      - "D:/MySoftware/VScode/Microsoft VS Code/bin/gcc-ar-15.2.exe"
+      - "D:/MySoftware/VScode/Microsoft VS Code/bin/gcc-ar-15.2"
+      - "D:/AICodingAgent/26050301ewdrzxyxfwq/build/%DevEco Studio%/gcc-ar-15.2.com"
+      - "D:/AICodingAgent/26050301ewdrzxyxfwq/build/%DevEco Studio%/gcc-ar-15.2.exe"
+      - "D:/AICodingAgent/26050301ewdrzxyxfwq/build/%DevEco Studio%/gcc-ar-15.2"
+      - "C:/Users/50791/AppData/Roaming/npm/gcc-ar-15.2.com"
+      - "C:/Users/50791/AppData/Roaming/npm/gcc-ar-15.2.exe"
+      - "C:/Users/50791/AppData/Roaming/npm/gcc-ar-15.2"
+      - "D:/MySoftware/MSYS2/ucrt64/bin/gcc-ar-15.com"
+      - "D:/MySoftware/MSYS2/ucrt64/bin/gcc-ar-15.exe"
+      - "D:/MySoftware/MSYS2/ucrt64/bin/gcc-ar-15"
+      - "C:/Users/50791/.trae-cn/tools/trae-gopls/current/gcc-ar-15.com"
+      - "C:/Users/50791/.trae-cn/tools/trae-gopls/current/gcc-ar-15.exe"
+      - "C:/Users/50791/.trae-cn/tools/trae-gopls/current/gcc-ar-15"
+      - "C:/Users/50791/.trae-cn/sdks/workspaces/8a2d9077/versions/node/current/gcc-ar-15.com"
+      - "C:/Users/50791/.trae-cn/sdks/workspaces/8a2d9077/versions/node/current/gcc-ar-15.exe"
+      - "C:/Users/50791/.trae-cn/sdks/workspaces/8a2d9077/versions/node/current/gcc-ar-15"
+      - "C:/Users/50791/.trae-cn/sdks/versions/node/current/gcc-ar-15.com"
+      - "C:/Users/50791/.trae-cn/sdks/versions/node/current/gcc-ar-15.exe"
+      - "C:/Users/50791/.trae-cn/sdks/versions/node/current/gcc-ar-15"
+      - "C:/Windows/System32/gcc-ar-15.com"
+      - "C:/Windows/System32/gcc-ar-15.exe"
+      - "C:/Windows/System32/gcc-ar-15"
+      - "C:/Windows/gcc-ar-15.com"
+      - "C:/Windows/gcc-ar-15.exe"
+      - "C:/Windows/gcc-ar-15"
+      - "C:/Windows/System32/wbem/gcc-ar-15.com"
+      - "C:/Windows/System32/wbem/gcc-ar-15.exe"
+      - "C:/Windows/System32/wbem/gcc-ar-15"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar-15.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar-15.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar-15"
+      - "C:/Windows/System32/OpenSSH/gcc-ar-15.com"
+      - "C:/Windows/System32/OpenSSH/gcc-ar-15.exe"
+      - "C:/Windows/System32/OpenSSH/gcc-ar-15"
+      - "D:/MySoftware/Python3139/Scripts/gcc-ar-15.com"
+      - "D:/MySoftware/Python3139/Scripts/gcc-ar-15.exe"
+      - "D:/MySoftware/Python3139/Scripts/gcc-ar-15"
+      - "D:/MySoftware/Python3139/gcc-ar-15.com"
+      - "D:/MySoftware/Python3139/gcc-ar-15.exe"
+      - "D:/MySoftware/Python3139/gcc-ar-15"
+      - "D:/MySoftware/VScode/MicrosoftVSCode/bin/gcc-ar-15.com"
+      - "D:/MySoftware/VScode/MicrosoftVSCode/bin/gcc-ar-15.exe"
+      - "D:/MySoftware/VScode/MicrosoftVSCode/bin/gcc-ar-15"
+      - "D:/MySoftware/CMake/bin/gcc-ar-15.com"
+      - "D:/MySoftware/CMake/bin/gcc-ar-15.exe"
+      - "D:/MySoftware/CMake/bin/gcc-ar-15"
+      - "D:/MySoftware/Git/cmd/gcc-ar-15.com"
+      - "D:/MySoftware/Git/cmd/gcc-ar-15.exe"
+      - "D:/MySoftware/Git/cmd/gcc-ar-15"
+      - "D:/CMDer/gcc-ar-15.com"
+      - "D:/CMDer/gcc-ar-15.exe"
+      - "D:/CMDer/gcc-ar-15"
+      - "D:/MySoftware/TortoiseSVN/bin/gcc-ar-15.com"
+      - "D:/MySoftware/TortoiseSVN/bin/gcc-ar-15.exe"
+      - "D:/MySoftware/TortoiseSVN/bin/gcc-ar-15"
+      - "D:/Redis8.4.0/gcc-ar-15.com"
+      - "D:/Redis8.4.0/gcc-ar-15.exe"
+      - "D:/Redis8.4.0/gcc-ar-15"
+      - "D:/hiredis/gcc-ar-15.com"
+      - "D:/hiredis/gcc-ar-15.exe"
+      - "D:/hiredis/gcc-ar-15"
+      - "D:/MySoftware/Node.js/gcc-ar-15.com"
+      - "D:/MySoftware/Node.js/gcc-ar-15.exe"
+      - "D:/MySoftware/Node.js/gcc-ar-15"
+      - "C:/Users/50791/AppData/Local/Microsoft/WindowsApps/gcc-ar-15.com"
+      - "C:/Users/50791/AppData/Local/Microsoft/WindowsApps/gcc-ar-15.exe"
+      - "C:/Users/50791/AppData/Local/Microsoft/WindowsApps/gcc-ar-15"
+      - "C:/Users/50791/AppData/Local/Programs/Ollama/gcc-ar-15.com"
+      - "C:/Users/50791/AppData/Local/Programs/Ollama/gcc-ar-15.exe"
+      - "C:/Users/50791/AppData/Local/Programs/Ollama/gcc-ar-15"
+      - "D:/MySoftware/PyCharm/2025.2.4/bin/gcc-ar-15.com"
+      - "D:/MySoftware/PyCharm/2025.2.4/bin/gcc-ar-15.exe"
+      - "D:/MySoftware/PyCharm/2025.2.4/bin/gcc-ar-15"
+      - "D:/MySoftware/VScode/Microsoft VS Code/bin/gcc-ar-15.com"
+      - "D:/MySoftware/VScode/Microsoft VS Code/bin/gcc-ar-15.exe"
+      - "D:/MySoftware/VScode/Microsoft VS Code/bin/gcc-ar-15"
+      - "D:/AICodingAgent/26050301ewdrzxyxfwq/build/%DevEco Studio%/gcc-ar-15.com"
+      - "D:/AICodingAgent/26050301ewdrzxyxfwq/build/%DevEco Studio%/gcc-ar-15.exe"
+      - "D:/AICodingAgent/26050301ewdrzxyxfwq/build/%DevEco Studio%/gcc-ar-15"
+      - "C:/Users/50791/AppData/Roaming/npm/gcc-ar-15.com"
+      - "C:/Users/50791/AppData/Roaming/npm/gcc-ar-15.exe"
+      - "C:/Users/50791/AppData/Roaming/npm/gcc-ar-15"
+      - "D:/MySoftware/MSYS2/ucrt64/bin/gcc-ar15.com"
+      - "D:/MySoftware/MSYS2/ucrt64/bin/gcc-ar15.exe"
+      - "D:/MySoftware/MSYS2/ucrt64/bin/gcc-ar15"
+      - "C:/Users/50791/.trae-cn/tools/trae-gopls/current/gcc-ar15.com"
+      - "C:/Users/50791/.trae-cn/tools/trae-gopls/current/gcc-ar15.exe"
+      - "C:/Users/50791/.trae-cn/tools/trae-gopls/current/gcc-ar15"
+      - "C:/Users/50791/.trae-cn/sdks/workspaces/8a2d9077/versions/node/current/gcc-ar15.com"
+      - "C:/Users/50791/.trae-cn/sdks/workspaces/8a2d9077/versions/node/current/gcc-ar15.exe"
+      - "C:/Users/50791/.trae-cn/sdks/workspaces/8a2d9077/versions/node/current/gcc-ar15"
+      - "C:/Users/50791/.trae-cn/sdks/versions/node/current/gcc-ar15.com"
+      - "C:/Users/50791/.trae-cn/sdks/versions/node/current/gcc-ar15.exe"
+      - "C:/Users/50791/.trae-cn/sdks/versions/node/current/gcc-ar15"
+      - "C:/Windows/System32/gcc-ar15.com"
+      - "C:/Windows/System32/gcc-ar15.exe"
+      - "C:/Windows/System32/gcc-ar15"
+      - "C:/Windows/gcc-ar15.com"
+      - "C:/Windows/gcc-ar15.exe"
+      - "C:/Windows/gcc-ar15"
+      - "C:/Windows/System32/wbem/gcc-ar15.com"
+      - "C:/Windows/System32/wbem/gcc-ar15.exe"
+      - "C:/Windows/System32/wbem/gcc-ar15"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar15.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar15.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar15"
+      - "C:/Windows/System32/OpenSSH/gcc-ar15.com"
+      - "C:/Windows/System32/OpenSSH/gcc-ar15.exe"
+      - "C:/Windows/System32/OpenSSH/gcc-ar15"
+      - "D:/MySoftware/Python3139/Scripts/gcc-ar15.com"
+      - "D:/MySoftware/Python3139/Scripts/gcc-ar15.exe"
+      - "D:/MySoftware/Python3139/Scripts/gcc-ar15"
+      - "D:/MySoftware/Python3139/gcc-ar15.com"
+      - "D:/MySoftware/Python3139/gcc-ar15.exe"
+      - "D:/MySoftware/Python3139/gcc-ar15"
+      - "D:/MySoftware/VScode/MicrosoftVSCode/bin/gcc-ar15.com"
+      - "D:/MySoftware/VScode/MicrosoftVSCode/bin/gcc-ar15.exe"
+      - "D:/MySoftware/VScode/MicrosoftVSCode/bin/gcc-ar15"
+      - "D:/MySoftware/CMake/bin/gcc-ar15.com"
+      - "D:/MySoftware/CMake/bin/gcc-ar15.exe"
+      - "D:/MySoftware/CMake/bin/gcc-ar15"
+      - "D:/MySoftware/Git/cmd/gcc-ar15.com"
+      - "D:/MySoftware/Git/cmd/gcc-ar15.exe"
+      - "D:/MySoftware/Git/cmd/gcc-ar15"
+      - "D:/CMDer/gcc-ar15.com"
+      - "D:/CMDer/gcc-ar15.exe"
+      - "D:/CMDer/gcc-ar15"
+      - "D:/MySoftware/TortoiseSVN/bin/gcc-ar15.com"
+      - "D:/MySoftware/TortoiseSVN/bin/gcc-ar15.exe"
+      - "D:/MySoftware/TortoiseSVN/bin/gcc-ar15"
+      - "D:/Redis8.4.0/gcc-ar15.com"
+      - "D:/Redis8.4.0/gcc-ar15.exe"
+      - "D:/Redis8.4.0/gcc-ar15"
+      - "D:/hiredis/gcc-ar15.com"
+      - "D:/hiredis/gcc-ar15.exe"
+      - "D:/hiredis/gcc-ar15"
+      - "D:/MySoftware/Node.js/gcc-ar15.com"
+      - "D:/MySoftware/Node.js/gcc-ar15.exe"
+      - "D:/MySoftware/Node.js/gcc-ar15"
+      - "C:/Users/50791/AppData/Local/Microsoft/WindowsApps/gcc-ar15.com"
+      - "C:/Users/50791/AppData/Local/Microsoft/WindowsApps/gcc-ar15.exe"
+      - "C:/Users/50791/AppData/Local/Microsoft/WindowsApps/gcc-ar15"
+      - "C:/Users/50791/AppData/Local/Programs/Ollama/gcc-ar15.com"
+      - "C:/Users/50791/AppData/Local/Programs/Ollama/gcc-ar15.exe"
+      - "C:/Users/50791/AppData/Local/Programs/Ollama/gcc-ar15"
+      - "D:/MySoftware/PyCharm/2025.2.4/bin/gcc-ar15.com"
+      - "D:/MySoftware/PyCharm/2025.2.4/bin/gcc-ar15.exe"
+      - "D:/MySoftware/PyCharm/2025.2.4/bin/gcc-ar15"
+      - "D:/MySoftware/VScode/Microsoft VS Code/bin/gcc-ar15.com"
+      - "D:/MySoftware/VScode/Microsoft VS Code/bin/gcc-ar15.exe"
+      - "D:/MySoftware/VScode/Microsoft VS Code/bin/gcc-ar15"
+      - "D:/AICodingAgent/26050301ewdrzxyxfwq/build/%DevEco Studio%/gcc-ar15.com"
+      - "D:/AICodingAgent/26050301ewdrzxyxfwq/build/%DevEco Studio%/gcc-ar15.exe"
+      - "D:/AICodingAgent/26050301ewdrzxyxfwq/build/%DevEco Studio%/gcc-ar15"
+      - "C:/Users/50791/AppData/Roaming/npm/gcc-ar15.com"
+      - "C:/Users/50791/AppData/Roaming/npm/gcc-ar15.exe"
+      - "C:/Users/50791/AppData/Roaming/npm/gcc-ar15"
+      - "D:/MySoftware/MSYS2/ucrt64/bin/gcc-ar.com"
+    found: "D:/MySoftware/MSYS2/ucrt64/bin/gcc-ar.exe"
+    search_context:
+      ENV{PATH}:
+        - "c:\\\\Users\\\\50791\\\\.trae-cn\\\\tools\\\\trae-gopls\\\\current"
+        - "c:\\\\Users\\\\50791\\\\.trae-cn\\\\sdks\\\\workspaces\\\\8a2d9077\\\\versions\\\\node\\\\current"
+        - "c:\\\\Users\\\\50791\\\\.trae-cn\\\\sdks\\\\versions\\\\node\\\\current"
+        - "c:\\Users\\50791\\.trae-cn\\tools\\trae-gopls\\current"
+        - "c:\\Users\\50791\\.trae-cn\\sdks\\workspaces\\8a2d9077\\versions\\node\\current"
+        - "c:\\Users\\50791\\.trae-cn\\sdks\\versions\\node\\current"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "D:\\MySoftware\\Python3139\\Scripts\\"
+        - "D:\\MySoftware\\Python3139\\"
+        - "D:\\MySoftware\\VScode\\MicrosoftVSCode\\bin"
+        - "D:\\MySoftware\\CMake\\bin"
+        - "D:\\MySoftware\\Git\\cmd"
+        - "D:\\CMDer"
+        - "D:\\MySoftware\\MSYS2\\ucrt64\\bin"
+        - "D:\\MySoftware\\TortoiseSVN\\bin"
+        - "D:\\Redis8.4.0"
+        - "D:\\hiredis"
+        - "D:\\MySoftware\\Node.js\\"
+        - "C:\\Users\\50791\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\50791\\AppData\\Local\\Programs\\Ollama"
+        - "D:\\MySoftware\\PyCharm\\2025.2.4\\bin"
+        - "D:\\MySoftware\\VScode\\Microsoft VS Code\\bin"
+        - "%DevEco Studio%"
+        - "C:\\Users\\50791\\AppData\\Roaming\\npm"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "D:/MySoftware/CMake/share/cmake-4.1/Modules/Compiler/GNU-FindBinUtils.cmake:30 (find_program)"
+      - "D:/MySoftware/CMake/share/cmake-4.1/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER_RANLIB"
+    description: "A wrapper around 'ranlib' adding the appropriate '--plugin' option for the GCC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gcc-ranlib-15.2"
+      - "gcc-ranlib-15"
+      - "gcc-ranlib15"
+      - "gcc-ranlib"
+    candidate_directories:
+      - "D:/MySoftware/MSYS2/ucrt64/bin/"
+      - "C:/Users/50791/.trae-cn/tools/trae-gopls/current/"
+      - "C:/Users/50791/.trae-cn/sdks/workspaces/8a2d9077/versions/node/current/"
+      - "C:/Users/50791/.trae-cn/sdks/versions/node/current/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "D:/MySoftware/Python3139/Scripts/"
+      - "D:/MySoftware/Python3139/"
+      - "D:/MySoftware/VScode/MicrosoftVSCode/bin/"
+      - "D:/MySoftware/CMake/bin/"
+      - "D:/MySoftware/Git/cmd/"
+      - "D:/CMDer/"
+      - "D:/MySoftware/TortoiseSVN/bin/"
+      - "D:/Redis8.4.0/"
+      - "D:/hiredis/"
+      - "D:/MySoftware/Node.js/"
+      - "C:/Users/50791/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/50791/AppData/Local/Programs/Ollama/"
+      - "D:/MySoftware/PyCharm/2025.2.4/bin/"
+      - "D:/MySoftware/VScode/Microsoft VS Code/bin/"
+      - "D:/AICodingAgent/26050301ewdrzxyxfwq/build/%DevEco Studio%/"
+      - "C:/Users/50791/AppData/Roaming/npm/"
+    searched_directories:
+      - "D:/MySoftware/MSYS2/ucrt64/bin/gcc-ranlib-15.2.com"
+      - "D:/MySoftware/MSYS2/ucrt64/bin/gcc-ranlib-15.2.exe"
+      - "D:/MySoftware/MSYS2/ucrt64/bin/gcc-ranlib-15.2"
+      - "C:/Users/50791/.trae-cn/tools/trae-gopls/current/gcc-ranlib-15.2.com"
+      - "C:/Users/50791/.trae-cn/tools/trae-gopls/current/gcc-ranlib-15.2.exe"
+      - "C:/Users/50791/.trae-cn/tools/trae-gopls/current/gcc-ranlib-15.2"
+      - "C:/Users/50791/.trae-cn/sdks/workspaces/8a2d9077/versions/node/current/gcc-ranlib-15.2.com"
+      - "C:/Users/50791/.trae-cn/sdks/workspaces/8a2d9077/versions/node/current/gcc-ranlib-15.2.exe"
+      - "C:/Users/50791/.trae-cn/sdks/workspaces/8a2d9077/versions/node/current/gcc-ranlib-15.2"
+      - "C:/Users/50791/.trae-cn/sdks/versions/node/current/gcc-ranlib-15.2.com"
+      - "C:/Users/50791/.trae-cn/sdks/versions/node/current/gcc-ranlib-15.2.exe"
+      - "C:/Users/50791/.trae-cn/sdks/versions/node/current/gcc-ranlib-15.2"
+      - "C:/Windows/System32/gcc-ranlib-15.2.com"
+      - "C:/Windows/System32/gcc-ranlib-15.2.exe"
+      - "C:/Windows/System32/gcc-ranlib-15.2"
+      - "C:/Windows/gcc-ranlib-15.2.com"
+      - "C:/Windows/gcc-ranlib-15.2.exe"
+      - "C:/Windows/gcc-ranlib-15.2"
+      - "C:/Windows/System32/wbem/gcc-ranlib-15.2.com"
+      - "C:/Windows/System32/wbem/gcc-ranlib-15.2.exe"
+      - "C:/Windows/System32/wbem/gcc-ranlib-15.2"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib-15.2.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib-15.2.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib-15.2"
+      - "C:/Windows/System32/OpenSSH/gcc-ranlib-15.2.com"
+      - "C:/Windows/System32/OpenSSH/gcc-ranlib-15.2.exe"
+      - "C:/Windows/System32/OpenSSH/gcc-ranlib-15.2"
+      - "D:/MySoftware/Python3139/Scripts/gcc-ranlib-15.2.com"
+      - "D:/MySoftware/Python3139/Scripts/gcc-ranlib-15.2.exe"
+      - "D:/MySoftware/Python3139/Scripts/gcc-ranlib-15.2"
+      - "D:/MySoftware/Python3139/gcc-ranlib-15.2.com"
+      - "D:/MySoftware/Python3139/gcc-ranlib-15.2.exe"
+      - "D:/MySoftware/Python3139/gcc-ranlib-15.2"
+      - "D:/MySoftware/VScode/MicrosoftVSCode/bin/gcc-ranlib-15.2.com"
+      - "D:/MySoftware/VScode/MicrosoftVSCode/bin/gcc-ranlib-15.2.exe"
+      - "D:/MySoftware/VScode/MicrosoftVSCode/bin/gcc-ranlib-15.2"
+      - "D:/MySoftware/CMake/bin/gcc-ranlib-15.2.com"
+      - "D:/MySoftware/CMake/bin/gcc-ranlib-15.2.exe"
+      - "D:/MySoftware/CMake/bin/gcc-ranlib-15.2"
+      - "D:/MySoftware/Git/cmd/gcc-ranlib-15.2.com"
+      - "D:/MySoftware/Git/cmd/gcc-ranlib-15.2.exe"
+      - "D:/MySoftware/Git/cmd/gcc-ranlib-15.2"
+      - "D:/CMDer/gcc-ranlib-15.2.com"
+      - "D:/CMDer/gcc-ranlib-15.2.exe"
+      - "D:/CMDer/gcc-ranlib-15.2"
+      - "D:/MySoftware/TortoiseSVN/bin/gcc-ranlib-15.2.com"
+      - "D:/MySoftware/TortoiseSVN/bin/gcc-ranlib-15.2.exe"
+      - "D:/MySoftware/TortoiseSVN/bin/gcc-ranlib-15.2"
+      - "D:/Redis8.4.0/gcc-ranlib-15.2.com"
+      - "D:/Redis8.4.0/gcc-ranlib-15.2.exe"
+      - "D:/Redis8.4.0/gcc-ranlib-15.2"
+      - "D:/hiredis/gcc-ranlib-15.2.com"
+      - "D:/hiredis/gcc-ranlib-15.2.exe"
+      - "D:/hiredis/gcc-ranlib-15.2"
+      - "D:/MySoftware/Node.js/gcc-ranlib-15.2.com"
+      - "D:/MySoftware/Node.js/gcc-ranlib-15.2.exe"
+      - "D:/MySoftware/Node.js/gcc-ranlib-15.2"
+      - "C:/Users/50791/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-15.2.com"
+      - "C:/Users/50791/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-15.2.exe"
+      - "C:/Users/50791/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-15.2"
+      - "C:/Users/50791/AppData/Local/Programs/Ollama/gcc-ranlib-15.2.com"
+      - "C:/Users/50791/AppData/Local/Programs/Ollama/gcc-ranlib-15.2.exe"
+      - "C:/Users/50791/AppData/Local/Programs/Ollama/gcc-ranlib-15.2"
+      - "D:/MySoftware/PyCharm/2025.2.4/bin/gcc-ranlib-15.2.com"
+      - "D:/MySoftware/PyCharm/2025.2.4/bin/gcc-ranlib-15.2.exe"
+      - "D:/MySoftware/PyCharm/2025.2.4/bin/gcc-ranlib-15.2"
+      - "D:/MySoftware/VScode/Microsoft VS Code/bin/gcc-ranlib-15.2.com"
+      - "D:/MySoftware/VScode/Microsoft VS Code/bin/gcc-ranlib-15.2.exe"
+      - "D:/MySoftware/VScode/Microsoft VS Code/bin/gcc-ranlib-15.2"
+      - "D:/AICodingAgent/26050301ewdrzxyxfwq/build/%DevEco Studio%/gcc-ranlib-15.2.com"
+      - "D:/AICodingAgent/26050301ewdrzxyxfwq/build/%DevEco Studio%/gcc-ranlib-15.2.exe"
+      - "D:/AICodingAgent/26050301ewdrzxyxfwq/build/%DevEco Studio%/gcc-ranlib-15.2"
+      - "C:/Users/50791/AppData/Roaming/npm/gcc-ranlib-15.2.com"
+      - "C:/Users/50791/AppData/Roaming/npm/gcc-ranlib-15.2.exe"
+      - "C:/Users/50791/AppData/Roaming/npm/gcc-ranlib-15.2"
+      - "D:/MySoftware/MSYS2/ucrt64/bin/gcc-ranlib-15.com"
+      - "D:/MySoftware/MSYS2/ucrt64/bin/gcc-ranlib-15.exe"
+      - "D:/MySoftware/MSYS2/ucrt64/bin/gcc-ranlib-15"
+      - "C:/Users/50791/.trae-cn/tools/trae-gopls/current/gcc-ranlib-15.com"
+      - "C:/Users/50791/.trae-cn/tools/trae-gopls/current/gcc-ranlib-15.exe"
+      - "C:/Users/50791/.trae-cn/tools/trae-gopls/current/gcc-ranlib-15"
+      - "C:/Users/50791/.trae-cn/sdks/workspaces/8a2d9077/versions/node/current/gcc-ranlib-15.com"
+      - "C:/Users/50791/.trae-cn/sdks/workspaces/8a2d9077/versions/node/current/gcc-ranlib-15.exe"
+      - "C:/Users/50791/.trae-cn/sdks/workspaces/8a2d9077/versions/node/current/gcc-ranlib-15"
+      - "C:/Users/50791/.trae-cn/sdks/versions/node/current/gcc-ranlib-15.com"
+      - "C:/Users/50791/.trae-cn/sdks/versions/node/current/gcc-ranlib-15.exe"
+      - "C:/Users/50791/.trae-cn/sdks/versions/node/current/gcc-ranlib-15"
+      - "C:/Windows/System32/gcc-ranlib-15.com"
+      - "C:/Windows/System32/gcc-ranlib-15.exe"
+      - "C:/Windows/System32/gcc-ranlib-15"
+      - "C:/Windows/gcc-ranlib-15.com"
+      - "C:/Windows/gcc-ranlib-15.exe"
+      - "C:/Windows/gcc-ranlib-15"
+      - "C:/Windows/System32/wbem/gcc-ranlib-15.com"
+      - "C:/Windows/System32/wbem/gcc-ranlib-15.exe"
+      - "C:/Windows/System32/wbem/gcc-ranlib-15"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib-15.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib-15.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib-15"
+      - "C:/Windows/System32/OpenSSH/gcc-ranlib-15.com"
+      - "C:/Windows/System32/OpenSSH/gcc-ranlib-15.exe"
+      - "C:/Windows/System32/OpenSSH/gcc-ranlib-15"
+      - "D:/MySoftware/Python3139/Scripts/gcc-ranlib-15.com"
+      - "D:/MySoftware/Python3139/Scripts/gcc-ranlib-15.exe"
+      - "D:/MySoftware/Python3139/Scripts/gcc-ranlib-15"
+      - "D:/MySoftware/Python3139/gcc-ranlib-15.com"
+      - "D:/MySoftware/Python3139/gcc-ranlib-15.exe"
+      - "D:/MySoftware/Python3139/gcc-ranlib-15"
+      - "D:/MySoftware/VScode/MicrosoftVSCode/bin/gcc-ranlib-15.com"
+      - "D:/MySoftware/VScode/MicrosoftVSCode/bin/gcc-ranlib-15.exe"
+      - "D:/MySoftware/VScode/MicrosoftVSCode/bin/gcc-ranlib-15"
+      - "D:/MySoftware/CMake/bin/gcc-ranlib-15.com"
+      - "D:/MySoftware/CMake/bin/gcc-ranlib-15.exe"
+      - "D:/MySoftware/CMake/bin/gcc-ranlib-15"
+      - "D:/MySoftware/Git/cmd/gcc-ranlib-15.com"
+      - "D:/MySoftware/Git/cmd/gcc-ranlib-15.exe"
+      - "D:/MySoftware/Git/cmd/gcc-ranlib-15"
+      - "D:/CMDer/gcc-ranlib-15.com"
+      - "D:/CMDer/gcc-ranlib-15.exe"
+      - "D:/CMDer/gcc-ranlib-15"
+      - "D:/MySoftware/TortoiseSVN/bin/gcc-ranlib-15.com"
+      - "D:/MySoftware/TortoiseSVN/bin/gcc-ranlib-15.exe"
+      - "D:/MySoftware/TortoiseSVN/bin/gcc-ranlib-15"
+      - "D:/Redis8.4.0/gcc-ranlib-15.com"
+      - "D:/Redis8.4.0/gcc-ranlib-15.exe"
+      - "D:/Redis8.4.0/gcc-ranlib-15"
+      - "D:/hiredis/gcc-ranlib-15.com"
+      - "D:/hiredis/gcc-ranlib-15.exe"
+      - "D:/hiredis/gcc-ranlib-15"
+      - "D:/MySoftware/Node.js/gcc-ranlib-15.com"
+      - "D:/MySoftware/Node.js/gcc-ranlib-15.exe"
+      - "D:/MySoftware/Node.js/gcc-ranlib-15"
+      - "C:/Users/50791/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-15.com"
+      - "C:/Users/50791/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-15.exe"
+      - "C:/Users/50791/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-15"
+      - "C:/Users/50791/AppData/Local/Programs/Ollama/gcc-ranlib-15.com"
+      - "C:/Users/50791/AppData/Local/Programs/Ollama/gcc-ranlib-15.exe"
+      - "C:/Users/50791/AppData/Local/Programs/Ollama/gcc-ranlib-15"
+      - "D:/MySoftware/PyCharm/2025.2.4/bin/gcc-ranlib-15.com"
+      - "D:/MySoftware/PyCharm/2025.2.4/bin/gcc-ranlib-15.exe"
+      - "D:/MySoftware/PyCharm/2025.2.4/bin/gcc-ranlib-15"
+      - "D:/MySoftware/VScode/Microsoft VS Code/bin/gcc-ranlib-15.com"
+      - "D:/MySoftware/VScode/Microsoft VS Code/bin/gcc-ranlib-15.exe"
+      - "D:/MySoftware/VScode/Microsoft VS Code/bin/gcc-ranlib-15"
+      - "D:/AICodingAgent/26050301ewdrzxyxfwq/build/%DevEco Studio%/gcc-ranlib-15.com"
+      - "D:/AICodingAgent/26050301ewdrzxyxfwq/build/%DevEco Studio%/gcc-ranlib-15.exe"
+      - "D:/AICodingAgent/26050301ewdrzxyxfwq/build/%DevEco Studio%/gcc-ranlib-15"
+      - "C:/Users/50791/AppData/Roaming/npm/gcc-ranlib-15.com"
+      - "C:/Users/50791/AppData/Roaming/npm/gcc-ranlib-15.exe"
+      - "C:/Users/50791/AppData/Roaming/npm/gcc-ranlib-15"
+      - "D:/MySoftware/MSYS2/ucrt64/bin/gcc-ranlib15.com"
+      - "D:/MySoftware/MSYS2/ucrt64/bin/gcc-ranlib15.exe"
+      - "D:/MySoftware/MSYS2/ucrt64/bin/gcc-ranlib15"
+      - "C:/Users/50791/.trae-cn/tools/trae-gopls/current/gcc-ranlib15.com"
+      - "C:/Users/50791/.trae-cn/tools/trae-gopls/current/gcc-ranlib15.exe"
+      - "C:/Users/50791/.trae-cn/tools/trae-gopls/current/gcc-ranlib15"
+      - "C:/Users/50791/.trae-cn/sdks/workspaces/8a2d9077/versions/node/current/gcc-ranlib15.com"
+      - "C:/Users/50791/.trae-cn/sdks/workspaces/8a2d9077/versions/node/current/gcc-ranlib15.exe"
+      - "C:/Users/50791/.trae-cn/sdks/workspaces/8a2d9077/versions/node/current/gcc-ranlib15"
+      - "C:/Users/50791/.trae-cn/sdks/versions/node/current/gcc-ranlib15.com"
+      - "C:/Users/50791/.trae-cn/sdks/versions/node/current/gcc-ranlib15.exe"
+      - "C:/Users/50791/.trae-cn/sdks/versions/node/current/gcc-ranlib15"
+      - "C:/Windows/System32/gcc-ranlib15.com"
+      - "C:/Windows/System32/gcc-ranlib15.exe"
+      - "C:/Windows/System32/gcc-ranlib15"
+      - "C:/Windows/gcc-ranlib15.com"
+      - "C:/Windows/gcc-ranlib15.exe"
+      - "C:/Windows/gcc-ranlib15"
+      - "C:/Windows/System32/wbem/gcc-ranlib15.com"
+      - "C:/Windows/System32/wbem/gcc-ranlib15.exe"
+      - "C:/Windows/System32/wbem/gcc-ranlib15"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib15.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib15.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib15"
+      - "C:/Windows/System32/OpenSSH/gcc-ranlib15.com"
+      - "C:/Windows/System32/OpenSSH/gcc-ranlib15.exe"
+      - "C:/Windows/System32/OpenSSH/gcc-ranlib15"
+      - "D:/MySoftware/Python3139/Scripts/gcc-ranlib15.com"
+      - "D:/MySoftware/Python3139/Scripts/gcc-ranlib15.exe"
+      - "D:/MySoftware/Python3139/Scripts/gcc-ranlib15"
+      - "D:/MySoftware/Python3139/gcc-ranlib15.com"
+      - "D:/MySoftware/Python3139/gcc-ranlib15.exe"
+      - "D:/MySoftware/Python3139/gcc-ranlib15"
+      - "D:/MySoftware/VScode/MicrosoftVSCode/bin/gcc-ranlib15.com"
+      - "D:/MySoftware/VScode/MicrosoftVSCode/bin/gcc-ranlib15.exe"
+      - "D:/MySoftware/VScode/MicrosoftVSCode/bin/gcc-ranlib15"
+      - "D:/MySoftware/CMake/bin/gcc-ranlib15.com"
+      - "D:/MySoftware/CMake/bin/gcc-ranlib15.exe"
+      - "D:/MySoftware/CMake/bin/gcc-ranlib15"
+      - "D:/MySoftware/Git/cmd/gcc-ranlib15.com"
+      - "D:/MySoftware/Git/cmd/gcc-ranlib15.exe"
+      - "D:/MySoftware/Git/cmd/gcc-ranlib15"
+      - "D:/CMDer/gcc-ranlib15.com"
+      - "D:/CMDer/gcc-ranlib15.exe"
+      - "D:/CMDer/gcc-ranlib15"
+      - "D:/MySoftware/TortoiseSVN/bin/gcc-ranlib15.com"
+      - "D:/MySoftware/TortoiseSVN/bin/gcc-ranlib15.exe"
+      - "D:/MySoftware/TortoiseSVN/bin/gcc-ranlib15"
+      - "D:/Redis8.4.0/gcc-ranlib15.com"
+      - "D:/Redis8.4.0/gcc-ranlib15.exe"
+      - "D:/Redis8.4.0/gcc-ranlib15"
+      - "D:/hiredis/gcc-ranlib15.com"
+      - "D:/hiredis/gcc-ranlib15.exe"
+      - "D:/hiredis/gcc-ranlib15"
+      - "D:/MySoftware/Node.js/gcc-ranlib15.com"
+      - "D:/MySoftware/Node.js/gcc-ranlib15.exe"
+      - "D:/MySoftware/Node.js/gcc-ranlib15"
+      - "C:/Users/50791/AppData/Local/Microsoft/WindowsApps/gcc-ranlib15.com"
+      - "C:/Users/50791/AppData/Local/Microsoft/WindowsApps/gcc-ranlib15.exe"
+      - "C:/Users/50791/AppData/Local/Microsoft/WindowsApps/gcc-ranlib15"
+      - "C:/Users/50791/AppData/Local/Programs/Ollama/gcc-ranlib15.com"
+      - "C:/Users/50791/AppData/Local/Programs/Ollama/gcc-ranlib15.exe"
+      - "C:/Users/50791/AppData/Local/Programs/Ollama/gcc-ranlib15"
+      - "D:/MySoftware/PyCharm/2025.2.4/bin/gcc-ranlib15.com"
+      - "D:/MySoftware/PyCharm/2025.2.4/bin/gcc-ranlib15.exe"
+      - "D:/MySoftware/PyCharm/2025.2.4/bin/gcc-ranlib15"
+      - "D:/MySoftware/VScode/Microsoft VS Code/bin/gcc-ranlib15.com"
+      - "D:/MySoftware/VScode/Microsoft VS Code/bin/gcc-ranlib15.exe"
+      - "D:/MySoftware/VScode/Microsoft VS Code/bin/gcc-ranlib15"
+      - "D:/AICodingAgent/26050301ewdrzxyxfwq/build/%DevEco Studio%/gcc-ranlib15.com"
+      - "D:/AICodingAgent/26050301ewdrzxyxfwq/build/%DevEco Studio%/gcc-ranlib15.exe"
+      - "D:/AICodingAgent/26050301ewdrzxyxfwq/build/%DevEco Studio%/gcc-ranlib15"
+      - "C:/Users/50791/AppData/Roaming/npm/gcc-ranlib15.com"
+      - "C:/Users/50791/AppData/Roaming/npm/gcc-ranlib15.exe"
+      - "C:/Users/50791/AppData/Roaming/npm/gcc-ranlib15"
+      - "D:/MySoftware/MSYS2/ucrt64/bin/gcc-ranlib.com"
+    found: "D:/MySoftware/MSYS2/ucrt64/bin/gcc-ranlib.exe"
+    search_context:
+      ENV{PATH}:
+        - "c:\\\\Users\\\\50791\\\\.trae-cn\\\\tools\\\\trae-gopls\\\\current"
+        - "c:\\\\Users\\\\50791\\\\.trae-cn\\\\sdks\\\\workspaces\\\\8a2d9077\\\\versions\\\\node\\\\current"
+        - "c:\\\\Users\\\\50791\\\\.trae-cn\\\\sdks\\\\versions\\\\node\\\\current"
+        - "c:\\Users\\50791\\.trae-cn\\tools\\trae-gopls\\current"
+        - "c:\\Users\\50791\\.trae-cn\\sdks\\workspaces\\8a2d9077\\versions\\node\\current"
+        - "c:\\Users\\50791\\.trae-cn\\sdks\\versions\\node\\current"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "D:\\MySoftware\\Python3139\\Scripts\\"
+        - "D:\\MySoftware\\Python3139\\"
+        - "D:\\MySoftware\\VScode\\MicrosoftVSCode\\bin"
+        - "D:\\MySoftware\\CMake\\bin"
+        - "D:\\MySoftware\\Git\\cmd"
+        - "D:\\CMDer"
+        - "D:\\MySoftware\\MSYS2\\ucrt64\\bin"
+        - "D:\\MySoftware\\TortoiseSVN\\bin"
+        - "D:\\Redis8.4.0"
+        - "D:\\hiredis"
+        - "D:\\MySoftware\\Node.js\\"
+        - "C:\\Users\\50791\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\50791\\AppData\\Local\\Programs\\Ollama"
+        - "D:\\MySoftware\\PyCharm\\2025.2.4\\bin"
+        - "D:\\MySoftware\\VScode\\Microsoft VS Code\\bin"
+        - "%DevEco Studio%"
+        - "C:\\Users\\50791\\AppData\\Roaming\\npm"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "D:/MySoftware/CMake/share/cmake-4.1/Modules/CMakeDetermineRCCompiler.cmake:40 (find_program)"
+      - "D:/MySoftware/CMake/share/cmake-4.1/Modules/Platform/Windows-GNU.cmake:167 (enable_language)"
+      - "D:/MySoftware/CMake/share/cmake-4.1/Modules/Platform/Windows-GNU-CXX.cmake:2 (__windows_compiler_gnu)"
+      - "D:/MySoftware/CMake/share/cmake-4.1/Modules/CMakeCXXInformation.cmake:48 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_RC_COMPILER"
+    description: "RC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "windres"
+      - "windres"
+    candidate_directories:
+      - "C:/Users/50791/.trae-cn/tools/trae-gopls/current/"
+      - "C:/Users/50791/.trae-cn/sdks/workspaces/8a2d9077/versions/node/current/"
+      - "C:/Users/50791/.trae-cn/sdks/versions/node/current/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "D:/MySoftware/Python3139/Scripts/"
+      - "D:/MySoftware/Python3139/"
+      - "D:/MySoftware/VScode/MicrosoftVSCode/bin/"
+      - "D:/MySoftware/CMake/bin/"
+      - "D:/MySoftware/Git/cmd/"
+      - "D:/CMDer/"
+      - "D:/MySoftware/MSYS2/ucrt64/bin/"
+      - "D:/MySoftware/TortoiseSVN/bin/"
+      - "D:/Redis8.4.0/"
+      - "D:/hiredis/"
+      - "D:/MySoftware/Node.js/"
+      - "C:/Users/50791/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/50791/AppData/Local/Programs/Ollama/"
+      - "D:/MySoftware/PyCharm/2025.2.4/bin/"
+      - "D:/MySoftware/VScode/Microsoft VS Code/bin/"
+      - "D:/AICodingAgent/26050301ewdrzxyxfwq/build/%DevEco Studio%/"
+      - "C:/Users/50791/AppData/Roaming/npm/"
+      - "C:/Program Files/bin/"
+      - "C:/Program Files/sbin/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/bin/"
+      - "C:/Program Files (x86)/sbin/"
+      - "C:/Program Files (x86)/"
+      - "D:/MySoftware/CMake/bin/"
+      - "D:/MySoftware/CMake/sbin/"
+      - "D:/MySoftware/CMake/"
+      - "C:/Program Files (x86)/MMOServer/bin/"
+      - "C:/Program Files (x86)/MMOServer/sbin/"
+      - "C:/Program Files (x86)/MMOServer/"
+    searched_directories:
+      - "C:/Users/50791/.trae-cn/tools/trae-gopls/current/windres.com"
+      - "C:/Users/50791/.trae-cn/tools/trae-gopls/current/windres.exe"
+      - "C:/Users/50791/.trae-cn/tools/trae-gopls/current/windres"
+      - "C:/Users/50791/.trae-cn/sdks/workspaces/8a2d9077/versions/node/current/windres.com"
+      - "C:/Users/50791/.trae-cn/sdks/workspaces/8a2d9077/versions/node/current/windres.exe"
+      - "C:/Users/50791/.trae-cn/sdks/workspaces/8a2d9077/versions/node/current/windres"
+      - "C:/Users/50791/.trae-cn/sdks/versions/node/current/windres.com"
+      - "C:/Users/50791/.trae-cn/sdks/versions/node/current/windres.exe"
+      - "C:/Users/50791/.trae-cn/sdks/versions/node/current/windres"
+      - "C:/Windows/System32/windres.com"
+      - "C:/Windows/System32/windres.exe"
+      - "C:/Windows/System32/windres"
+      - "C:/Windows/windres.com"
+      - "C:/Windows/windres.exe"
+      - "C:/Windows/windres"
+      - "C:/Windows/System32/wbem/windres.com"
+      - "C:/Windows/System32/wbem/windres.exe"
+      - "C:/Windows/System32/wbem/windres"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/windres.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/windres.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/windres"
+      - "C:/Windows/System32/OpenSSH/windres.com"
+      - "C:/Windows/System32/OpenSSH/windres.exe"
+      - "C:/Windows/System32/OpenSSH/windres"
+      - "D:/MySoftware/Python3139/Scripts/windres.com"
+      - "D:/MySoftware/Python3139/Scripts/windres.exe"
+      - "D:/MySoftware/Python3139/Scripts/windres"
+      - "D:/MySoftware/Python3139/windres.com"
+      - "D:/MySoftware/Python3139/windres.exe"
+      - "D:/MySoftware/Python3139/windres"
+      - "D:/MySoftware/VScode/MicrosoftVSCode/bin/windres.com"
+      - "D:/MySoftware/VScode/MicrosoftVSCode/bin/windres.exe"
+      - "D:/MySoftware/VScode/MicrosoftVSCode/bin/windres"
+      - "D:/MySoftware/CMake/bin/windres.com"
+      - "D:/MySoftware/CMake/bin/windres.exe"
+      - "D:/MySoftware/CMake/bin/windres"
+      - "D:/MySoftware/Git/cmd/windres.com"
+      - "D:/MySoftware/Git/cmd/windres.exe"
+      - "D:/MySoftware/Git/cmd/windres"
+      - "D:/CMDer/windres.com"
+      - "D:/CMDer/windres.exe"
+      - "D:/CMDer/windres"
+      - "D:/MySoftware/MSYS2/ucrt64/bin/windres.com"
+    found: "D:/MySoftware/MSYS2/ucrt64/bin/windres.exe"
+    search_context:
+      ENV{PATH}:
+        - "c:\\\\Users\\\\50791\\\\.trae-cn\\\\tools\\\\trae-gopls\\\\current"
+        - "c:\\\\Users\\\\50791\\\\.trae-cn\\\\sdks\\\\workspaces\\\\8a2d9077\\\\versions\\\\node\\\\current"
+        - "c:\\\\Users\\\\50791\\\\.trae-cn\\\\sdks\\\\versions\\\\node\\\\current"
+        - "c:\\Users\\50791\\.trae-cn\\tools\\trae-gopls\\current"
+        - "c:\\Users\\50791\\.trae-cn\\sdks\\workspaces\\8a2d9077\\versions\\node\\current"
+        - "c:\\Users\\50791\\.trae-cn\\sdks\\versions\\node\\current"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "D:\\MySoftware\\Python3139\\Scripts\\"
+        - "D:\\MySoftware\\Python3139\\"
+        - "D:\\MySoftware\\VScode\\MicrosoftVSCode\\bin"
+        - "D:\\MySoftware\\CMake\\bin"
+        - "D:\\MySoftware\\Git\\cmd"
+        - "D:\\CMDer"
+        - "D:\\MySoftware\\MSYS2\\ucrt64\\bin"
+        - "D:\\MySoftware\\TortoiseSVN\\bin"
+        - "D:\\Redis8.4.0"
+        - "D:\\hiredis"
+        - "D:\\MySoftware\\Node.js\\"
+        - "C:\\Users\\50791\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\50791\\AppData\\Local\\Programs\\Ollama"
+        - "D:\\MySoftware\\PyCharm\\2025.2.4\\bin"
+        - "D:\\MySoftware\\VScode\\Microsoft VS Code\\bin"
+        - "%DevEco Studio%"
+        - "C:\\Users\\50791\\AppData\\Roaming\\npm"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/MMOServer"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "D:/MySoftware/CMake"
+        - "C:/Program Files (x86)/MMOServer"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "D:/MySoftware/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "D:/MySoftware/CMake/share/cmake-4.1/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "D:/AICodingAgent/26050301ewdrzxyxfwq/build/CMakeFiles/CMakeScratch/TryCompile-vb6xff"
+      binary: "D:/AICodingAgent/26050301ewdrzxyxfwq/build/CMakeFiles/CMakeScratch/TryCompile-vb6xff"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/AICodingAgent/26050301ewdrzxyxfwq/build/CMakeFiles/CMakeScratch/TryCompile-vb6xff'
+        
+        Run Build Command(s): D:/MySoftware/CMake/bin/cmake.exe -E env VERBOSE=1 D:/MySoftware/MSYS2/ucrt64/bin/mingw32-make.exe -f Makefile cmTC_1093c/fast
+        D:/MySoftware/MSYS2/ucrt64/bin/mingw32-make.exe  -f CMakeFiles\\cmTC_1093c.dir\\build.make CMakeFiles/cmTC_1093c.dir/build
+        mingw32-make[1]: Entering directory 'D:/AICodingAgent/26050301ewdrzxyxfwq/build/CMakeFiles/CMakeScratch/TryCompile-vb6xff'
+        Building CXX object CMakeFiles/cmTC_1093c.dir/CMakeCXXCompilerABI.cpp.obj
+        D:\\MySoftware\\MSYS2\\ucrt64\\bin\\c++.exe   -v -o CMakeFiles\\cmTC_1093c.dir\\CMakeCXXCompilerABI.cpp.obj -c D:\\MySoftware\\CMake\\share\\cmake-4.1\\Modules\\CMakeCXXCompilerABI.cpp
+        Using built-in specs.
+        COLLECT_GCC=D:\\MySoftware\\MSYS2\\ucrt64\\bin\\c++.exe
+        Target: x86_64-w64-mingw32
+        Configured with: ../gcc-15.2.0/configure --prefix=/ucrt64 --with-local-prefix=/ucrt64/local --with-native-system-header-dir=/ucrt64/include --libexecdir=/ucrt64/lib --enable-bootstrap --enable-checking=release --with-arch=nocona --with-tune=generic --enable-mingw-wildcard --enable-languages=c,lto,c++,fortran,ada,objc,obj-c++,jit --enable-shared --enable-static --enable-libatomic --enable-threads=posix --enable-graphite --enable-fully-dynamic-string --enable-libstdcxx-backtrace=yes --enable-libstdcxx-filesystem-ts --enable-libstdcxx-time --disable-libstdcxx-pch --enable-lto --enable-libgomp --disable-libssp --disable-multilib --disable-rpath --disable-win32-registry --disable-nls --disable-werror --disable-symvers --with-libiconv --with-system-zlib --with-gmp=/ucrt64 --with-mpfr=/ucrt64 --with-mpc=/ucrt64 --with-isl=/ucrt64 --with-pkgversion='Rev9, Built by MSYS2 project' --with-bugurl=https://github.com/msys2/MINGW-packages/issues --with-gnu-as --with-gnu-ld --with-libstdcxx-zoneinfo=yes --disable-libstdcxx-debug --enable-plugin --with-boot-ldflags=-static-libstdc++ --with-stage1-ldflags=-static-libstdc++
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 15.2.0 (Rev9, Built by MSYS2 project) 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_1093c.dir\\CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=nocona' '-dumpdir' 'CMakeFiles\\cmTC_1093c.dir\\'
+         D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/cc1plus.exe -quiet -v -iprefix D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/ -D_REENTRANT D:\\MySoftware\\CMake\\share\\cmake-4.1\\Modules\\CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles\\cmTC_1093c.dir\\ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=nocona -version -o C:\\Users\\50791\\AppData\\Local\\Temp\\ccq1Al2d.s
+        GNU C++17 (Rev9, Built by MSYS2 project) version 15.2.0 (x86_64-w64-mingw32)
+        	compiled by GNU C version 15.2.0, GMP version 6.3.0, MPFR version 4.2.2, MPC version 1.3.1, isl version isl-0.27-GMP
+        
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring nonexistent directory "D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/include"
+        ignoring duplicate directory "D:/MySoftware/MSYS2/ucrt64/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../include/c++/15.2.0"
+        ignoring duplicate directory "D:/MySoftware/MSYS2/ucrt64/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../include/c++/15.2.0/x86_64-w64-mingw32"
+        ignoring duplicate directory "D:/MySoftware/MSYS2/ucrt64/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../include/c++/15.2.0/backward"
+        ignoring duplicate directory "D:/MySoftware/MSYS2/ucrt64/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/15.2.0/include"
+        ignoring nonexistent directory "D:/M/msys64/ucrt64/include"
+        ignoring nonexistent directory "/ucrt64/include"
+        ignoring duplicate directory "D:/MySoftware/MSYS2/ucrt64/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/15.2.0/include-fixed"
+        ignoring nonexistent directory "D:/MySoftware/MSYS2/ucrt64/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/include"
+        ignoring nonexistent directory "D:/M/msys64/ucrt64/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../include/c++/15.2.0
+         D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../include/c++/15.2.0/x86_64-w64-mingw32
+         D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../include/c++/15.2.0/backward
+         D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/include
+         D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../include
+         D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/include-fixed
+        End of search list.
+        Compiler executable checksum: 9d5821ae7a0b2aaed6507e115d26c620
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_1093c.dir\\CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=nocona' '-dumpdir' 'CMakeFiles\\cmTC_1093c.dir\\'
+         D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/bin/as.exe -v -o CMakeFiles\\cmTC_1093c.dir\\CMakeCXXCompilerABI.cpp.obj C:\\Users\\50791\\AppData\\Local\\Temp\\ccq1Al2d.s
+        GNU assembler version 2.45.1 (x86_64-w64-mingw32) using BFD version (GNU Binutils) 2.45.1
+        COMPILER_PATH=D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/;D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/;D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/bin/
+        LIBRARY_PATH=D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/;D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/;D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib/;D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib/;D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/;D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_1093c.dir\\CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=nocona' '-dumpdir' 'CMakeFiles\\cmTC_1093c.dir\\CMakeCXXCompilerABI.cpp.'
+        Linking CXX executable cmTC_1093c.exe
+        D:\\MySoftware\\CMake\\bin\\cmake.exe -E cmake_link_script CMakeFiles\\cmTC_1093c.dir\\link.txt --verbose=1
+        Using built-in specs.
+        COLLECT_GCC=D:\\MySoftware\\MSYS2\\ucrt64\\bin\\c++.exe
+        COLLECT_LTO_WRAPPER=D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/lto-wrapper.exe
+        Target: x86_64-w64-mingw32
+        Configured with: ../gcc-15.2.0/configure --prefix=/ucrt64 --with-local-prefix=/ucrt64/local --with-native-system-header-dir=/ucrt64/include --libexecdir=/ucrt64/lib --enable-bootstrap --enable-checking=release --with-arch=nocona --with-tune=generic --enable-mingw-wildcard --enable-languages=c,lto,c++,fortran,ada,objc,obj-c++,jit --enable-shared --enable-static --enable-libatomic --enable-threads=posix --enable-graphite --enable-fully-dynamic-string --enable-libstdcxx-backtrace=yes --enable-libstdcxx-filesystem-ts --enable-libstdcxx-time --disable-libstdcxx-pch --enable-lto --enable-libgomp --disable-libssp --disable-multilib --disable-rpath --disable-win32-registry --disable-nls --disable-werror --disable-symvers --with-libiconv --with-system-zlib --with-gmp=/ucrt64 --with-mpfr=/ucrt64 --with-mpc=/ucrt64 --with-isl=/ucrt64 --with-pkgversion='Rev9, Built by MSYS2 project' --with-bugurl=https://github.com/msys2/MINGW-packages/issues --with-gnu-as --with-gnu-ld --with-libstdcxx-zoneinfo=yes --disable-libstdcxx-debug --enable-plugin --with-boot-ldflags=-static-libstdc++ --with-stage1-ldflags=-static-libstdc++
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 15.2.0 (Rev9, Built by MSYS2 project) 
+        COMPILER_PATH=D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/;D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/;D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/bin/
+        LIBRARY_PATH=D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/;D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/;D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib/;D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib/;D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/;D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_1093c.exe' '-shared-libgcc' '-mtune=generic' '-march=nocona' '-dumpdir' 'cmTC_1093c.'
+         D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/collect2.exe -plugin D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/liblto_plugin.dll -plugin-opt=D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\50791\\AppData\\Local\\Temp\\ccBOZlFS.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -m i386pep -Bdynamic -o cmTC_1093c.exe D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib/crt2.o D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtbegin.o -LD:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0 -LD:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc -LD:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LD:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib -LD:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib -LD:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../.. -v --whole-archive CMakeFiles\\cmTC_1093c.dir/objects.a --no-whole-archive --out-implib libcmTC_1093c.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib/default-manifest.o D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtend.o
+        collect2 version 15.2.0
+        D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe -plugin D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/liblto_plugin.dll -plugin-opt=D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\50791\\AppData\\Local\\Temp\\ccBOZlFS.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -m i386pep -Bdynamic -o cmTC_1093c.exe D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib/crt2.o D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtbegin.o -LD:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0 -LD:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc -LD:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LD:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib -LD:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib -LD:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../.. -v --whole-archive CMakeFiles\\cmTC_1093c.dir/objects.a --no-whole-archive --out-implib libcmTC_1093c.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib/default-manifest.o D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtend.o
+        GNU ld (GNU Binutils) 2.45.1
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_1093c.exe' '-shared-libgcc' '-mtune=generic' '-march=nocona' '-dumpdir' 'cmTC_1093c.'
+        D:\\MySoftware\\CMake\\bin\\cmake.exe -E rm -f CMakeFiles\\cmTC_1093c.dir/objects.a
+        D:\\MySoftware\\MSYS2\\ucrt64\\bin\\ar.exe qc CMakeFiles\\cmTC_1093c.dir/objects.a @CMakeFiles\\cmTC_1093c.dir\\objects1.rsp
+        D:\\MySoftware\\MSYS2\\ucrt64\\bin\\c++.exe  -v -Wl,-v -Wl,--whole-archive CMakeFiles\\cmTC_1093c.dir/objects.a -Wl,--no-whole-archive -o cmTC_1093c.exe -Wl,--out-implib,libcmTC_1093c.dll.a -Wl,--major-image-version,0,--minor-image-version,0
+        mingw32-make[1]: Leaving directory 'D:/AICodingAgent/26050301ewdrzxyxfwq/build/CMakeFiles/CMakeScratch/TryCompile-vb6xff'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "D:/MySoftware/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerABI.cmake:217 (message)"
+      - "D:/MySoftware/CMake/share/cmake-4.1/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed CXX implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../include/c++/15.2.0]
+          add: [D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../include/c++/15.2.0/x86_64-w64-mingw32]
+          add: [D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../include/c++/15.2.0/backward]
+          add: [D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/include]
+          add: [D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../include]
+          add: [D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/include-fixed]
+        end of search list found
+        collapse include dir [D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../include/c++/15.2.0] ==> [D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0]
+        collapse include dir [D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../include/c++/15.2.0/x86_64-w64-mingw32] ==> [D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/x86_64-w64-mingw32]
+        collapse include dir [D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../include/c++/15.2.0/backward] ==> [D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/backward]
+        collapse include dir [D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/include] ==> [D:/MySoftware/MSYS2/ucrt64/lib/gcc/x86_64-w64-mingw32/15.2.0/include]
+        collapse include dir [D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../include] ==> [D:/MySoftware/MSYS2/ucrt64/include]
+        collapse include dir [D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/include-fixed] ==> [D:/MySoftware/MSYS2/ucrt64/lib/gcc/x86_64-w64-mingw32/15.2.0/include-fixed]
+        implicit include dirs: [D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0;D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/x86_64-w64-mingw32;D:/MySoftware/MSYS2/ucrt64/include/c++/15.2.0/backward;D:/MySoftware/MSYS2/ucrt64/lib/gcc/x86_64-w64-mingw32/15.2.0/include;D:/MySoftware/MSYS2/ucrt64/include;D:/MySoftware/MSYS2/ucrt64/lib/gcc/x86_64-w64-mingw32/15.2.0/include-fixed]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "D:/MySoftware/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerABI.cmake:253 (message)"
+      - "D:/MySoftware/CMake/share/cmake-4.1/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
+        ignore line: [Change Dir: 'D:/AICodingAgent/26050301ewdrzxyxfwq/build/CMakeFiles/CMakeScratch/TryCompile-vb6xff']
+        ignore line: []
+        ignore line: [Run Build Command(s): D:/MySoftware/CMake/bin/cmake.exe -E env VERBOSE=1 D:/MySoftware/MSYS2/ucrt64/bin/mingw32-make.exe -f Makefile cmTC_1093c/fast]
+        ignore line: [D:/MySoftware/MSYS2/ucrt64/bin/mingw32-make.exe  -f CMakeFiles\\cmTC_1093c.dir\\build.make CMakeFiles/cmTC_1093c.dir/build]
+        ignore line: [mingw32-make[1]: Entering directory 'D:/AICodingAgent/26050301ewdrzxyxfwq/build/CMakeFiles/CMakeScratch/TryCompile-vb6xff']
+        ignore line: [Building CXX object CMakeFiles/cmTC_1093c.dir/CMakeCXXCompilerABI.cpp.obj]
+        ignore line: [D:\\MySoftware\\MSYS2\\ucrt64\\bin\\c++.exe   -v -o CMakeFiles\\cmTC_1093c.dir\\CMakeCXXCompilerABI.cpp.obj -c D:\\MySoftware\\CMake\\share\\cmake-4.1\\Modules\\CMakeCXXCompilerABI.cpp]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=D:\\MySoftware\\MSYS2\\ucrt64\\bin\\c++.exe]
+        ignore line: [Target: x86_64-w64-mingw32]
+        ignore line: [Configured with: ../gcc-15.2.0/configure --prefix=/ucrt64 --with-local-prefix=/ucrt64/local --with-native-system-header-dir=/ucrt64/include --libexecdir=/ucrt64/lib --enable-bootstrap --enable-checking=release --with-arch=nocona --with-tune=generic --enable-mingw-wildcard --enable-languages=c,lto,c++,fortran,ada,objc,obj-c++,jit --enable-shared --enable-static --enable-libatomic --enable-threads=posix --enable-graphite --enable-fully-dynamic-string --enable-libstdcxx-backtrace=yes --enable-libstdcxx-filesystem-ts --enable-libstdcxx-time --disable-libstdcxx-pch --enable-lto --enable-libgomp --disable-libssp --disable-multilib --disable-rpath --disable-win32-registry --disable-nls --disable-werror --disable-symvers --with-libiconv --with-system-zlib --with-gmp=/ucrt64 --with-mpfr=/ucrt64 --with-mpc=/ucrt64 --with-isl=/ucrt64 --with-pkgversion='Rev9, Built by MSYS2 project' --with-bugurl=https://github.com/msys2/MINGW-packages/issues --with-gnu-as --with-gnu-ld --with-libstdcxx-zoneinfo=yes --disable-libstdcxx-debug --enable-plugin --with-boot-ldflags=-static-libstdc++ --with-stage1-ldflags=-static-libstdc++]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 15.2.0 (Rev9  Built by MSYS2 project) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_1093c.dir\\CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=nocona' '-dumpdir' 'CMakeFiles\\cmTC_1093c.dir\\']
+        ignore line: [ D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/cc1plus.exe -quiet -v -iprefix D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/ -D_REENTRANT D:\\MySoftware\\CMake\\share\\cmake-4.1\\Modules\\CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles\\cmTC_1093c.dir\\ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=nocona -version -o C:\\Users\\50791\\AppData\\Local\\Temp\\ccq1Al2d.s]
+        ignore line: [GNU C++17 (Rev9  Built by MSYS2 project) version 15.2.0 (x86_64-w64-mingw32)]
+        ignore line: [	compiled by GNU C version 15.2.0  GMP version 6.3.0  MPFR version 4.2.2  MPC version 1.3.1  isl version isl-0.27-GMP]
+        ignore line: []
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring nonexistent directory "D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/include"]
+        ignore line: [ignoring duplicate directory "D:/MySoftware/MSYS2/ucrt64/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../include/c++/15.2.0"]
+        ignore line: [ignoring duplicate directory "D:/MySoftware/MSYS2/ucrt64/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../include/c++/15.2.0/x86_64-w64-mingw32"]
+        ignore line: [ignoring duplicate directory "D:/MySoftware/MSYS2/ucrt64/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../include/c++/15.2.0/backward"]
+        ignore line: [ignoring duplicate directory "D:/MySoftware/MSYS2/ucrt64/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/15.2.0/include"]
+        ignore line: [ignoring nonexistent directory "D:/M/msys64/ucrt64/include"]
+        ignore line: [ignoring nonexistent directory "/ucrt64/include"]
+        ignore line: [ignoring duplicate directory "D:/MySoftware/MSYS2/ucrt64/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/15.2.0/include-fixed"]
+        ignore line: [ignoring nonexistent directory "D:/MySoftware/MSYS2/ucrt64/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/include"]
+        ignore line: [ignoring nonexistent directory "D:/M/msys64/ucrt64/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../include/c++/15.2.0]
+        ignore line: [ D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../include/c++/15.2.0/x86_64-w64-mingw32]
+        ignore line: [ D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../include/c++/15.2.0/backward]
+        ignore line: [ D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/include]
+        ignore line: [ D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../include]
+        ignore line: [ D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/include-fixed]
+        ignore line: [End of search list.]
+        ignore line: [Compiler executable checksum: 9d5821ae7a0b2aaed6507e115d26c620]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_1093c.dir\\CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=nocona' '-dumpdir' 'CMakeFiles\\cmTC_1093c.dir\\']
+        ignore line: [ D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/bin/as.exe -v -o CMakeFiles\\cmTC_1093c.dir\\CMakeCXXCompilerABI.cpp.obj C:\\Users\\50791\\AppData\\Local\\Temp\\ccq1Al2d.s]
+        ignore line: [GNU assembler version 2.45.1 (x86_64-w64-mingw32) using BFD version (GNU Binutils) 2.45.1]
+        ignore line: [COMPILER_PATH=D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/]
+        ignore line: [D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/]
+        ignore line: [D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/bin/]
+        ignore line: [LIBRARY_PATH=D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/]
+        ignore line: [D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/]
+        ignore line: [D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib/]
+        ignore line: [D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib/]
+        ignore line: [D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/]
+        ignore line: [D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_1093c.dir\\CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=nocona' '-dumpdir' 'CMakeFiles\\cmTC_1093c.dir\\CMakeCXXCompilerABI.cpp.']
+        ignore line: [Linking CXX executable cmTC_1093c.exe]
+        ignore line: [D:\\MySoftware\\CMake\\bin\\cmake.exe -E cmake_link_script CMakeFiles\\cmTC_1093c.dir\\link.txt --verbose=1]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=D:\\MySoftware\\MSYS2\\ucrt64\\bin\\c++.exe]
+        ignore line: [COLLECT_LTO_WRAPPER=D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/lto-wrapper.exe]
+        ignore line: [Target: x86_64-w64-mingw32]
+        ignore line: [Configured with: ../gcc-15.2.0/configure --prefix=/ucrt64 --with-local-prefix=/ucrt64/local --with-native-system-header-dir=/ucrt64/include --libexecdir=/ucrt64/lib --enable-bootstrap --enable-checking=release --with-arch=nocona --with-tune=generic --enable-mingw-wildcard --enable-languages=c,lto,c++,fortran,ada,objc,obj-c++,jit --enable-shared --enable-static --enable-libatomic --enable-threads=posix --enable-graphite --enable-fully-dynamic-string --enable-libstdcxx-backtrace=yes --enable-libstdcxx-filesystem-ts --enable-libstdcxx-time --disable-libstdcxx-pch --enable-lto --enable-libgomp --disable-libssp --disable-multilib --disable-rpath --disable-win32-registry --disable-nls --disable-werror --disable-symvers --with-libiconv --with-system-zlib --with-gmp=/ucrt64 --with-mpfr=/ucrt64 --with-mpc=/ucrt64 --with-isl=/ucrt64 --with-pkgversion='Rev9, Built by MSYS2 project' --with-bugurl=https://github.com/msys2/MINGW-packages/issues --with-gnu-as --with-gnu-ld --with-libstdcxx-zoneinfo=yes --disable-libstdcxx-debug --enable-plugin --with-boot-ldflags=-static-libstdc++ --with-stage1-ldflags=-static-libstdc++]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 15.2.0 (Rev9  Built by MSYS2 project) ]
+        ignore line: [COMPILER_PATH=D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/]
+        ignore line: [D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/]
+        ignore line: [D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/bin/]
+        ignore line: [LIBRARY_PATH=D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/]
+        ignore line: [D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/]
+        ignore line: [D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib/]
+        ignore line: [D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib/]
+        ignore line: [D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/]
+        ignore line: [D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_1093c.exe' '-shared-libgcc' '-mtune=generic' '-march=nocona' '-dumpdir' 'cmTC_1093c.']
+        link line: [ D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/collect2.exe -plugin D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/liblto_plugin.dll -plugin-opt=D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\50791\\AppData\\Local\\Temp\\ccBOZlFS.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -m i386pep -Bdynamic -o cmTC_1093c.exe D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib/crt2.o D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtbegin.o -LD:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0 -LD:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc -LD:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LD:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib -LD:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib -LD:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../.. -v --whole-archive CMakeFiles\\cmTC_1093c.dir/objects.a --no-whole-archive --out-implib libcmTC_1093c.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib/default-manifest.o D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtend.o]
+          arg [D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/collect2.exe] ==> ignore
+          arg [-plugin] ==> ignore
+          arg [D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/liblto_plugin.dll] ==> ignore
+          arg [-plugin-opt=D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/lto-wrapper.exe] ==> ignore
+          arg [-plugin-opt=-fresolution=C:\\Users\\50791\\AppData\\Local\\Temp\\ccBOZlFS.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lmingw32] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lmingwex] ==> ignore
+          arg [-plugin-opt=-pass-through=-lmsvcrt] ==> ignore
+          arg [-plugin-opt=-pass-through=-lkernel32] ==> ignore
+          arg [-plugin-opt=-pass-through=-lpthread] ==> ignore
+          arg [-plugin-opt=-pass-through=-ladvapi32] ==> ignore
+          arg [-plugin-opt=-pass-through=-lshell32] ==> ignore
+          arg [-plugin-opt=-pass-through=-luser32] ==> ignore
+          arg [-plugin-opt=-pass-through=-lkernel32] ==> ignore
+          arg [-plugin-opt=-pass-through=-lmingw32] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lmingwex] ==> ignore
+          arg [-plugin-opt=-pass-through=-lmsvcrt] ==> ignore
+          arg [-plugin-opt=-pass-through=-lkernel32] ==> ignore
+          arg [-m] ==> ignore
+          arg [i386pep] ==> ignore
+          arg [-Bdynamic] ==> search dynamic
+          arg [-o] ==> ignore
+          arg [cmTC_1093c.exe] ==> ignore
+          arg [D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib/crt2.o] ==> obj [D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib/crt2.o]
+          arg [D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtbegin.o] ==> obj [D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtbegin.o]
+          arg [-LD:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0] ==> dir [D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0]
+          arg [-LD:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc] ==> dir [D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc]
+          arg [-LD:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib] ==> dir [D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib]
+          arg [-LD:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib] ==> dir [D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib]
+          arg [-LD:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib] ==> dir [D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib]
+          arg [-LD:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../..] ==> dir [D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../..]
+          arg [-v] ==> ignore
+          arg [--whole-archive] ==> ignore
+          arg [CMakeFiles\\cmTC_1093c.dir/objects.a] ==> ignore
+          arg [--no-whole-archive] ==> ignore
+          arg [--out-implib] ==> ignore
+          arg [libcmTC_1093c.dll.a] ==> ignore
+          arg [--major-image-version] ==> ignore
+          arg [0] ==> ignore
+          arg [--minor-image-version] ==> ignore
+          arg [0] ==> ignore
+          arg [-lstdc++] ==> lib [stdc++]
+          arg [-lmingw32] ==> lib [mingw32]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [-lmingwex] ==> lib [mingwex]
+          arg [-lmsvcrt] ==> lib [msvcrt]
+          arg [-lkernel32] ==> lib [kernel32]
+          arg [-lpthread] ==> lib [pthread]
+          arg [-ladvapi32] ==> lib [advapi32]
+          arg [-lshell32] ==> lib [shell32]
+          arg [-luser32] ==> lib [user32]
+          arg [-lkernel32] ==> lib [kernel32]
+          arg [-lmingw32] ==> lib [mingw32]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [-lmingwex] ==> lib [mingwex]
+          arg [-lmsvcrt] ==> lib [msvcrt]
+          arg [-lkernel32] ==> lib [kernel32]
+          arg [D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib/default-manifest.o] ==> obj [D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib/default-manifest.o]
+          arg [D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtend.o] ==> obj [D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtend.o]
+        ignore line: [collect2 version 15.2.0]
+        ignore line: [D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe -plugin D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/liblto_plugin.dll -plugin-opt=D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\50791\\AppData\\Local\\Temp\\ccBOZlFS.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -m i386pep -Bdynamic -o cmTC_1093c.exe D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib/crt2.o D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtbegin.o -LD:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0 -LD:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc -LD:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LD:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib -LD:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib -LD:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../.. -v --whole-archive CMakeFiles\\cmTC_1093c.dir/objects.a --no-whole-archive --out-implib libcmTC_1093c.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib/default-manifest.o D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtend.o]
+        linker tool for 'CXX': D:/MySoftware/MSYS2/ucrt64/x86_64-w64-mingw32/bin/ld.exe
+        remove lib [msvcrt]
+        remove lib [msvcrt]
+        collapse obj [D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib/crt2.o] ==> [D:/MySoftware/MSYS2/ucrt64/lib/crt2.o]
+        collapse obj [D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtbegin.o] ==> [D:/MySoftware/MSYS2/ucrt64/lib/gcc/x86_64-w64-mingw32/15.2.0/crtbegin.o]
+        collapse obj [D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib/default-manifest.o] ==> [D:/MySoftware/MSYS2/ucrt64/lib/default-manifest.o]
+        collapse obj [D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtend.o] ==> [D:/MySoftware/MSYS2/ucrt64/lib/gcc/x86_64-w64-mingw32/15.2.0/crtend.o]
+        collapse library dir [D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0] ==> [D:/MySoftware/MSYS2/ucrt64/lib/gcc/x86_64-w64-mingw32/15.2.0]
+        collapse library dir [D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc] ==> [D:/MySoftware/MSYS2/ucrt64/lib/gcc]
+        collapse library dir [D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib] ==> [D:/MySoftware/MSYS2/ucrt64/x86_64-w64-mingw32/lib]
+        collapse library dir [D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib] ==> [D:/MySoftware/MSYS2/ucrt64/lib]
+        collapse library dir [D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib] ==> [D:/MySoftware/MSYS2/ucrt64/x86_64-w64-mingw32/lib]
+        collapse library dir [D:/MySoftware/MSYS2/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../..] ==> [D:/MySoftware/MSYS2/ucrt64/lib]
+        implicit libs: [stdc++;mingw32;gcc_s;gcc;mingwex;kernel32;pthread;advapi32;shell32;user32;kernel32;mingw32;gcc_s;gcc;mingwex;kernel32]
+        implicit objs: [D:/MySoftware/MSYS2/ucrt64/lib/crt2.o;D:/MySoftware/MSYS2/ucrt64/lib/gcc/x86_64-w64-mingw32/15.2.0/crtbegin.o;D:/MySoftware/MSYS2/ucrt64/lib/default-manifest.o;D:/MySoftware/MSYS2/ucrt64/lib/gcc/x86_64-w64-mingw32/15.2.0/crtend.o]
+        implicit dirs: [D:/MySoftware/MSYS2/ucrt64/lib/gcc/x86_64-w64-mingw32/15.2.0;D:/MySoftware/MSYS2/ucrt64/lib/gcc;D:/MySoftware/MSYS2/ucrt64/x86_64-w64-mingw32/lib;D:/MySoftware/MSYS2/ucrt64/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "D:/MySoftware/CMake/share/cmake-4.1/Modules/Internal/CMakeDetermineLinkerId.cmake:36 (message)"
+      - "D:/MySoftware/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerABI.cmake:299 (cmake_determine_linker_id)"
+      - "D:/MySoftware/CMake/share/cmake-4.1/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Running the CXX compiler's linker: "D:/MySoftware/MSYS2/ucrt64/x86_64-w64-mingw32/bin/ld.exe" "-v"
+      GNU ld (GNU Binutils) 2.45.1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "D:/MySoftware/CMake/share/cmake-4.1/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "D:/MySoftware/CMake/share/cmake-4.1/Modules/CheckCXXSourceCompiles.cmake:103 (cmake_check_source_compiles)"
+      - "D:/MySoftware/CMake/share/cmake-4.1/Modules/FindThreads.cmake:99 (check_cxx_source_compiles)"
+      - "D:/MySoftware/CMake/share/cmake-4.1/Modules/FindThreads.cmake:163 (_threads_check_libc)"
+      - "CMakeLists.txt:14 (find_package)"
+    checks:
+      - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
+    directories:
+      source: "D:/AICodingAgent/26050301ewdrzxyxfwq/build/CMakeFiles/CMakeScratch/TryCompile-4fitnw"
+      binary: "D:/AICodingAgent/26050301ewdrzxyxfwq/build/CMakeFiles/CMakeScratch/TryCompile-4fitnw"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_HAVE_LIBC_PTHREAD"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/AICodingAgent/26050301ewdrzxyxfwq/build/CMakeFiles/CMakeScratch/TryCompile-4fitnw'
+        
+        Run Build Command(s): D:/MySoftware/CMake/bin/cmake.exe -E env VERBOSE=1 D:/MySoftware/MSYS2/ucrt64/bin/mingw32-make.exe -f Makefile cmTC_8e7b3/fast
+        D:/MySoftware/MSYS2/ucrt64/bin/mingw32-make.exe  -f CMakeFiles\\cmTC_8e7b3.dir\\build.make CMakeFiles/cmTC_8e7b3.dir/build
+        mingw32-make[1]: Entering directory 'D:/AICodingAgent/26050301ewdrzxyxfwq/build/CMakeFiles/CMakeScratch/TryCompile-4fitnw'
+        Building CXX object CMakeFiles/cmTC_8e7b3.dir/src.cxx.obj
+        D:\\MySoftware\\MSYS2\\ucrt64\\bin\\c++.exe -DCMAKE_HAVE_LIBC_PTHREAD  -std=c++17 -o CMakeFiles\\cmTC_8e7b3.dir\\src.cxx.obj -c D:\\AICodingAgent\\26050301ewdrzxyxfwq\\build\\CMakeFiles\\CMakeScratch\\TryCompile-4fitnw\\src.cxx
+        Linking CXX executable cmTC_8e7b3.exe
+        D:\\MySoftware\\CMake\\bin\\cmake.exe -E cmake_link_script CMakeFiles\\cmTC_8e7b3.dir\\link.txt --verbose=1
+        D:\\MySoftware\\CMake\\bin\\cmake.exe -E rm -f CMakeFiles\\cmTC_8e7b3.dir/objects.a
+        D:\\MySoftware\\MSYS2\\ucrt64\\bin\\ar.exe qc CMakeFiles\\cmTC_8e7b3.dir/objects.a @CMakeFiles\\cmTC_8e7b3.dir\\objects1.rsp
+        D:\\MySoftware\\MSYS2\\ucrt64\\bin\\c++.exe -Wl,--whole-archive CMakeFiles\\cmTC_8e7b3.dir/objects.a -Wl,--no-whole-archive -o cmTC_8e7b3.exe -Wl,--out-implib,libcmTC_8e7b3.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\\cmTC_8e7b3.dir\\linkLibs.rsp
+        mingw32-make[1]: Leaving directory 'D:/AICodingAgent/26050301ewdrzxyxfwq/build/CMakeFiles/CMakeScratch/TryCompile-4fitnw'
+        
+      exitCode: 0
+...
